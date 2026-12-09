@@ -1,0 +1,78 @@
+{
+ "id": "./",
+ "name": "Necromunda Companion",
+ "short_name": "Necromunda",
+ "description": "Unofficial Necromunda companion: gang miniatures with photos, fighters, wargear options, hired guns and bounty hunters. Works offline.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "orientation": "any",
+ "background_color": "#0B0C0D",
+ "theme_color": "#0B0C0D",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "games",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon-monochrome-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "monochrome"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "screenshots/phone-home.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Home page on a phone"
+  },
+  {
+   "src": "screenshots/desktop-fighter.png",
+   "sizes": "1440x900",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Fighter page on a desktop"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Search",
+   "url": "./#/search"
+  },
+  {
+   "name": "Fighters",
+   "url": "./#/units"
+  },
+  {
+   "name": "Hired Guns",
+   "url": "./#/hired-guns"
+  }
+ ]
+}
