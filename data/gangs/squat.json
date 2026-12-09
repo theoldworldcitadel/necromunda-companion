@@ -1,0 +1,3243 @@
+{
+ "schemaVersion": "1.0",
+ "id": "squat",
+ "name": "Ironhead Squat Prospectors",
+ "source": {
+  "type": "verified-gallery",
+  "title": "Necromunda: Ironhead Squat Prospectors miniatures",
+  "path": "/workspace/squat-gallery",
+  "review": "/workspace/squat-gallery-review"
+ },
+ "overview": null,
+ "sections": [
+  {
+   "id": "gallery-1",
+   "title": "Citadel plastic kits: Gang, Weapons & Upgrades and Trikes"
+  },
+  {
+   "id": "gallery-2",
+   "title": "Citadel plastic kits: Masters and Exo-kyn"
+  },
+  {
+   "id": "gallery-3",
+   "title": "Forge World resin kits"
+  }
+ ],
+ "kits": [
+  {
+   "id": "ironhead-squat-prospectors-gang",
+   "gang": "squat",
+   "section": "gallery-1",
+   "title": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+   "boxName": "Ironhead Squat Prospectors Gang",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 8 miniatures, 128 components, ten 28.5mm bases. Kit text names a Charter Master and Drill Masters among the 8 but does not say which body is which, so the 8 fighters below are labelled by what they hold. The 8 fighter photos are crops of the official assembled group photo and are low resolution.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "8 fighters (Charter Master and Drill Master options among them)",
+     "note": "All 8 photographed in the official group shot (fighters 1 to 8 below). The kit text does not assign roles"
+    },
+    {
+     "photographed": true,
+     "text": "2 power hammers",
+     "note": "Photographed: fighter 7 holds a two-handed power hammer (the second hammer is the same part)"
+    },
+    {
+     "photographed": false,
+     "text": "2 heavy stubbers, 2 autoguns, 2 boltguns (two-handed guns)",
+     "note": "Four fighters hold two-handed guns, but the photos do not say which is which. One twin-barrelled gun (fighter 8) is probably a heavy stubber, not confirmed"
+    },
+    {
+     "photographed": false,
+     "text": "4 bolt pistols, 2 auto pistols, 2 stub guns",
+     "note": "Pistols visible on fighters 2, 3 and 6; types not identifiable from the photos"
+    },
+    {
+     "photographed": false,
+     "text": "2 stone burners",
+     "note": "Not identified in any photo"
+    },
+    {
+     "photographed": false,
+     "text": "10 heads in 5 designs, 10 headlamp helmets, 2 fully enclosed helmets; 4 body designs",
+     "note": "Visible on the fighters; the frame photo shows the parts but they are not individually labelled"
+    }
+   ],
+   "links": [
+    {
+     "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+    },
+    {
+     "label": "Miniset catalogue entry (photos, release date)",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599038"
+    },
+    {
+     "label": "Review with sprue contents: Chaos Bunker",
+     "site": "chaosbunker.de",
+     "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+    }
+   ],
+   "images": [
+    "squat/g-box",
+    "squat/g-group",
+    "squat/g-1",
+    "squat/g-2",
+    "squat/g-3",
+    "squat/g-4",
+    "squat/g-5",
+    "squat/g-6",
+    "squat/g-7",
+    "squat/g-8",
+    "squat/g-sprue"
+   ]
+  },
+  {
+   "id": "ironhead-squat-prospectors-weapons-upgrades",
+   "gang": "squat",
+   "section": "gallery-1",
+   "title": "Ironhead Squat Prospectors Weapons & Upgrades (11 Jan 2025)",
+   "boxName": "Ironhead Squat Prospectors Weapons & Upgrades",
+   "category": "upgrades",
+   "facts": "62-piece plastic upgrade kit with no miniatures of its own. Compatible with the Gang kit. Only the box and a parts photo exist.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Complete parts layout of the kit",
+     "note": "Photographed: box and parts photo below"
+    },
+    {
+     "photographed": false,
+     "text": "12 alternative heads, 4 hand flamers, 4 axes, 4 power pack mounts",
+     "note": "On the parts photo; not individually labelled"
+    },
+    {
+     "photographed": false,
+     "text": "2 each: flamer, meltagun, autopistol, stub gun, heavy flamer, arc welder, gem extractor, circular stone saw, photo-lumen, holstered pistol, pointing hand",
+     "note": "On the parts photo; not individually labelled"
+    },
+    {
+     "photographed": false,
+     "text": "Mining lasers with power packs; 2 two-handed power axe/power pick with arms",
+     "note": "On the parts photo; not individually labelled. Official kit text says mining lasers with power packs, without a stated count"
+    }
+   ],
+   "links": [
+    {
+     "label": "Weapons & Upgrades, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-weapons-and-upgrades-2024"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599070"
+    }
+   ],
+   "images": [
+    "squat/wu-box",
+    "squat/wu-parts"
+   ]
+  },
+  {
+   "id": "ironhead-squat-svenotar-scout-trikes",
+   "gang": "squat",
+   "section": "gallery-1",
+   "title": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+   "boxName": "Ironhead Squat Svenotar Scout Trikes",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 2 Svenotar Scout Trikes plus 2 Techmite Oculi, 116 components, 2x 90mm by 52.5mm oval bases, 2x 25mm round bases and a set of three clear flying stems. Trike weapon options are twin-linked meltaguns, autoguns or boltguns (all three are in the kit); riders have different arms, heads and torsos. There is no photograph of the assembled kit: the only official image available is the box key art, which is an illustration, not a photo of the model. The Oculi are not shown in any available photo.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "Svenotar Scout Trike (2 in the box)",
+     "note": "Not photographed; art only. The image below is the box key art, an illustration, not a photo of the kit. A second crop of the same illustration is not used"
+    },
+    {
+     "photographed": false,
+     "text": "Techmite Oculi (2)",
+     "note": "No usable photo found"
+    },
+    {
+     "photographed": false,
+     "text": "Twin-linked meltaguns, autoguns or boltguns; alternative rider arms, heads and torsos",
+     "note": "Weapon options are in the kit text; none can be shown from a photograph"
+    }
+   ],
+   "links": [
+    {
+     "label": "Svenotar Scout Trikes, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-svenotar-scout-trikes-2024"
+    },
+    {
+     "label": "Warhammer Community: Embrace three-wheeled freedom on a new Squat Scout Trike",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/xvxsshw6/embrace-three-wheeled-freedom-on-a-new-squat-scout-trike/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599074"
+    }
+   ],
+   "images": [
+    "squat/tr-box",
+    "squat/tr-a"
+   ]
+  },
+  {
+   "id": "ironhead-squat-charter-masters-and-drill-masters",
+   "gang": "squat",
+   "section": "gallery-2",
+   "title": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+   "boxName": "Ironhead Squat Charter Masters and Drill Masters",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 8 miniatures: 2 Exo Masters, 2 Charter Masters, 2 Drill Masters and 2 Techmite Autoveyors. 128 components, four 32mm and four 28.5mm bases. Weapon options are either/or as in the kit text: each Exo Master has a heavy melta or a heavy drill and Ironhead combat shotgun; each Charter Master has a bolt spitter and either an Ironhead inferno pistol or a two-handed chainaxe; each Drill Master has an Ironhead grenade launcher or an Ironhead power fist and an axe. Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2 Exo Masters (choice of 2 heads)",
+     "note": "Both photographed (Exo Master 1 and 2)"
+    },
+    {
+     "photographed": true,
+     "text": "Heavy drill and Ironhead combat shotgun (Exo Master option; either/or with the heavy melta)",
+     "note": "Photographed on Exo Master 2"
+    },
+    {
+     "photographed": false,
+     "text": "Heavy melta (Exo Master option; either/or with the heavy drill and combat shotgun)",
+     "note": "Not seen on either photographed Exo Master"
+    },
+    {
+     "photographed": true,
+     "text": "2 Charter Masters",
+     "note": "Both photographed (Charter Master 1 and 2)"
+    },
+    {
+     "photographed": true,
+     "text": "Two-handed chainaxe (Charter Master option; either/or with the inferno pistol). Every Charter Master also has a bolt spitter",
+     "note": "Photographed on Charter Master 2"
+    },
+    {
+     "photographed": false,
+     "text": "Ironhead inferno pistol (Charter Master option; either/or with the chainaxe)",
+     "note": "Charter Master 1 has a raised pistol and a shoulder arm; the pistol type is not confirmed"
+    },
+    {
+     "photographed": true,
+     "text": "2 Drill Masters (choice of 3 heads)",
+     "note": "Both photographed (Drill Master 1 and 2)"
+    },
+    {
+     "photographed": true,
+     "text": "Ironhead power fist and an axe (Drill Master option; either/or with the grenade launcher)",
+     "note": "Photographed on Drill Master 1"
+    },
+    {
+     "photographed": false,
+     "text": "Ironhead grenade launcher (Drill Master option; either/or with the power fist and axe)",
+     "note": "Drill Master 2 holds a large ribbed gun; the type is not confirmed"
+    },
+    {
+     "photographed": true,
+     "text": "2 Techmite Autoveyors (bolt spitters)",
+     "note": "Both photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+     "site": "hobbyworkshop.co.uk",
+     "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+    },
+    {
+     "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599092"
+    }
+   ],
+   "images": [
+    "squat/cm-box",
+    "squat/cm-group",
+    "squat/cm-exoa",
+    "squat/cm-exob",
+    "squat/cm-chartera",
+    "squat/cm-charterb",
+    "squat/cm-drilla",
+    "squat/cm-drillb",
+    "squat/cm-autoa",
+    "squat/cm-autob"
+   ]
+  },
+  {
+   "id": "ironhead-squat-prospectors-exo-kyn",
+   "gang": "squat",
+   "section": "gallery-2",
+   "title": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+   "boxName": "Ironhead Squat Prospectors Exo-kyn",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 4 Exo-kyn (also usable as Exo Masters) and 2 Techmite Exovator 078b, 132 components, six 32mm and two 28mm bases. Weapon options in the kit text: two-handed hammers, storm-welders, hydraulic drills, rock saws and Ironhead power fists, with open-face or mask-insert heads. Photos are crops of the official group photo.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "4 Exo-kyn",
+     "note": "All 4 photographed (Exo-kyn 1 to 4)"
+    },
+    {
+     "photographed": true,
+     "text": "2 Techmite Exovator 078b",
+     "note": "Both photographed"
+    },
+    {
+     "photographed": true,
+     "text": "Two-handed hammer",
+     "note": "Photographed on Exo-kyn 1"
+    },
+    {
+     "photographed": true,
+     "text": "Rock saw (circular saw arm)",
+     "note": "Photographed on Exo-kyn 4"
+    },
+    {
+     "photographed": false,
+     "text": "Storm-welder, hydraulic drill, Ironhead power fist",
+     "note": "Exo-kyn 2 and 3 carry a multi-pronged claw and an armoured hand; which kit option each is cannot be told from the photo"
+    },
+    {
+     "photographed": false,
+     "text": "Open-face and mask-insert heads",
+     "note": "Visible on the models; not individually labelled"
+    }
+   ],
+   "links": [
+    {
+     "label": "Exo-kyn, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+    },
+    {
+     "label": "Warhammer Community: The impervious Exo-kyn roll out",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599073"
+    }
+   ],
+   "images": [
+    "squat/ek-box",
+    "squat/ek-group",
+    "squat/ek-1",
+    "squat/ek-2",
+    "squat/ek-3",
+    "squat/ek-4",
+    "squat/ek-v1",
+    "squat/ek-v2"
+   ]
+  },
+  {
+   "id": "grendl-grendlsen",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+   "boxName": "Grendl Grendlsen",
+   "category": "bounty-hunter",
+   "facts": "Forge World resin kit of a named Squat Bounty Hunter, 4 components, 25mm Necromunda base. He carries a bolter in the right hand and a power hammer in the left. Rules for using him with any gang are included in the kit. Pre-order 27 April 2018, street date 4 May 2018. He is the earliest Squat in the current Necromunda range, a year before Ragnir Gunnstein. Photos are official Forge World product shots as reproduced by Bell of Lost Souls at release.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Grendl Grendlsen (bolter and power hammer)",
+     "note": "Photographed painted and unpainted; both weapons visible"
+    },
+    {
+     "photographed": true,
+     "text": "25mm Necromunda base (4 resin components)",
+     "note": "The painted and unpainted shots show the model on the base"
+    }
+   ],
+   "links": [
+    {
+     "label": "Grendl Grendlsen, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+    },
+    {
+     "label": "Bell of Lost Souls pre-order article, with official photos",
+     "site": "belloflostsouls.net",
+     "url": "https://www.belloflostsouls.net/2018/04/fw-new-necromunda-hired-guns-pre-orders-available.html"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99550599007"
+    },
+    {
+     "label": "Retailer page, Noble Knight",
+     "site": "nobleknight.com",
+     "url": "https://www.nobleknight.com/P/2147947440/Grendl-Grendlsen---Squat-Bount-Hunter"
+    }
+   ],
+   "images": [
+    "squat/gg-painted",
+    "squat/gg-grey",
+    "squat/gg-panel"
+   ]
+  },
+  {
+   "id": "vartijan-exo-driller",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Ironhead Squat Prospectors Vartijan Exo-Driller (Forge World, 22 Jul 2022)",
+   "boxName": "Vartijan Exo-Driller",
+   "category": "gang-kit",
+   "facts": "Forge World resin kit of one Brute, 17 components, 50mm oval base. Five-clawed Vartijan fist with seismic crusher, plus a heavy bolter or heavy flamer that can go on either arm.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Vartijan Exo-Driller (1 model)",
+     "note": "Photographed painted and unpainted"
+    },
+    {
+     "photographed": false,
+     "text": "Heavy bolter or heavy flamer arm (either arm)",
+     "note": "Which ranged weapon is built on the pictured model is not clear"
+    }
+   ],
+   "links": [
+    {
+     "label": "Vartijan Exo-Driller, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-vartijan-exo-driller-2022"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599084"
+    }
+   ],
+   "images": [
+    "squat/ed-painted",
+    "squat/ed-grey"
+   ]
+  },
+  {
+   "id": "champion-with-mining-laser",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Ironhead Squat Prospectors Champion with Mining Laser (Forge World, 17 Feb 2024)",
+   "boxName": "Champion with Mining Laser",
+   "category": "gang-kit",
+   "facts": "Forge World resin kit of one Drill Master with a mining laser, 15 components, 28mm base. No rank insignia, so it can also stand in for a Charter Master.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Drill Master with mining laser and circular stone saw (1 model)",
+     "note": "Photographed painted and unpainted"
+    }
+   ],
+   "links": [
+    {
+     "label": "Champion with Mining Laser, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-champion-with-mining-laser-2024"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599109"
+    }
+   ],
+   "images": [
+    "squat/ch-painted",
+    "squat/ch-grey"
+   ]
+  },
+  {
+   "id": "claim-jumper",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Ironhead Squat Prospectors Claim Jumper (Forge World, 11 Aug 2023)",
+   "boxName": "Claim Jumper",
+   "category": "hanger-on",
+   "facts": "Forge World resin kit of a Hanger-on and a Techmite Autoveyer, 19 components, 28mm and 25mm bases. The kit includes two fighter cards.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Claim Jumper (power fist, power pick, Ironhead autopistol, gem extractor rig)",
+     "note": "Photographed; pick and rig visible"
+    },
+    {
+     "photographed": true,
+     "text": "Techmite Autoveyer",
+     "note": "Photographed beside the Claim Jumper"
+    }
+   ],
+   "links": [
+    {
+     "label": "Claim Jumper, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-claim-jumper-2023"
+    },
+    {
+     "label": "Warhammer Community pre-order article",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/rtn61gys/forge-world-pre-orders-stake-claims-with-a-squat-and-his-robot-pet/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599101"
+    }
+   ],
+   "images": [
+    "squat/cj-painted",
+    "squat/cj-panel"
+   ]
+  },
+  {
+   "id": "skalvian-explorator",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Ironhead Squat Prospectors Skalvian Explorator (Forge World, 9 Dec 2023)",
+   "boxName": "Skalvian Explorator",
+   "category": "gang-kit",
+   "facts": "Forge World resin vehicle kit, 67 components. Turret-mounted heavy stubber and a crushing Ironhead claw with an integrated flamer; grated walkways for gangers to ride on.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Skalvian Explorator (1 vehicle)",
+     "note": "Photographed from two angles"
+    },
+    {
+     "photographed": false,
+     "text": "Turret heavy stubber and claw with integrated flamer",
+     "note": "Weapons not clearly visible in the available photos"
+    }
+   ],
+   "links": [
+    {
+     "label": "Skalvian Explorator, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/squat-prospectors-skalvian-explorer-2023"
+    },
+    {
+     "label": "Warhammer Community: Cross the Ash Wastes with the Skalvian Explorator",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/tpIhkqjc/cross-the-ash-wastes-in-short-order-with-the-skalvian-explorator-for-the-ironhead-squat-prospectors/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99860599098"
+    }
+   ],
+   "images": [
+    "squat/sk-painted",
+    "squat/sk-front"
+   ]
+  },
+  {
+   "id": "orrin-grimjarl",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+   "boxName": "Orrin Grimjarl",
+   "category": "house-agent",
+   "facts": "Forge World resin kit of Orrin Grimjarl (House Agent) plus a Techmite Exovator, 18 components, 28mm and 25mm bases. His weapon is the fractal pulse beamer; the kit includes two fighter cards.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Orrin Grimjarl",
+     "note": "Photographed painted and unpainted"
+    },
+    {
+     "photographed": true,
+     "text": "Techmite Exovator",
+     "note": "Photographed beside Orrin"
+    },
+    {
+     "photographed": false,
+     "text": "Fractal pulse beamer",
+     "note": "Not identified in the photos"
+    }
+   ],
+   "links": [
+    {
+     "label": "Orrin Grimjarl, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/orrin-grimjarl-last-charter-lord-of-jardlan-2023"
+    },
+    {
+     "label": "Warhammer Community: Two Brothers and a Traitor Champion",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/Tejz2y7G/saturday-pre-orders-two-brothers-and-a-traitor-champion/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599104"
+    }
+   ],
+   "images": [
+    "squat/or-painted",
+    "squat/or-grey"
+   ]
+  },
+  {
+   "id": "urson-grimjarl",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+   "boxName": "Urson Grimjarl",
+   "category": "bounty-hunter",
+   "facts": "Forge World resin kit of Urson Grimjarl (Bounty Hunter) plus a Techmite Oculi on a groove stem, 9 components, 28mm and 25mm bases. His weapon is a Jardlan 'longshot' hunting rifle.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Urson Grimjarl with Jardlan 'longshot' hunting rifle",
+     "note": "Photographed"
+    },
+    {
+     "photographed": true,
+     "text": "Techmite Oculi",
+     "note": "Photographed hovering beside Urson"
+    }
+   ],
+   "links": [
+    {
+     "label": "Urson Grimjarl, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/urson-grimjarl-jardlan-nomad-hunter-2023"
+    },
+    {
+     "label": "Warhammer Community: The Squats of Jardlan seek aid",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/Ve9Dk2xM/sunday-preview-the-squats-of-jardlan-seek-aid-in-the-underhive/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599106"
+    }
+   ],
+   "images": [
+    "squat/ur-pair",
+    "squat/ur-panel"
+   ]
+  },
+  {
+   "id": "ragnir-gunnstein",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Ragnir Gunnstein, Squat Ammo-jack (Forge World, 26 Jul 2019)",
+   "boxName": "Ragnir Gunnstein",
+   "category": "hanger-on",
+   "facts": "Forge World resin kit of a named Squat Hanger-on, 10 parts, three ammo crates, 25mm base. Any gang can hire him; his rule re-rolls natural-1 Ammo checks. Pre-order 19 July 2019, street date 26 July 2019. He followed Grendl Grendlsen (2018) and is the second Squat in the current Necromunda range. Photos are retailer pictures of the official product shots.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Ragnir Gunnstein",
+     "note": "Photographed painted and unpainted"
+    },
+    {
+     "photographed": true,
+     "text": "3 ammo crates",
+     "note": "All three visible in the photos"
+    }
+   ],
+   "links": [
+    {
+     "label": "Ragnir Gunnstein, warhammer.com (US)",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Ragnir-Gunnstein-Squat-Ammojack-2019"
+    },
+    {
+     "label": "Retailer page with kit text and photos",
+     "site": "redcapgames.co.uk",
+     "url": "https://redcapgames.co.uk/products/ragnir-gunnstein-squat-ammo-jack"
+    },
+    {
+     "label": "Bell of Lost Souls pre-order article",
+     "site": "belloflostsouls.net",
+     "url": "https://www.belloflostsouls.net/2019/07/fw-pre-order-squats-return-with-ragnir-gunnstein.html"
+    }
+   ],
+   "images": [
+    "squat/rg-painted",
+    "squat/rg-grey"
+   ]
+  },
+  {
+   "id": "hagthor-jarlun-and-aster-felsturn",
+   "gang": "squat",
+   "section": "gallery-3",
+   "title": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+   "boxName": "Hagthor Jarlun and Aster Felsturn",
+   "category": "named-character",
+   "facts": "Forge World resin kit of an Abyssal Ferryman team, 21 components, two 32mm round bases, and rules in the box. Hagthor Jarlun is an Ironhead Squat, a survivor of Jardlan; Aster Felsturn is human, not a Squat, and is included because she is in the same box. Pre-order 19 April 2025, street date 3 May 2025. Photos are official Warhammer Community preview shots; a Warhammer Community mark in the corner of each was painted out.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Hagthor Jarlun (Ironhead Squat)",
+     "note": "Photographed in the pair shot and in a detail panel"
+    },
+    {
+     "photographed": true,
+     "text": "Aster Felsturn (human, not a Squat)",
+     "note": "Photographed in the pair shot and in a detail panel. Included because she is in the same kit"
+    }
+   ],
+   "links": [
+    {
+     "label": "Hagthor Jarlun and Aster Felsturn, warhammer.com",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-GB/shop/necromunda-abyssal-ferryman-hagthor-jarlun-and-aster-2025"
+    },
+    {
+     "label": "Warhammer Community: Two more Abyssal Ferrymen",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/"
+    },
+    {
+     "label": "Warhammer Community: Saturday pre-orders, 19 April 2025",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/gslgtn17/saturday-pre-orders-the-next-wave-of-high-elves-land/"
+    },
+    {
+     "label": "Miniset catalogue entry",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599126"
+    }
+   ],
+   "images": [
+    "squat/hj-pair",
+    "squat/hj-hagthor",
+    "squat/hj-aster"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": "squat/g-box",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-box.webp",
+   "thumb": "img/squat/g-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Ironhead Squat Prospectors Gang box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Official trade photo",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/squat/g-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-group",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-group.webp",
+   "thumb": "img/squat/g-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Ironhead Squat Prospectors, assembled group",
+   "role": "All 8 fighters",
+   "loadout": "",
+   "note": "Official kit photo",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-1",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-1.webp",
+   "thumb": "img/squat/g-1.thumb.webp",
+   "width": 259,
+   "height": 259,
+   "label": "Prospector 1, two-handed gun, top of the group",
+   "role": "Ganger",
+   "loadout": "Both hands on a large ribbed two-handed gun",
+   "note": "Crop of the group photo, low resolution. Gun type (heavy stubber, autogun or boltgun) not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-2",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-2.webp",
+   "thumb": "img/squat/g-2.thumb.webp",
+   "width": 259,
+   "height": 259,
+   "label": "Prospector 2, raised gun in right hand",
+   "role": "Ganger",
+   "loadout": "One raised pistol-type gun, green coat",
+   "note": "Crop of the group photo, low resolution. Pistol type not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-3",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-3.webp",
+   "thumb": "img/squat/g-3.thumb.webp",
+   "width": 279,
+   "height": 279,
+   "label": "Prospector 3, pistols in both hands",
+   "role": "Ganger",
+   "loadout": "A pistol raised in each hand",
+   "note": "Crop of the group photo, low resolution. Pistol types not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-4",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-4.webp",
+   "thumb": "img/squat/g-4.thumb.webp",
+   "width": 254,
+   "height": 254,
+   "label": "Prospector 4, two-handed gun, centre of the group",
+   "role": "Ganger",
+   "loadout": "Large ribbed two-handed gun held across the body",
+   "note": "Crop of the group photo, low resolution. Gun type not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-5",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-5.webp",
+   "thumb": "img/squat/g-5.thumb.webp",
+   "width": 269,
+   "height": 269,
+   "label": "Prospector 5, two-handed gun, red-faced helmet",
+   "role": "Ganger",
+   "loadout": "Large ribbed two-handed gun",
+   "note": "Crop of the group photo, low resolution. Gun type not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-6",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-6.webp",
+   "thumb": "img/squat/g-6.thumb.webp",
+   "width": 329,
+   "height": 329,
+   "label": "Prospector 6, raised pistol",
+   "role": "Ganger",
+   "loadout": "Pistol raised in right hand, left hand closed",
+   "note": "Crop of the group photo, low resolution. Pistol type not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/g-7",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-7.webp",
+   "thumb": "img/squat/g-7.thumb.webp",
+   "width": 349,
+   "height": 349,
+   "label": "Prospector 7, power hammer and shoulder mount",
+   "role": "Ganger, likely the Charter Master build (uncertain)",
+   "loadout": "Two-handed power hammer; arm-type mount rising from the pack",
+   "note": "Crop of the group photo, low resolution. Hammer is in the kit text; the role is inferred, since the Chaos Bunker review says the large hammer is a Charter Master option",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": [
+    "power-hammer"
+   ]
+  },
+  {
+   "id": "squat/g-8",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-8.webp",
+   "thumb": "img/squat/g-8.thumb.webp",
+   "width": 299,
+   "height": 299,
+   "label": "Prospector 8, twin-barrelled gun",
+   "role": "Ganger (heavy gun)",
+   "loadout": "Twin-barrelled two-handed gun, likely the heavy stubber (uncertain)",
+   "note": "Crop of the group photo, low resolution. Weapon match not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": [
+    "heavy-stubber"
+   ]
+  },
+  {
+   "id": "squat/g-sprue",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-gang",
+   "file": "img/squat/g-sprue.webp",
+   "thumb": "img/squat/g-sprue.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Gang kit plastic frame",
+   "role": "Parts",
+   "loadout": "All weapon, head and body parts for the kit",
+   "note": "The kit ships two identical frames",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+    "links": [
+     {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     {
+      "label": "Miniset catalogue entry (photos, release date)",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599038"
+     },
+     {
+      "label": "Review with sprue contents: Chaos Bunker",
+      "site": "chaosbunker.de",
+      "url": "https://www.chaosbunker.de/en/2022/07/12/review-necromunda-ironhead-squat-prospectors/"
+     }
+    ],
+    "provenance": [
+     "The 8 fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ironhead Squat Prospectors Gang, warhammer.com (UK)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-ironhead-squat-prospectors-2022"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/wu-box",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-weapons-upgrades",
+   "file": "img/squat/wu-box.webp",
+   "thumb": "img/squat/wu-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Weapons & Upgrades box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Official trade photo",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Weapons & Upgrades (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Weapons & Upgrades, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-weapons-and-upgrades-2024"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599070"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Weapons & Upgrades, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-weapons-and-upgrades-2024"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/squat/wu-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/wu-parts",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-weapons-upgrades",
+   "file": "img/squat/wu-parts.webp",
+   "thumb": "img/squat/wu-parts.thumb.webp",
+   "width": 956,
+   "height": 1000,
+   "label": "Weapons & Upgrades, all parts",
+   "role": "Parts",
+   "loadout": "Heads, flamers, meltaguns, mining lasers, axes, saws and more",
+   "note": "Parts layout, no assembled model",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Weapons & Upgrades (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Weapons & Upgrades, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-weapons-and-upgrades-2024"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599070"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/wu-parts.large.webp",
+    "width": 1530,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": [
+    "axe",
+    "flamer",
+    "meltagun",
+    "mining-laser"
+   ]
+  },
+  {
+   "id": "squat/tr-box",
+   "gang": "squat",
+   "kit": "ironhead-squat-svenotar-scout-trikes",
+   "file": "img/squat/tr-box.webp",
+   "thumb": "img/squat/tr-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Svenotar Scout Trikes box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Official trade photo",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Svenotar Scout Trikes, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-svenotar-scout-trikes-2024"
+     },
+     {
+      "label": "Warhammer Community: Embrace three-wheeled freedom on a new Squat Scout Trike",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/xvxsshw6/embrace-three-wheeled-freedom-on-a-new-squat-scout-trike/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599074"
+     }
+    ],
+    "provenance": [
+     "There is no photograph of the assembled kit: the only official image available is the box key art, which is an illustration, not a photo of the model."
+    ],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/tr-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/tr-a",
+   "gang": "squat",
+   "kit": "ironhead-squat-svenotar-scout-trikes",
+   "file": "img/squat/tr-a.webp",
+   "thumb": "img/squat/tr-a.thumb.webp",
+   "width": 1000,
+   "height": 619,
+   "label": "Svenotar Scout Trike, box key art (illustration, not the model)",
+   "role": "Illustration",
+   "loadout": "Twin-linked weapon at the front as drawn on the box",
+   "note": "This is the official key art, not a photograph of the kit",
+   "uncertain": false,
+   "kind": "art",
+   "credit": {
+    "kit": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Svenotar Scout Trikes, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-svenotar-scout-trikes-2024"
+     },
+     {
+      "label": "Warhammer Community: Embrace three-wheeled freedom on a new Squat Scout Trike",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/xvxsshw6/embrace-three-wheeled-freedom-on-a-new-squat-scout-trike/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599074"
+     }
+    ],
+    "provenance": [
+     "There is no photograph of the assembled kit: the only official image available is the box key art, which is an illustration, not a photo of the model."
+    ],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/tr-a.large.webp",
+    "width": 1455,
+    "height": 900
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/cm-box",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-box.webp",
+   "thumb": "img/squat/cm-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Charter Masters and Drill Masters box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Official trade photo",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/squat/cm-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/cm-group",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-group.webp",
+   "thumb": "img/squat/cm-group.thumb.webp",
+   "width": 1000,
+   "height": 929,
+   "label": "Charter Masters and Drill Masters, assembled group",
+   "role": "All 8 miniatures",
+   "loadout": "",
+   "note": "Official preview photo (Warhammer Community). A small Citadel mark at the top was painted out",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/cm-exoa",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-exoa.webp",
+   "thumb": "img/squat/cm-exoa.thumb.webp",
+   "width": 349,
+   "height": 349,
+   "label": "Exo Master 1",
+   "role": "Exo Master",
+   "loadout": "Teal exo-suit; raised twin-barrelled gun, likely the Ironhead combat shotgun (uncertain)",
+   "note": "Crop of the group photo, low resolution. Other arm shows no heavy weapon; heavy melta not seen",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": [
+    "ironhead-combat-shotgun"
+   ]
+  },
+  {
+   "id": "squat/cm-exob",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-exob.webp",
+   "thumb": "img/squat/cm-exob.thumb.webp",
+   "width": 513,
+   "height": 513,
+   "label": "Exo Master 2",
+   "role": "Exo Master",
+   "loadout": "Heavy drill arm and a twin-barrelled Ironhead combat shotgun",
+   "note": "Matches the kit text option. Crop of the group photo, low resolution",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "heavy-drill",
+    "ironhead-combat-shotgun"
+   ]
+  },
+  {
+   "id": "squat/cm-chartera",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-chartera.webp",
+   "thumb": "img/squat/cm-chartera.thumb.webp",
+   "width": 740,
+   "height": 800,
+   "label": "Charter Master 1",
+   "role": "Charter Master",
+   "loadout": "Raised pistol, likely the Ironhead inferno pistol (uncertain); shoulder-mounted arm; mug in the left hand",
+   "note": "Official close-up. Pistol type not confirmed. Kit text also gives every Charter Master a bolt spitter",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "ironhead-inferno-pistol"
+   ]
+  },
+  {
+   "id": "squat/cm-charterb",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-charterb.webp",
+   "thumb": "img/squat/cm-charterb.thumb.webp",
+   "width": 508,
+   "height": 508,
+   "label": "Charter Master 2",
+   "role": "Charter Master",
+   "loadout": "Two-handed chainaxe; shoulder-mounted arm; gun on the right forearm",
+   "note": "Chainaxe matches the kit text. Crop of the group photo, low resolution. The forearm gun is likely the bolt spitter, not confirmed separately",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "chainaxe"
+   ]
+  },
+  {
+   "id": "squat/cm-drilla",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-drilla.webp",
+   "thumb": "img/squat/cm-drilla.thumb.webp",
+   "width": 740,
+   "height": 815,
+   "label": "Drill Master 1",
+   "role": "Drill Master",
+   "loadout": "Ironhead power fist and an axe",
+   "note": "Official close-up. Matches the kit text option",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "axe",
+    "ironhead-power-fist"
+   ]
+  },
+  {
+   "id": "squat/cm-drillb",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-drillb.webp",
+   "thumb": "img/squat/cm-drillb.thumb.webp",
+   "width": 299,
+   "height": 299,
+   "label": "Drill Master 2",
+   "role": "Drill Master",
+   "loadout": "Large ribbed gun (uncertain)",
+   "note": "Crop of the group photo, low resolution. The gun type is not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/cm-autoa",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-autoa.webp",
+   "thumb": "img/squat/cm-autoa.thumb.webp",
+   "width": 229,
+   "height": 229,
+   "label": "Techmite Autoveyor 1",
+   "role": "Exotic Beast (Techmite)",
+   "loadout": "Raised tool arms; bolt spitters per the kit text",
+   "note": "Crop of the group photo, low resolution",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": [
+    "bolt-spitter"
+   ]
+  },
+  {
+   "id": "squat/cm-autob",
+   "gang": "squat",
+   "kit": "ironhead-squat-charter-masters-and-drill-masters",
+   "file": "img/squat/cm-autob.webp",
+   "thumb": "img/squat/cm-autob.thumb.webp",
+   "width": 780,
+   "height": 800,
+   "label": "Techmite Autoveyor 2",
+   "role": "Exotic Beast (Techmite)",
+   "loadout": "Tool arms on the back; bolt spitters per the kit text",
+   "note": "Official close-up",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+    "links": [
+     {
+      "label": "Charter Masters and Drill Masters, retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/ironhead-squat-charter-drill-masters.html"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599092"
+     }
+    ],
+    "provenance": [
+     "Charter Master 1, Drill Master 1 and Autoveyor 2 are official close-up photos; the other fighter photos are crops of the official assembled group photo and are low resolution."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Warhammer Community: Saturday pre-orders (6 Dec 2025)",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/6g6qtn2i/saturday-pre-orders-battle-for-the-throne-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "bolt-spitter"
+   ]
+  },
+  {
+   "id": "squat/ek-box",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-box.webp",
+   "thumb": "img/squat/ek-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Exo-kyn box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Official trade photo",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/ek-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ek-group",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-group.webp",
+   "thumb": "img/squat/ek-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Exo-kyn and Exovators, assembled group",
+   "role": "All 6 miniatures",
+   "loadout": "",
+   "note": "Official kit photo",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/ek-group.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ek-1",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-1.webp",
+   "thumb": "img/squat/ek-1.thumb.webp",
+   "width": 618,
+   "height": 618,
+   "label": "Exo-kyn 1, two-handed hammer",
+   "role": "Exo-kyn",
+   "loadout": "Two-handed hammer",
+   "note": "Matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "two-handed-hammer"
+   ]
+  },
+  {
+   "id": "squat/ek-2",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-2.webp",
+   "thumb": "img/squat/ek-2.thumb.webp",
+   "width": 588,
+   "height": 588,
+   "label": "Exo-kyn 2, multi-pronged claw and white gauntlet",
+   "role": "Exo-kyn",
+   "loadout": "Multi-pronged claw on the left arm, armoured white hand on the right (options uncertain)",
+   "note": "Which kit option each arm is cannot be confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ek-3",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-3.webp",
+   "thumb": "img/squat/ek-3.thumb.webp",
+   "width": 798,
+   "height": 798,
+   "label": "Exo-kyn 3, pincer claw and armoured hand",
+   "role": "Exo-kyn",
+   "loadout": "Pincer claw on the left arm, armoured hand on the right (options uncertain)",
+   "note": "Which kit option each arm is cannot be confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ek-4",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-4.webp",
+   "thumb": "img/squat/ek-4.thumb.webp",
+   "width": 758,
+   "height": 758,
+   "label": "Exo-kyn 4, circular saw arm",
+   "role": "Exo-kyn",
+   "loadout": "Rock saw (circular saw) on the right arm, open white hand on the left",
+   "note": "Saw matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "rock-saw"
+   ]
+  },
+  {
+   "id": "squat/ek-v1",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-v1.webp",
+   "thumb": "img/squat/ek-v1.thumb.webp",
+   "width": 468,
+   "height": 468,
+   "label": "Techmite Exovator 078b, first pose",
+   "role": "Exotic Beast (Techmite)",
+   "loadout": "Clawed arms and mounted tools",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/ek-v2",
+   "gang": "squat",
+   "kit": "ironhead-squat-prospectors-exo-kyn",
+   "file": "img/squat/ek-v2.webp",
+   "thumb": "img/squat/ek-v2.thumb.webp",
+   "width": 458,
+   "height": 458,
+   "label": "Techmite Exovator 078b, second pose",
+   "role": "Exotic Beast (Techmite)",
+   "loadout": "Seen from the side",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+    "links": [
+     {
+      "label": "Exo-kyn, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-exo-kyn-2024"
+     },
+     {
+      "label": "Warhammer Community: The impervious Exo-kyn roll out",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1jafr5ty/the-impervious-exo-kyn-roll-out-to-face-the-greatest-dangers-on-necromunda/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599073"
+     }
+    ],
+    "provenance": [
+     "Photos are crops of the official group photo."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "squat/gg-painted",
+   "gang": "squat",
+   "kit": "grendl-grendlsen",
+   "file": "img/squat/gg-painted.webp",
+   "thumb": "img/squat/gg-painted.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Grendl Grendlsen, painted",
+   "role": "Named character (Bounty Hunter)",
+   "loadout": "Bolter in the right hand, power hammer in the left",
+   "note": "Official product photo. Matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+    "links": [
+     {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     {
+      "label": "Bell of Lost Souls pre-order article, with official photos",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/04/fw-new-necromunda-hired-guns-pre-orders-available.html"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99550599007"
+     },
+     {
+      "label": "Retailer page, Noble Knight",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947440/Grendl-Grendlsen---Squat-Bount-Hunter"
+     }
+    ],
+    "provenance": [
+     "Photos are official Forge World product shots as reproduced by Bell of Lost Souls at release."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "boltgun",
+    "power-hammer"
+   ]
+  },
+  {
+   "id": "squat/gg-grey",
+   "gang": "squat",
+   "kit": "grendl-grendlsen",
+   "file": "img/squat/gg-grey.webp",
+   "thumb": "img/squat/gg-grey.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Grendl Grendlsen, unpainted",
+   "role": "Named character (Bounty Hunter)",
+   "loadout": "Same model, unpainted",
+   "note": "Official product photo",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+    "links": [
+     {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     {
+      "label": "Bell of Lost Souls pre-order article, with official photos",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/04/fw-new-necromunda-hired-guns-pre-orders-available.html"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99550599007"
+     },
+     {
+      "label": "Retailer page, Noble Knight",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947440/Grendl-Grendlsen---Squat-Bount-Hunter"
+     }
+    ],
+    "provenance": [
+     "Photos are official Forge World product shots as reproduced by Bell of Lost Souls at release."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/gg-panel",
+   "gang": "squat",
+   "kit": "grendl-grendlsen",
+   "file": "img/squat/gg-panel.webp",
+   "thumb": "img/squat/gg-panel.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Grendl Grendlsen, detail views",
+   "role": "Named character (Bounty Hunter)",
+   "loadout": "Close-ups of the head, power hammer and backpack sensors",
+   "note": "Official product photo",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+    "links": [
+     {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     {
+      "label": "Bell of Lost Souls pre-order article, with official photos",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/04/fw-new-necromunda-hired-guns-pre-orders-available.html"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99550599007"
+     },
+     {
+      "label": "Retailer page, Noble Knight",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947440/Grendl-Grendlsen---Squat-Bount-Hunter"
+     }
+    ],
+    "provenance": [
+     "Photos are official Forge World product shots as reproduced by Bell of Lost Souls at release."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Grendl Grendlsen, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Grendl-Grendlsen-Squat-Bounty-Hunter-2018"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "power-hammer"
+   ]
+  },
+  {
+   "id": "squat/ed-painted",
+   "gang": "squat",
+   "kit": "vartijan-exo-driller",
+   "file": "img/squat/ed-painted.webp",
+   "thumb": "img/squat/ed-painted.thumb.webp",
+   "width": 920,
+   "height": 880,
+   "label": "Vartijan Exo-Driller, painted",
+   "role": "Brute",
+   "loadout": "Five-clawed Vartijan fist, heavy ranged arm",
+   "note": "Ranged weapon type not identifiable",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Vartijan Exo-Driller (Forge World, 22 Jul 2022)",
+    "links": [
+     {
+      "label": "Vartijan Exo-Driller, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-vartijan-exo-driller-2022"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599084"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ed-grey",
+   "gang": "squat",
+   "kit": "vartijan-exo-driller",
+   "file": "img/squat/ed-grey.webp",
+   "thumb": "img/squat/ed-grey.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Vartijan Exo-Driller, unpainted",
+   "role": "Brute",
+   "loadout": "Same model, unpainted",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Vartijan Exo-Driller (Forge World, 22 Jul 2022)",
+    "links": [
+     {
+      "label": "Vartijan Exo-Driller, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-vartijan-exo-driller-2022"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599084"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ch-painted",
+   "gang": "squat",
+   "kit": "champion-with-mining-laser",
+   "file": "img/squat/ch-painted.webp",
+   "thumb": "img/squat/ch-painted.thumb.webp",
+   "width": 1000,
+   "height": 950,
+   "label": "Champion with Mining Laser, painted",
+   "role": "Champion (Drill Master)",
+   "loadout": "Mining laser, circular stone saw on the armour",
+   "note": "Matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Champion with Mining Laser (Forge World, 17 Feb 2024)",
+    "links": [
+     {
+      "label": "Champion with Mining Laser, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-champion-with-mining-laser-2024"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599109"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/ch-painted.large.webp",
+    "width": 1453,
+    "height": 1380
+   },
+   "lowres": false,
+   "wargear": [
+    "circular-stone-saw",
+    "mining-laser"
+   ]
+  },
+  {
+   "id": "squat/ch-grey",
+   "gang": "squat",
+   "kit": "champion-with-mining-laser",
+   "file": "img/squat/ch-grey.webp",
+   "thumb": "img/squat/ch-grey.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Champion with Mining Laser, unpainted",
+   "role": "Champion (Drill Master)",
+   "loadout": "Same model, unpainted",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Champion with Mining Laser (Forge World, 17 Feb 2024)",
+    "links": [
+     {
+      "label": "Champion with Mining Laser, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/ironhead-squat-champion-with-mining-laser-2024"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599109"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/ch-grey.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/cj-painted",
+   "gang": "squat",
+   "kit": "claim-jumper",
+   "file": "img/squat/cj-painted.webp",
+   "thumb": "img/squat/cj-painted.thumb.webp",
+   "width": 1000,
+   "height": 735,
+   "label": "Claim Jumper with Techmite Autoveyer",
+   "role": "Hanger-on and Exotic Beast",
+   "loadout": "Power pick; gem extractor rig on his back",
+   "note": "Matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Claim Jumper (Forge World, 11 Aug 2023)",
+    "links": [
+     {
+      "label": "Claim Jumper, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-claim-jumper-2023"
+     },
+     {
+      "label": "Warhammer Community pre-order article",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/rtn61gys/forge-world-pre-orders-stake-claims-with-a-squat-and-his-robot-pet/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599101"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "gem-extractor",
+    "power-pick"
+   ]
+  },
+  {
+   "id": "squat/cj-panel",
+   "gang": "squat",
+   "kit": "claim-jumper",
+   "file": "img/squat/cj-panel.webp",
+   "thumb": "img/squat/cj-panel.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Claim Jumper, four detail views",
+   "role": "Hanger-on",
+   "loadout": "Close-ups of the head, pick and armour",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Claim Jumper (Forge World, 11 Aug 2023)",
+    "links": [
+     {
+      "label": "Claim Jumper, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-squat-prospectors-claim-jumper-2023"
+     },
+     {
+      "label": "Warhammer Community pre-order article",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/rtn61gys/forge-world-pre-orders-stake-claims-with-a-squat-and-his-robot-pet/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599101"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/sk-painted",
+   "gang": "squat",
+   "kit": "skalvian-explorator",
+   "file": "img/squat/sk-painted.webp",
+   "thumb": "img/squat/sk-painted.thumb.webp",
+   "width": 920,
+   "height": 850,
+   "label": "Skalvian Explorator, painted",
+   "role": "Vehicle",
+   "loadout": "Armoured hull, suspended tracks",
+   "note": "Weapons not clearly shown",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Skalvian Explorator (Forge World, 9 Dec 2023)",
+    "links": [
+     {
+      "label": "Skalvian Explorator, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/squat-prospectors-skalvian-explorer-2023"
+     },
+     {
+      "label": "Warhammer Community: Cross the Ash Wastes with the Skalvian Explorator",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/tpIhkqjc/cross-the-ash-wastes-in-short-order-with-the-skalvian-explorator-for-the-ironhead-squat-prospectors/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599098"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/sk-front",
+   "gang": "squat",
+   "kit": "skalvian-explorator",
+   "file": "img/squat/sk-front.webp",
+   "thumb": "img/squat/sk-front.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Skalvian Explorator, front view with scale figure",
+   "role": "Vehicle",
+   "loadout": "Front hull and sensor eye",
+   "note": "Black silhouette is a scale marker",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ironhead Squat Prospectors Skalvian Explorator (Forge World, 9 Dec 2023)",
+    "links": [
+     {
+      "label": "Skalvian Explorator, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/squat-prospectors-skalvian-explorer-2023"
+     },
+     {
+      "label": "Warhammer Community: Cross the Ash Wastes with the Skalvian Explorator",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/tpIhkqjc/cross-the-ash-wastes-in-short-order-with-the-skalvian-explorator-for-the-ironhead-squat-prospectors/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599098"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/sk-front.large.webp",
+    "width": 1550,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/or-painted",
+   "gang": "squat",
+   "kit": "orrin-grimjarl",
+   "file": "img/squat/or-painted.webp",
+   "thumb": "img/squat/or-painted.thumb.webp",
+   "width": 1000,
+   "height": 938,
+   "label": "Orrin Grimjarl with Techmite Exovator, painted",
+   "role": "Named character (House Agent) and Exotic Beast",
+   "loadout": "Cabled backpack rig, tool arms",
+   "note": "Beamer not identified",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+    "links": [
+     {
+      "label": "Orrin Grimjarl, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/orrin-grimjarl-last-charter-lord-of-jardlan-2023"
+     },
+     {
+      "label": "Warhammer Community: Two Brothers and a Traitor Champion",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/Tejz2y7G/saturday-pre-orders-two-brothers-and-a-traitor-champion/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599104"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/or-painted.large.webp",
+    "width": 1600,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/or-grey",
+   "gang": "squat",
+   "kit": "orrin-grimjarl",
+   "file": "img/squat/or-grey.webp",
+   "thumb": "img/squat/or-grey.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Orrin Grimjarl and Exovator, unpainted",
+   "role": "Named character and Exotic Beast",
+   "loadout": "Same models, unpainted",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+    "links": [
+     {
+      "label": "Orrin Grimjarl, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/orrin-grimjarl-last-charter-lord-of-jardlan-2023"
+     },
+     {
+      "label": "Warhammer Community: Two Brothers and a Traitor Champion",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/Tejz2y7G/saturday-pre-orders-two-brothers-and-a-traitor-champion/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599104"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/squat/or-grey.large.webp",
+    "width": 1550,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/ur-pair",
+   "gang": "squat",
+   "kit": "urson-grimjarl",
+   "file": "img/squat/ur-pair.webp",
+   "thumb": "img/squat/ur-pair.thumb.webp",
+   "width": 1000,
+   "height": 958,
+   "label": "Urson Grimjarl with Techmite Oculi",
+   "role": "Named character (Bounty Hunter) and Exotic Beast",
+   "loadout": "Jardlan 'longshot' hunting rifle raised; Oculi on a clear flying stem",
+   "note": "Matches the kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+    "links": [
+     {
+      "label": "Urson Grimjarl, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/urson-grimjarl-jardlan-nomad-hunter-2023"
+     },
+     {
+      "label": "Warhammer Community: The Squats of Jardlan seek aid",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/Ve9Dk2xM/sunday-preview-the-squats-of-jardlan-seek-aid-in-the-underhive/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599106"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "jardlan-longshot-hunting-rifle"
+   ]
+  },
+  {
+   "id": "squat/ur-panel",
+   "gang": "squat",
+   "kit": "urson-grimjarl",
+   "file": "img/squat/ur-panel.webp",
+   "thumb": "img/squat/ur-panel.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Urson Grimjarl and Oculi, detail views",
+   "role": "Named character",
+   "loadout": "Close-ups of the head, rifle and Oculi claw",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+    "links": [
+     {
+      "label": "Urson Grimjarl, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/urson-grimjarl-jardlan-nomad-hunter-2023"
+     },
+     {
+      "label": "Warhammer Community: The Squats of Jardlan seek aid",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/Ve9Dk2xM/sunday-preview-the-squats-of-jardlan-seek-aid-in-the-underhive/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599106"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/rg-painted",
+   "gang": "squat",
+   "kit": "ragnir-gunnstein",
+   "file": "img/squat/rg-painted.webp",
+   "thumb": "img/squat/rg-painted.thumb.webp",
+   "width": 669,
+   "height": 691,
+   "label": "Ragnir Gunnstein, painted, with ammo crates",
+   "role": "Named Hanger-on (Ammo-jack)",
+   "loadout": "Ammo belts and tool kit; three ammo crates",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ragnir Gunnstein, Squat Ammo-jack (Forge World, 26 Jul 2019)",
+    "links": [
+     {
+      "label": "Ragnir Gunnstein, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Ragnir-Gunnstein-Squat-Ammojack-2019"
+     },
+     {
+      "label": "Retailer page with kit text and photos",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/ragnir-gunnstein-squat-ammo-jack"
+     },
+     {
+      "label": "Bell of Lost Souls pre-order article",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2019/07/fw-pre-order-squats-return-with-ragnir-gunnstein.html"
+     }
+    ],
+    "provenance": [
+     "Photos are retailer pictures of the official product shots."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ragnir Gunnstein, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Ragnir-Gunnstein-Squat-Ammojack-2019"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/rg-grey",
+   "gang": "squat",
+   "kit": "ragnir-gunnstein",
+   "file": "img/squat/rg-grey.webp",
+   "thumb": "img/squat/rg-grey.thumb.webp",
+   "width": 669,
+   "height": 691,
+   "label": "Ragnir Gunnstein, unpainted",
+   "role": "Named Hanger-on (Ammo-jack)",
+   "loadout": "Same model, unpainted",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Ragnir Gunnstein, Squat Ammo-jack (Forge World, 26 Jul 2019)",
+    "links": [
+     {
+      "label": "Ragnir Gunnstein, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Ragnir-Gunnstein-Squat-Ammojack-2019"
+     },
+     {
+      "label": "Retailer page with kit text and photos",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/ragnir-gunnstein-squat-ammo-jack"
+     },
+     {
+      "label": "Bell of Lost Souls pre-order article",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2019/07/fw-pre-order-squats-return-with-ragnir-gunnstein.html"
+     }
+    ],
+    "provenance": [
+     "Photos are retailer pictures of the official product shots."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Ragnir Gunnstein, warhammer.com (US)",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Ragnir-Gunnstein-Squat-Ammojack-2019"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/hj-pair",
+   "gang": "squat",
+   "kit": "hagthor-jarlun-and-aster-felsturn",
+   "file": "img/squat/hj-pair.webp",
+   "thumb": "img/squat/hj-pair.thumb.webp",
+   "width": 1000,
+   "height": 809,
+   "label": "Hagthor Jarlun and Aster Felsturn",
+   "role": "Abyssal Ferryman team (Squat and human)",
+   "loadout": "Hagthor on the left; Aster on the right with a long tool-staff",
+   "note": "Official preview photo. Aster Felsturn is human, not a Squat",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+    "links": [
+     {
+      "label": "Hagthor Jarlun and Aster Felsturn, warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-abyssal-ferryman-hagthor-jarlun-and-aster-2025"
+     },
+     {
+      "label": "Warhammer Community: Two more Abyssal Ferrymen",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders, 19 April 2025",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/gslgtn17/saturday-pre-orders-the-next-wave-of-high-elves-land/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599126"
+     }
+    ],
+    "provenance": [
+     "Photos are official Warhammer Community preview shots; a Warhammer Community mark in the corner of each was painted out."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/hj-hagthor",
+   "gang": "squat",
+   "kit": "hagthor-jarlun-and-aster-felsturn",
+   "file": "img/squat/hj-hagthor.webp",
+   "thumb": "img/squat/hj-hagthor.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Hagthor Jarlun, detail views",
+   "role": "Named character (Ironhead Squat)",
+   "loadout": "Close-ups of the head, armour and tool",
+   "note": "Official preview photo. Hagthor is the Squat in the kit",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+    "links": [
+     {
+      "label": "Hagthor Jarlun and Aster Felsturn, warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-abyssal-ferryman-hagthor-jarlun-and-aster-2025"
+     },
+     {
+      "label": "Warhammer Community: Two more Abyssal Ferrymen",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders, 19 April 2025",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/gslgtn17/saturday-pre-orders-the-next-wave-of-high-elves-land/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599126"
+     }
+    ],
+    "provenance": [
+     "Photos are official Warhammer Community preview shots; a Warhammer Community mark in the corner of each was painted out."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "squat/hj-aster",
+   "gang": "squat",
+   "kit": "hagthor-jarlun-and-aster-felsturn",
+   "file": "img/squat/hj-aster.webp",
+   "thumb": "img/squat/hj-aster.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Aster Felsturn, detail views",
+   "role": "Named character (human, not a Squat)",
+   "loadout": "Close-ups of the head, armour and pistol",
+   "note": "Official preview photo. Aster is human; she is shown here only because she shares the box with Hagthor Jarlun",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+    "links": [
+     {
+      "label": "Hagthor Jarlun and Aster Felsturn, warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/necromunda-abyssal-ferryman-hagthor-jarlun-and-aster-2025"
+     },
+     {
+      "label": "Warhammer Community: Two more Abyssal Ferrymen",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/"
+     },
+     {
+      "label": "Warhammer Community: Saturday pre-orders, 19 April 2025",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/gslgtn17/saturday-pre-orders-the-next-wave-of-high-elves-land/"
+     },
+     {
+      "label": "Miniset catalogue entry",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599126"
+     }
+    ],
+    "provenance": [
+     "Photos are official Warhammer Community preview shots; a Warhammer Community mark in the corner of each was painted out."
+    ],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  }
+ ],
+ "notes": [],
+ "heroImage": "squat/g-group"
+}

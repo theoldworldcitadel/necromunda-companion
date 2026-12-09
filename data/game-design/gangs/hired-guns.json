@@ -1,0 +1,14 @@
+{
+ "schemaVersion": "1.0",
+ "id": "hired-guns",
+ "name": "Hired Guns (open to many gangs)",
+ "overview": "Hangers-on, Brutes, Hive Scum, House Agents and named characters that are not tied to one gang in the 2017-2023 rules. Each entry's role line says which gangs (law-abiding or outlaw) can hire it. Rules from the Necro-vox community reference.",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): Hired Guns, Hangers-on and Brutes",
+   "page": null,
+   "url": "https://web.archive.org/web/2024/https://necrovox.org/docs/gangs/gang-additions/"
+  }
+ ]
+}

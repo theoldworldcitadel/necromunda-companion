@@ -1,0 +1,40 @@
+{
+ "schemaVersion": "1.0",
+ "note": "Units that Games Workshop's own 'Necromunda's Most Wanted' list files under Dramatis Personae but that the rules data does not list as such.",
+ "source": {
+  "type": "web",
+  "title": "Warhammer Community: Classic characters are getting Necromunda rules (30 Jul 2026), 'Necromunda's Most Wanted' list, Dramatis Personae",
+  "page": null,
+  "url": "https://www.warhammer-community.com/en-gb/articles/xxoq2ns3/classic-characters-are-getting-free-necromunda-rules/"
+ },
+ "ids": [
+  "vespa-minx-merdena",
+  "slate-merdena",
+  "yageloth",
+  "servant-of-the-silent-ones",
+  "ragnir-gunnstein",
+  "grendl-grendlsen",
+  "orrin-grimjarl",
+  "urson-grimjarl",
+  "hagthor-and-aster",
+  "ashwood-stranger",
+  "the-headsman",
+  "krotos-hark",
+  "the-deserter",
+  "yar-umbra",
+  "yolanda-skorn",
+  "gor-half-horn",
+  "kria-kytoro",
+  "servalen-and-hardcase-cyber-mastiff",
+  "ortruum-8-8",
+  "gorshiv-hammerfist",
+  "eyros-slagmyst",
+  "belladonna",
+  "thaetos-23-2-wyrdlock",
+  "apollus-kage",
+  "rex-spires",
+  "eightfold-harvest-lord",
+  "vandoth-the-fallen",
+  "durgan-kill-fist"
+ ]
+}

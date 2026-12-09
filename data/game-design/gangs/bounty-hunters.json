@@ -1,0 +1,14 @@
+{
+ "schemaVersion": "1.0",
+ "id": "bounty-hunters",
+ "name": "Bounty Hunters (open to many gangs)",
+ "overview": "The generic Bounty Hunter and the named and Outlaw Bounty Hunters of the 2017-2023 rules that are not limited to one gang. A gang can recruit no more than one Bounty Hunter at a time.",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): Bounty Hunters",
+   "page": null,
+   "url": "https://web.archive.org/web/2024/https://necrovox.org/docs/gangs/gang-additions/hired-guns/bounty-hunters/"
+  }
+ ]
+}

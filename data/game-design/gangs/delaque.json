@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "1.0",
+ "id": "delaque",
+ "name": "House Delaque",
+ "overview": "“House Delaque, or the House of Shadow, as it is also commonly known, is one of the more unusual Clan Houses of Necromunda. Unlike the Goliath, Escher, Van Saar and Orlock Houses, that are built upon vital industries and lord their wealth and power over a substantial population of workers, or the Cawdor, who are bound together by faith and claim populations across the hive world as their own, the Delaque have no defined home and no defined industrial role within Necromundan society.” (official book text as transcribed by the Necro-vox community reference)\n\nGang composition: House Delaque follows the normal rules for Gang Composition.\n\n2017-2023 rules: House of Shadow.\n\n2026 (Necromunda Skirmish): Covered by the 2026 gang book 'Gangs of the Underhive' (listed there as 'six house gangs'). Has its own 2026 Underhive Crew boxed set (one for each of the six houses). 2026-era kits in miniatures: Delaque Underhive Crew.",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): House Delaque gang list",
+   "page": null,
+   "url": "https://web.archive.org/web/20240125042846/https://necrovox.org/docs/gangs/gang-lists/house-delaque/"
+  },
+  {
+   "type": "book",
+   "title": "House of Shadow",
+   "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+   "url": null
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: Saturday Pre-orders – Gang warfare erupts in the underhive (official)",
+   "page": "Article read on 6 Dec 2026. Earlier photo research dates the pre-order to 1 Aug 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: The Big Summer Preview – Back to the Underhive (official)",
+   "page": "Article read on 6 Dec 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/9er1rhow/the-big-summer-preview-back-to-the-underhive/"
+  }
+ ]
+}

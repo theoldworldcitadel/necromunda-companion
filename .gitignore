@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build caches and Python bytecode
+build-cache/
+__pycache__/
+*.pyc
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key

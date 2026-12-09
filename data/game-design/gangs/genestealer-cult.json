@@ -1,0 +1,26 @@
+{
+ "schemaVersion": "1.0",
+ "id": "genestealer-cult",
+ "name": "Genestealer Cult",
+ "overview": "“Few threats to the Imperium are as insidious as that posed by the Genestealer. A perfectly crafted organism, its sole purpose is to infiltrate and subvert the populations of entire worlds.” (official book text as transcribed by the Necro-vox community reference)\n\nGang composition: A Genestealer Cults gang must follow these rules when it is founded and when new fighters are added to the gang: • There must be one Leader, this may be either a Cult Adept or a Cult Alpha, chosen when the gang is first founded. • The total number of Neophyte Hybrids in the gang must always be equal to, or higher than, the total number of other fighters (Leader, Hybrid Acolytes and Aberrants) in the gang, not counting Hangers-on. • A fighter can be equipped with a maximum of three weapons. Weapons marked with an asterisk (*) take up the space of two weapons. • Any fighter may take Wargear. • Weapon accessories marked with a dagger (†) may not be combined together on the same weapon. If one such accessory is purchased for a weapon, another may not be added. During a campaign, all gangs continue to follow the above rules as new fighters are added to the gang. Additionally, the following rules apply: • A gang founded for a campaign can contain no more than two Hybrid Acolytes. Additional Hybrid Acolytes may be added to the gang during the course of the campaign. • During the course of a campaign, any fresh recruits added to the gang may be equipped with items currently held in the gang's Stash, rather than purchasing new equipment. • During the course of the campaign, gangs may gain new equipment, either by purchasing it from the Trading Post or as a result of Territory Boons. These items are added to the gang's Stash and may be distributed among fighters during any post-battle sequence: • A fighter cannot be given a new weapon of a type not allowed by their entry within this gang list. Aberrants and Neophyte Hybrids cannot be given a new weapon if it would take them above the limit of three weapons carried. • A Leader or Hybrid Acolyte can be given more than three weapons as they can have multiple Fighter cards, each representing a different 'set' of equipment, as described on page 95 of the Necromunda Rulebook. • A fighter may discard any Wargear carried when given new Wargear. Discarded Wargear is placed in the gang's Stash.\n\n2017-2023 rules: The Book of Ruin.\n\n2026 (Necromunda Skirmish): Covered by the 2026 gang book 'Gangs of the Outlands' (listed there as 'Genestealer Cults and Genestealer Corrupted Gangs').",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): Genestealer Cult gang list",
+   "page": null,
+   "url": "https://web.archive.org/web/20240125042912/https://necrovox.org/docs/gangs/gang-lists/genestealer-cult/"
+  },
+  {
+   "type": "book",
+   "title": "The Book of Ruin",
+   "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+   "url": null
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: Saturday Pre-orders – Gang warfare erupts in the underhive (official)",
+   "page": "Article read on 6 Dec 2026. Earlier photo research dates the pre-order to 1 Aug 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+  }
+ ]
+}

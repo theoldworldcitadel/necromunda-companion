@@ -1,0 +1,41 @@
+{
+ "note": "Extra words that find an entry in search. They are names used by Games Workshop's 2026 'Necromunda's Most Wanted' list or heading text (Games DESIGN Editor review); they are not shown as data.",
+ "units": {
+  "orrin-grimjarl": [
+   "R78-JAR"
+  ],
+  "urson-grimjarl": [
+   "Old Faithful"
+  ],
+  "hagthor-and-aster": [
+   "Aster Felsurn",
+   "Felsurn",
+   "Hagthor Jarlun",
+   "Hagthor Jarlun and Aster Felsurn"
+  ],
+  "kria-kytoro": [
+   "Kria the Huntress"
+  ],
+  "servalen-and-hardcase-cyber-mastiff": [
+   "KB-88",
+   "Scrutinator-Primus Servalen",
+   "Scrutinator-Primus Servalen and KB-88"
+  ],
+  "klovis-the-redeemer-and-malakev": [
+   "Deacon Malakev"
+  ],
+  "lady-haera": [
+   "Lady Haera 13th Daughter",
+   "13th Daughter"
+  ],
+  "the-prophet": [
+   "The Prophet of the Redemption",
+   "Prophet of the Redemption"
+  ]
+ },
+ "gangs": {
+  "slave-ogryns": [
+   "Free Ogryns"
+  ]
+ }
+}

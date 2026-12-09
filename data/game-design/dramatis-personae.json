@@ -1,0 +1,3864 @@
+{
+ "schemaVersion": "1.0",
+ "status": "supplied",
+ "entries": [
+  {
+   "id": "bigby-crumb",
+   "gang": "hired-guns",
+   "name": "Bigby Crumb, Ratling Slopper",
+   "category": "dramatis-personae",
+   "type": "Named Hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "Key rules: Slop Pot, Slopper, Grub's Up, Part of the Crew.",
+   "role": "Named Hanger-on; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "5+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "2"
+     },
+     {
+      "label": "T",
+      "value": "2"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "2+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "5+"
+     }
+    ],
+    "note": "Limit: 0-1. 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "maul",
+     "name": "Slop pot ladle (club)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "stub-gun",
+     "name": "Stub gun",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Lie Low",
+     "text": "While this fighter is Prone, enemy fighters cannot target them with a ranged attack unless they are within the attacking weapon's Short range. Weapons that do not have a Short range are unaffected by this rule."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Slop Pot",
+     "text": "When Bigby Crumb is hired, he brings along his Slop Pot. The Slop Pot is represented by its own model and is placed within 2\" of Bigby when he is deployed on the battlefield. The Slop Pot may be moved in the same way as a Loot casket (see the Necromunda Rulebook) and counts as cover. While within 2\" of the Slop Pot, Bigby may perform the Add Ingredients (Basic) action. When he performs this action, choose one of the following effects: • Stinger Spore Stew: Until the end of this round, friendly fighters within 2\" of the Slop Pot count as having an assist when making Recovery tests (see the Necromunda Rulebook). • Frenzon Fondue: Until the end of this round, friendly fighters within 2\" of the Slop Pot gain the Nerves of Steel and True Grit skills. • Tentacle Surprise: Until the start of Bigby's next activation, the Slop Pot counts as a Beast's Lair (see the Necromunda Rulebook). Note that Bigby does not trigger the Beast."
+    },
+    {
+     "name": "Slopper",
+     "text": "Bigby Crumb is a Slopper Hanger-on and follows the Grub's Up rule for aiding fighters In Recovery. If hired, he counts as the one Slopper a gang may include."
+    },
+    {
+     "name": "Grub's Up",
+     "text": "At the end of the Spend Experience step of the pre-battle sequence, roll a D6 for each of the gang's fighters that is In Recovery. On a roll of 6, a constant supply of good food has helped them recover more quickly – the fighter's In Recovery box on the gang roster is cleared, and they are now available for this battle."
+    },
+    {
+     "name": "Part of the Crew",
+     "text": "Unlike other Hangers-on, this fighter is always ready for a fight. As long as this fighter is part of the gang roster, they are treated just like a regular Ganger for the purposes of selecting a crew. Therefore, this fighter may be chosen or randomly selected as part of their gang's starting crew just like any other Ganger. However, just like any other Hanger-on, this fighter cannot gain any Experience or Advancements and, should they suffer a Lasting Injury that would make a change to their Fighter card, this fighter is removed from the gang roster just like any other Hanger-on."
+    }
+   ],
+   "cost": 50,
+   "background": "Bigby Crumb was once the head chef to the Archduke of House Greim, brought in from the agri-world of Pravium Secundus especially for the job. As Bigby will freely admit, he has since fallen on hard times. As the Ratling slopper tells it, he was expelled from the spire after an unfortunate incident involving a Threadneedle Worm Surprise pie. Rumours persist that the dismissal had less to do with exploding pies and more to do with the Duchess of Greim's dislike of Ratlings – who she claimed were far too small to be trustworthy. Whatever the reason for Bigby being turfed out of the spire, the nobility's loss was the underhive's gain. Down in the stinking depths of Hive Primus, Ratlings don't usually warrant a second glance, especially in places like Sump City or Heretic's Hole, where Ogryns and mutants regularly rub shoulders with Beastmen and wyrds. It was here, in the very depths of the hive, that Bigby found a new life turning aggressive sump flora and fauna into quite passable soups and stews. Unlike most sloppers, who pass themselves off as culinary experts just because they know how to siphon a water still, Bigby can actually cook. This has put him in high demand among the gangs of hive bottom. The price for hiring Bigby, though, is often joining him on one of his legendary (and equally dangerous) ingredient hunts, the Ratling delving deep into the badzones of the underhive in his search for exotic plants and animals to fill his slop pot. Some say he is merely looking to add new recipes to his repertoire, though others claim Bigby's hunts have more to do with creating the perfect dish, one good enough to win his way back into the spire.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): 0-1 Bigby Crumb, Ratling Slopper",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042739/https://necrovox.org/docs/gangs/gang-additions/hangers-on-and-brutes/hangers-on/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of the Outcast",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "doctor-arachnos",
+   "gang": "hired-guns",
+   "name": "Doctor Arachnos",
+   "category": "dramatis-personae",
+   "type": "Named Hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "Key rules: Medical Mechadendrites, Part of the Crew, Rogue Doc.",
+   "role": "Named Hanger-on; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "Limit: 0-1. 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "mesh-armour",
+     "name": "Mesh armour (5+)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "bio-scanner",
+     "name": "bio-scanner",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "laspistol",
+     "name": "Laspistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-medical-mechadendrites",
+     "name": "Medical mechadendrites",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Medicae",
+     "text": "This skill cannot be gained by a vehicle and if randomly selected, a new skill is randomly selected. This fighter may make the Treat Wounds (Basic) action: Treat Wounds (Basic): Roll a D6. On a 3+ a friendly fighter within 1\" either regains a lost Wound or loses a Flesh Wound (controlling player's choice)."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Medical Mechadendrites",
+     "text": "Doctor Arachnos' medical mechadendrites allow him to turn any location into an impromptu operating theatre. During the Recovery phase, if Doctor Arachnos is within 3\" of a Seriously Injured friendly fighter, instead of making a Recovery check for the fighter, you can make an Intelligence check for Doctor Arachnos. If the check is successful, the fighter immediately recovers from their Serious Injury just as if they had rolled a Flesh Wound on the Injury dice. If the check is failed, the fighter goes Out of Action instead. Doctor Arachnos can only aid one fighter in this way each round."
+    },
+    {
+     "name": "Part of the Crew",
+     "text": "Unlike other Hangers-on, this fighter is always ready for a fight. As long as this fighter is part of the gang roster, they are treated just like a regular Ganger for the purposes of selecting a crew. Therefore, this fighter may be chosen or randomly selected as part of their gang's starting crew just like any other Ganger. However, just like any other Hanger-on, this fighter cannot gain any Experience or Advancements and, should they suffer a Lasting Injury that would make a change to their Fighter card, this fighter is removed from the gang roster just like any other Hanger-on."
+    },
+    {
+     "name": "Rogue Doc",
+     "text": "Doctor Arachnos is a Rogue Doc Hangeron, as described on page 41. If hired, he counts as one of the two Rogue Docs a gang may include."
+    }
+   ],
+   "cost": 100,
+   "background": "Doctor Arachnos works out of the Six Clans 'Cutting Room' in Dust Falls. Both Proctor Clause Bauhein and Mistress of Coin Melerva pay the Doc well for his services, and even Narco Lord Balthazar Van Zep has been known to go to him to save the life of an especially valued associate. A slightly sinister figure, no one quite knows where Arachnos comes from; he just turned up one day in Dust Falls with his chirurgical assistant, Craven Bonesaw, in tow – the small misshapen creature thought to be the product of one of Doctor Arachnos' experiments. However, good medical aid is hard to come by in the underhive, especially of the kind Arachnos offers, and so he does a fine trade in digging out bullets and patching up ruptured organs. The Doc also has a healthy sideline in gen-hancements and organ grafting. For a modest fee, Doc Arachnos will cut an underhiver open and make 'improvements' to their physiology. Most often, these are purely practical – like implanting a Goliath pulmonary system to allow the patient to brea the toxic air, or a set of Phyrr Cat eyes so they can see in the dark. More rarely, gang leaders come to Arachnos looking for cosmetic enhancements such as ripper jack teeth or ash devil claws (which look scary but make opening a bottle of Wild Snake a small feat!). Of course, all these exotic components need to come from somewhere, and the Doc regularly signs on with gangs going down into the depths of the underhive. While Arachnos can, and does, pay for unusual organs procured by gangers, he prefers to extract them himself – rather than receive them in the battered remains of a corpse-starch ration tin wrapped in whatever dirty rag the ganger could find.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): 0-1 Doctor Arachnos",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042739/https://necrovox.org/docs/gangs/gang-additions/hangers-on-and-brutes/hangers-on/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of the Outcast",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "ragnir-gunnstein",
+   "gang": "squat",
+   "name": "Ragnir Gunnstein",
+   "category": "dramatis-personae",
+   "type": "Named Hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: a good shot (BS 3+), tough (T 4). Key rules: Ammo-jack, Gang Fighter, Surplus Ammo.",
+   "role": "Named Hanger-on; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "3\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "5+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "9+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "Limit: 0-1. 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "carapace-armour-light",
+     "name": "light carapace (4+)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Frag & krak grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "shotgun",
+     "name": "Shotgun",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "maul",
+     "name": "Wrench (club)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Munitioneer",
+     "text": "Whenever an Ammo test is failed for this model, or another model from their gang within 6\", it can be re-rolled."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Ammo-jack",
+     "text": "Ragnir is an Ammo-jack Hanger-on, as described on page 39. If hired, he counts as one of the three Ammo-jacks a gang may include."
+    },
+    {
+     "name": "Gang Fighter",
+     "text": "Unlike other Hangers-on, Ragnir is always ready for a fight. As long as he is part of the gang roster, Ragnir is treated just like a regular Ganger for the purposes of selecting a crew. Therefore, he may be chosen or randomly selected as part of his gang's starting crew just like any other Ganger. However, just like any other Hanger-on, Ragnir cannot gain any Experience or Advancements and, should he suffer a Lasting Injury that would make a change to his Fighter card, he is removed from the gang roster just like any other Hanger-on."
+    },
+    {
+     "name": "Surplus Ammo",
+     "text": "Ragnir will always provide a surplus of ammunition before heading into action. Should he be deployed as part of a starting crew, Ragnir's controlling player may deploy D3 ammo caches."
+    }
+   ],
+   "cost": 100,
+   "background": "Ragnir Gunnstein was born a noble of the Mjolnir Stronghold on its home world of Valskalf and was destined to have his name written in the sagas of his people. On the eve of his one hundredth year, however, Ragnir fell into a fratricidal blood feud with a brother Hearthguard, and was exiled from Mjolnir for all time. As an itinerant wanderer, Gunnstein served as a mercenary under all manner of masters, but after many decades he found himself at the Ring of Selene void docks that orbit Necromunda. There he chose the wrong side in a feud between a House Goliath longshore gang and one of the many fanatical Cargo Cults for the rights to handle cargo passing through the vast zero-G freight halls. Fleeing the ensuing chaos, he was very nearly eaten alive by an Ur-Ghul infestation, before being chased off-station by an angry heretek cult whose nascent techno-heresy he inadvertently exposed. At that point, Gunnstein decided it was time to retire, and so he smuggled himself into Hive Primus and struck out for the underhive with the intention of setting himself up as a weaponsmith to fund what he hoped would be a very long and quiet old age. Of course, life rarely turns out as intended, and his retirement has proven every bit as eventful as his previous career. Nonetheless, he makes a comfortable living working with a variety of underhive gangs, his skill at maintaining weapons and his keen sense of honour ensuring his services are ever in high demand. Despite his status as a hanger-on, Gunnstein rarely remains at the hideout while his current employers head out to fight, and he is well known for insisting on accompanying his latest friends into battle. Few ever demand he remain at home, for even in his retirement Gunnstein is more than capable of teaching the youngsters a thing or two about fighting.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): 0-1 Ragnir Gunnstein",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042739/https://necrovox.org/docs/gangs/gang-additions/hangers-on-and-brutes/hangers-on/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of the Outcast",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "silberlant-sevos",
+   "gang": "delaque",
+   "name": "Silberlant Sevos, Whisper Merchant",
+   "category": "dramatis-personae",
+   "type": "Named Hanger-on",
+   "tiedTo": "delaque",
+   "tieNote": "Delaque Only",
+   "summary": "Key rules: Vox Hack, Whisper Merchant, Useful Lies, Part of the Crew.",
+   "role": "Named Hanger-on; law-abiding gangs; hire: delaque",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "5+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "2"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "9+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "5+"
+     }
+    ],
+    "note": "Limit: 0-1. 2017-2023 edition rules."
+   },
+   "wargearList": null,
+   "skills": [
+    {
+     "name": "Starting skill: Lie Low",
+     "text": "While this fighter is Prone, enemy fighters cannot target them with a ranged attack unless they are within the attacking weapon's Short range. Weapons that do not have a Short range are unaffected by this rule."
+    },
+    {
+     "name": "Skills (rules)",
+     "text": "Cold And Calculating: Once per round, when making a Cool or Willpower test, this fighter may make the test against their Intelligence characteristic instead."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Vox Hack",
+     "text": "Silberlant Sevos can perform the Gather Intelligence (Double) action: • Gather Intelligence (Double): Make an Intelligence test for Silberlant Sevos. If the test is passed your opponent must reveal all gang tactics they have generated, if the test is failed your opponent must reveal a random gang tactic they have generated."
+    },
+    {
+     "name": "Whisper Merchant",
+     "text": "Silberlant Sevos is a Whisper Merchant. If hired he counts as the one Whisper Merchant a gang may include."
+    },
+    {
+     "name": "Useful Lies",
+     "text": "During both the pre-battle or post-battle sequence, a gang with a Whisper Merchant may count the result of a single D6 roll as a 6 when taking the following actions: Determine Scenario, Choose Crews (when random crew size applies), Receive Rewards (including rewards from Territories), and Seek Rare or Illegal equipment. This ability can be used only once in each sequence and, each time it is used, make a note on the gang roster. Once this ability has been used six times, the Whisper Merchant calls in their debt and the gang must pay the hiring fee again or remove the Whisper Merchant from their gang roster."
+    },
+    {
+     "name": "Part of the Crew",
+     "text": "Unlike other Hangers-on, this fighter is always ready for a fight. As long as this fighter is part of the gang roster, they are treated just like a regular Ganger for the purposes of selecting a crew. Therefore, this fighter may be chosen or randomly selected as part of their gang's starting crew just like any other Ganger. However, just like any other Hanger-on, this fighter cannot gain any Experience or Advancements and, should they suffer a Lasting Injury that would make a change to their Fighter card, this fighter is removed from the gang roster just like any other Hanger-on."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Delaque Only"
+    },
+    {
+     "name": "Starting equipment",
+     "text": "none"
+    }
+   ],
+   "cost": 80,
+   "background": "As much as they would like their enemies to believe otherwise, the Delaque do not have a monopoly on the Necromundan secrets trade. Within Hive Primus, mysterious agents such as Nemo the Faceless move in the shadows dealing in rumours, while Hive Temenos boasts the Conclave of Truth, fallen priests whose sacrament is the lies they spread. Sevos the Infotek has made himself one of this esteemed company. An exile from House Van Saar, Sevos sought to merge his mind with the sacred STC, creating a synaptic-inload interface to extract his consciousness. Unfortunately for Sevos the STC rejected his attempts, leaving him shattered in both body and mind. His former brothers and sisters within the House of Artifice dumped his remains in the depths of the underhive, striking his true name from their records for his breaking of the Three Laws. While Sevos' experiment might have failed to merge his mind with the STC, it did have unexpected results. While he lay in refuse, his body dying and his thoughts unravelling, he discovered he could see the electronic soul of the hive all around him. Not only could he see it, but he could also interact with its systems. Reaching out and taking control of a clade of maintenance servitors, he had the base creatures carry him to safety and bring nourishment for his failing body. Over cycles, he took control of more hive systems, using plundered tech to build himself a suspensor chair to carry his body and protect it from harm. It was not long before Sevos discovered that, in addition to manipulating nearby hive systems, he could also steal data secrets as they were transmitted along the electro highways of the towering city. Washing away any trace of his past, Sevos set himself up as a Whisper Merchant, growing rich from his trade in information. When the Great Darkness tore apart the social fabric of Necromunda, Sevos was one of the first to see it coming and took refuge in his underhive hideout, remotely manipulating events from the shadows. Later, when he heard the first whispers of the Prophet and the great pilgrimage that would follow, he saw an opportunity to fulfil his ambition to merge with the Van Saar STC… and take his revenge on the Clan that had left him to die.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): 0-1 Silberlant Sevos, Whisper Merchant",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042739/https://necrovox.org/docs/gangs/gang-additions/hangers-on-and-brutes/hangers-on/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Ruins of Jardlan",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "mad-dog-mono",
+   "gang": "hired-guns",
+   "name": "Mad Dog Mono",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 3+).",
+   "role": "Named Hive Scum; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "stub-gun",
+     "name": "Stub gun",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "furance-plates",
+     "name": "Furnace plates (boiler plate armour)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "grab hook",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Dodge",
+     "text": "If this fighter suffers a wound from a ranged or close combat attack, roll a D6. On a 6, the attack is dodged and has no further effect; otherwise, continue to make a save or resolve the wound as normal. If the model dodges a weapon that uses a Blast marker or Flame template, a roll of 6 does not automatically cancel the attack – instead, it allows the fighter to move up to 2\" before seeing if they are hit. They cannot move within 1\" of an enemy fighter"
+    },
+    {
+     "name": "Starting skill: Escape Artist",
+     "text": "When this fighter makes a Retreat (Basic) action, add 2 to the result of their Initiative test (a natural 1 still fails). Additionally, if this fighter is Captured at the end of a battle, and if they are equipped with a skinblade, they may add 1 to the result of the dice roll to see if they can escape during the Rescue Mission scenario."
+    }
+   ],
+   "specialRules": null,
+   "cost": 90,
+   "background": null,
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Mad Dog Mono",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    }
+   ]
+  },
+  {
+   "id": "tess-arc-up",
+   "gang": "goliath",
+   "name": "Tess 'Arc-up'",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": "goliath",
+   "tieNote": "Forge Born. Goliath only",
+   "summary": "On the table: tough (T 4), fast (M 6\"). Key rules: Wired.",
+   "role": "Named Hive Scum; law-abiding gangs; hire: goliath",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "6\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "2+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "storm-welder",
+     "name": "Storm-welder",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "furance-plates",
+     "name": "Furnace plates",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Clamber",
+     "text": "When this fighter climbs, the distance they move is not halved. In other words, they always count as climbing up or down a ladder. Move freely through ductways without spending a Crawl Through (Double) action."
+    },
+    {
+     "name": "Starting skill: Sprint",
+     "text": "If this fighter makes two Move (Simple) actions when activated during a round, they can use the second to Sprint. This lets them move at double their Movement characteristic for the second Move (Simple) action."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Wired",
+     "text": "Can re-roll Initiative tests (enhanced nervous system making reflexes lightning fast)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Forge Born. Goliath only"
+    }
+   ],
+   "cost": 90,
+   "background": "Tess is reckless, even for a Goliath Forge-born. So reckless in fact that she has been a prospect far longer than most, even the most savage Vatborn Goliath gangs finding her too dangerous to have around for long. Somehow though, Tess has survived every dumb thing she has ever done, whether it is climbing the hive shell barehanded, her custom storm- welder slung over her back and the ash winds trying to snatch her away into oblivion, or taking on whole gangs all by herself, charging into their ranks before letting loose with her weapon. Tess doesn't know why she is the way she is, though those who have fought alongside her – and lived – suspect it is the lightning in her blood. Tess' batch suffered a vat malfunction during their gestation, a grid overload pumping hundreds of gigawatts of electricity into her amneotank. Of all her vat brothers and sisters, Tess alone survived, and even from birth she displayed strange qualities. Faster and more erratic than other Goliaths, she quickly took to the role of a shell-runner, climbing the hive's sides and repairing its plasteel and ceramite skin, usually under the most horrific of circumstances. Her quick reactions and boundless energy kept her alive when many of her peers perished in ash storms or fatal falls. The danger of the shell though was not enough for Tess, and she soon started hiring herself to gangs for underhive brawls. Her skill with a storm- welder and fearlessness has made her respected by many gangs, though none have seen fit to sign her on. Tess is gathering a following of her own, however, and the day may yet come when she runs her own crew, filled with wild prospects like herself.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Tess 'Arc-up'",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "House of Chains",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "grub-targeson",
+   "gang": "hired-guns",
+   "name": "Grub Targeson",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: a good shot (BS 3+).",
+   "role": "Named Hive Scum; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "8+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "shotgun",
+     "name": "Shotgun (scatter, executioner)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "frag-grenade",
+     "name": "Frag grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Knife",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Backstab",
+     "text": "Any weapons used by this fighter with the Melee trait also gain the Backstab trait. If they already have this Trait, add 2 to the attack's Strength rather than the usual 1 when the Trait is used. If benefiting from this skill, apply an additional -1 AP."
+    },
+    {
+     "name": "Starting skill: Evade",
+     "text": "If an enemy targets this fighter with a ranged attack, and this fighter is Standing and Active and not in partial cover or full cover, there is an additional -1 modifier to the hit roll, or a -2 modifier if the attack is at Long range."
+    },
+    {
+     "name": "Starting skill: Infiltrate",
+     "text": "If this fighter should be set up at the start of a battle, they may instead be placed to one side. Then, immediately before the start of the first round, their controlling player may set them up anywhere on the battlefield that is not visible to any enemy fighters, and not within 6\" of any of them. If both players have fighters with this skill, take turns to set one up, starting with the winner of a roll-off. Infiltrate can break many scenarios. In those cases, make 2 move actions before the 1st round instead."
+    }
+   ],
+   "specialRules": null,
+   "cost": 105,
+   "background": null,
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Grub Targeson",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    }
+   ]
+  },
+  {
+   "id": "d060-k13",
+   "gang": "orlock",
+   "name": "D060-K13",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": "orlock",
+   "tieNote": "Orlock only",
+   "summary": "On the table: skilled in close combat (WS 3+), tough (T 4). Key rules: Tenacious, Digi-Weapon Arsenal, Wandering Hound.",
+   "role": "Named Hive Scum; law-abiding gangs; hire: orlock",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "Cool is 7+ on the Necro-vox card (House of Iron). The Ultimate Rules compilation prints 6+ (in v1.0 and v2.1), and no other independent source was found. Check your copy of the book. 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "shock-bite",
+     "name": "Shock Bite",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Digi-autopistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Digi-hand flamer",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Digi-frag grenade",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Hardcase: light carapace (4+) & respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Big Brother",
+     "text": "Whilst this fighter is Standing and Active, any friendly fighter with the Gang Fighter (X) special rule that is within 9\" and line of sight of this fighter may use this fighter's Cool characteristic for Nerve tests instead of their own."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Tenacious",
+     "text": "If taken Out of Action while not yet activated this round, this fighter is not removed from the battlefield until after completing its activation."
+    },
+    {
+     "name": "Digi-Weapon Arsenal",
+     "text": "When activating, choose a single digi-weapon (to arm). No other digi weapon can be used until the start of this fighter's next activation."
+    },
+    {
+     "name": "Wandering Hound",
+     "text": "This is an individual fighter (not a pet and not attached to another fighter)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Orlock only"
+    }
+   ],
+   "cost": 115,
+   "background": "The art of creating cyber-mastiffs is far from exact, and not all cyber-mastiffs are created equal. Some are merely slightly enhanced versions of underhive mongrels, while others, such as D060-K13, are technological terrors. Built from the remains of one of Lord Morrow's scrap hounds, the hardcase cyber-mastiff D060-K13 was designed by the outcast Van Saar Archeotek Von Buren. Buren built 13 such dogs for the Orlocks as part of his payment for their protection from his clan, all exceptionally large specimens and each equipped with the added gifts of enhanced exo-armour and a collection of concealed digi-weapons. Of these beasts, D060-K13 is the only one known to still function. After years of faithful service to Lord Morrow, D060-K13 vanished into the wastes, following the call of some imagined voice and making newfriends at every stop, before disappearing once more. Even today, after many years, stories still filter back to Crucible that tell of the cyber-mastiff turning up to help gangs in need, before disappearing again into the outlands or underhive.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): D060-K13",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "House of Iron",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "rattus-tatterskin",
+   "gang": "cawdor",
+   "name": "Rattus Tatterskin",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": "cawdor",
+   "tieNote": "Cawdor only",
+   "summary": "Key rules: My Little Friends, Articles of Faith (1), Questionable Morals.",
+   "role": "Named Hive Scum; law-abiding gangs; hire: cawdor",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "1"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "heavy-stubber",
+     "name": "Heavy Stubber",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Fearsome",
+     "text": "If an enemy wishes to make a Charge (Double) action that would result in them making one or more close combat attacks against this fighter, they must make a Willpower test before moving. If the test is failed, they cannot move and their activation ends immediately."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "My Little Friends",
+     "text": "Enemies ending an activation in B2B suffer D6 S1 hits. When activated, pass a Willpower test or gain Insanity (until the start of his next activation)."
+    },
+    {
+     "name": "Articles of Faith (1)",
+     "text": "Generates a number of Faith dice (as shown in parentheses). Can perform Articles of Faith (Path of the Doomed)."
+    },
+    {
+     "name": "Questionable Morals",
+     "text": "Can be hired regardless of alignment (Law Abiding & Outlaw)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Cawdor only"
+    }
+   ],
+   "cost": 90,
+   "background": "Within the Redemption the worship of false idols is a grievous heresy, and the Word-Keepers are swift to punish those who see the divine in unsanctioned places. This, of course, does not stop members of Clan Cawdor from making effigies to the God-Emperor from hive detritus or building shrines beneath particularly auspicious looking gunk- stains. Then there are men such as Rattus Tatterskin, who hear the Emperor's voice in the incessant squeaking of his rats. Tatterskin claims to have spoken with the spirit of the Emperor, who he says inhabits the body of a gigantic rat, deep in the depths of the underhive. The 'Emperor' sent some of his servants to Tatterskin, so that the Cawdor scum might understand his divine will. As it turns out, the divine will of the Rat-Emperor is that the hive be purged of the enemies of the Redemption, something Tatterskin has taken to with great vigour.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Rattus Tatterskin",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "House of Faith",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "queen-lorsha",
+   "gang": "hired-guns",
+   "name": "Queen Lorsha, Hive Scum",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: 2 wounds. Key rules: Outlaw.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "6+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "6+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": null,
+     "name": "Disturbing Aura (counts as a Cutter's Mask)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-bone-sceptre",
+     "name": "Bone Sceptre",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flensing-knife",
+     "name": "Flensing Knife",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Bloodlust",
+     "text": "Consolidate 2\" after performing a Coup de Grace."
+    },
+    {
+     "name": "Starting skill: Step Aside",
+     "text": "If the fighter is hit in close combat, the fighter can attempt to step aside. Make an Initiative test for them. If the test is passed, the attack misses. This skill can only be used once per enemy in each round of close combat – in other words, if an enemy makes more than one attack, the fighter can only attempt to step aside from one of them."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Outlaw",
+     "text": "Queen Lorsha of Skullhole is an Outlaw Hired Gun."
+    }
+   ],
+   "cost": 100,
+   "background": "Once, Lorsha was a Pale Consort of the Mercator Pallidus, but when her family was struck down by the neuron plague and Lorsha was somehow spared she could not bring herself to dispatch her now-undead brothers and sisters. Instead she herded them downhive, seeking out a remote settlement to call home. Eventually Lorsha and her family came upon the town of Skullhole, a collective of hard-working holesteaders living in the depths of the badzones. After foolishly opening their gates for the former Pale Consort, the locals were then given the choice to succumb to the plague or feed Lorsha's family, and it was not long before Lorsha alone drew breath within Skullhole. For a time all was well in Skullhole. Lorsha kept her family fed on unsuspecting travellers and lost gangers while making sure they didn't wander off into the badzones and get lost. Then the voices started. At first Lorsha thought it was her family talking to her and welcomed the break in their long silence. But in time she came to realise it was someone else, or something else, communing with her from the beyond. The voice convinced her she should spread the neuron plague to others and that everyone deserved the blessing of its terrible sickness. Leaving Skullhole behind Lorsha took up her bone sceptre and knives, the ancient implements of the Pale Consorts, and set out to find allies who would help her spread the disease that still burned in her veins.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Queen Lorsha, Hive Scum",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Ruin",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "psyreena-skar",
+   "gang": "hired-guns",
+   "name": "Psyreena Skar",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 3+), 2 wounds. Key rules: Wyrd Powers (Unsanctioned).",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "6+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Knife",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": null,
+   "specialRules": [
+    {
+     "name": "Wyrd Powers (Unsanctioned)",
+     "text": "Telekinesis: Psychic Shockwave (Basic)."
+    }
+   ],
+   "cost": 105,
+   "background": "A gang has to be truly desperate to hire Psyreena Skar. Unstable and unpredictable, she sells her fickle psychic gifts to gangs willing to pay her price – though offers no guarantees as to what will happen when she opens her mind to the Warp. Even when attempting to suppress her powers Psyreena is uncomfortable to be around; always muttering to herself, arguing with her shadow or telling those she's just met how sorry she is about their impending demise. Psyreena was not always so broken, however, and not so long ago she was a Holesteader's daughter working the ashwash below Dust Falls. One day, when digging in the furthest point of her Da's holestead, she found a strange ornate jar buried in the ash. It looked far too fine to have come from the underhive, and so she took it back to her father thinking they might be able to sell it to the local Guilders for a few creds. That evening, as the family sat around their rad-hearth admiring Psyreena's find, the jar mysteriously opened. Peering inside, they discovered a strange pinkish substance suffused with a fragrant smell. Psyreena's little brother was the first to scoop out a mouthful and within moments the starving family was feasting on the contents. Unbeknownst to the family, the relic was one of the lost jars of Mung, and the contents the preserved brain of Kookym Corleepyn, Astropath to the lost House of Mung. This oddity might have passed unnoticed by the family if not for the latent psychic spark it awoke in Psyreena. Reflexively she opened her mind to the Immaterium and in that moment incinerated her family and their holestead in a single explosion of power. Since that day she has wandered the underhive as an unsanctioned psyker, staying ahead of the authorities and selling her services to those more afraid of their enemies than having a loose cannon like Psyreena around.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Psyreena Skar",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "jorth-slither",
+   "gang": "hired-guns",
+   "name": "Jorth Slither",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 3+), 2 wounds. Key rules: Outlaw.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "5+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "5+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "6+"
+     },
+     {
+      "label": "Wil",
+      "value": "9+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "filter-plugs",
+     "name": "filter plugs",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "lho-sticks",
+     "name": "lho sticks",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "autopistol-card-profile",
+     "name": "Autopistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "throwing-knives-card-profile",
+     "name": "Throwing knives",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "shock-baton",
+     "name": "Shock baton",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Backstab",
+     "text": "Any weapons used by this fighter with the Melee trait also gain the Backstab trait. If they already have this Trait, add 2 to the attack's Strength rather than the usual 1 when the Trait is used. If benefiting from this skill, apply an additional -1 AP."
+    },
+    {
+     "name": "Starting skill: True Grit",
+     "text": "When making an Injury roll for this fighter, roll one less Injury dice (for example, a Damage 2 weapon would roll one dice). Against attacks with Damage 1, roll two dice – the player controlling the fighter with True Grit can then choose one dice to discard before the effects of the other are resolved."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Outlaw",
+     "text": "Jorth Slither is an Outlaw Hired Gun."
+    }
+   ],
+   "cost": 115,
+   "background": "Jorth Slither is an entrepreneur of underhive enterprise, if there is a chance to make some creds then Jorth is never far away, though it often gets him into trouble. After being turfed out of his Guilder family, he headed off down- hive looking for a good score. What he found was a corpse surrounded by goo. Without the good sense to leave the find alone, Jorth started rummaging around in the corpse's pockets. His last conscious thought was his hand closing around something slimy and warm before his brain switched off. When Jorth came to the first thing he did was reach up to feel his head, that his right arm was now a long knot of tentacles was his first clue something was amiss. To his horror, one side of his torso had been consumed by some alien growth; twitching tentacles bursting out of his flesh like a thicket of worms. Some men might have been broken by such a turn of events. Jorth, however, saw opportunity instead of madness. It was not long before he was running Scab Town for the Black Network, joining gangs not afraid of working with a mutie and rallying the malformed against Imperial authority.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Jorth Slither",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Ruin",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "cor-two-guns-coran",
+   "gang": "hired-guns",
+   "name": "Cor 'Two-Guns' Coran",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: strong (S 4), 2 wounds.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "6+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "4"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "autopistol",
+     "name": "2x Autopistol (with manstopper)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "forged-guilder-seal",
+     "name": "Forged Guilder Seal",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Gunfighter",
+     "text": "If this model uses the Twin Guns Blazing rule to attack with two weapons with the Sidearm trait, they do not suffer the -1 penalty to their hit rolls and can, if they wish, target a different enemy model with each weapon with the Sidearm trait."
+    },
+    {
+     "name": "Starting skill: Inspirational",
+     "text": "If a friendly model within 6\" of this model fails a Cool test, make a Leadership test for this model. If the Leadership test is passed then the Cool test also counts as having been passed."
+    }
+   ],
+   "specialRules": null,
+   "cost": 120,
+   "background": "In the underhive, obesity is often a sign of status. Massive Chain Lords, hulking crime bosses and rotund guilders all display their wealth by proving not only do they have enough to eat, but they can actually eat to excess. Then there are those like Cor 'Two-Guns' Coran, who are just fat – or big boned as he insists. A clanless gutter-born bullet scavenger from Dead End Pass, Cor probably wouldn't have ever amounted to much if it hadn't been for a chance encounter with a Ratskin shaman out in the badzones. While hunting in the ash drifts for usable rounds, Cor came upon an ancient Ratskin surrounded by slavering ripper jacks. In a rare moment of bravery and selflessness Cor ran to the old man's aid, saving him from the rippers' jaws. In return the shaman told Cor he had looked into his soul and seen he was the offspring of a mighty hero of the underhive and destined for greatness. Cor immediately made the leap of logic that the shaman could only be talking of none other than Bull Gorg, ex-pit fighter and once overlord of Dead End Pass. Surely the hefty Bull, with whom Cor undoubtedly shared a physique, had to be his father, and it was up to Cor to carry on the legacy of Bull's failed servile uprising. Unwilling to cut off his arms and replace them with chainsaws like his 'father', Cor instead took up a pair of battered autopistols, earning him the nickname Two-Guns – a nickname he largely gave himself and is forced to constantly remind people of. Allying himself with Balthazar's Black Network, Cor enthusiastically fights for the rights of the common people in Dead End Pass and has made a name for himself as a rabble rouser. The Narco Lords are more than willing to placate Cor with promises that his jobs are in the spirit of Bull's 'free' underhive if it means 'Two-Guns' continues to make life hard for the Guilders.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Cor 'Two-Guns' Coran",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "jonny-razor",
+   "gang": "hired-guns",
+   "name": "Jonny Razor",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 2+), 2 wounds.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "6+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "5+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "9+"
+     },
+     {
+      "label": "Int",
+      "value": "9+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "throwing-knives",
+     "name": "Throwing knives",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "photo-goggles",
+     "name": "photo-goggles",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Bladed Cyber Arm (same as Gem extractor)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Combat Master",
+     "text": "The fighter never suffers penalties to their hit rolls for interference, and can always grant assists, regardless of how many enemy fighters they are engaged with."
+    },
+    {
+     "name": "Starting skill: Evade",
+     "text": "If an enemy targets this fighter with a ranged attack, and this fighter is Standing and Active and not in partial cover or full cover, there is an additional -1 modifier to the hit roll, or a -2 modifier if the attack is at Long range."
+    }
+   ],
+   "specialRules": null,
+   "cost": 125,
+   "background": "Jonny is one of the rare few to ever cross Balthazar Van Zep and live to tell the tale. A low level street dealer from Guilder Crossing, Jonny was 'absorbed' by Balthazar's Black Network when the latter took over Dust Falls. Who was in charge of the local chem trade didn't mean a lot to a scrut like Jonny, and for a time he managed to avoid the attention of his betters. Then, one fateful day Jonny got in the way of Lothar Hex. Ordinarily such a mishap would have meant a free bolt round lobotomy, but on this day, Jonny accidentally stumbled out of a drinking hole and knocked Hex down, saving the infamous killer from a sniper's bullet. Dragged before Balthazar, Jonny would still have likely faced summary skinning or ash blasting if not for the presence of Erasmus the Mangler, Balthazar's resident rogue doc. The Mangler happened to be looking for test subjects, after he had acquired a broken Murder Servitor via the Cold Trade and wanted to see if he could graft its limbs onto a live person. As Balthazar was in a rare good mood, he agreed, and Jonny was dragged off to the Mangler's operating table. Whether it was Erasmus' fear of failing Balthazar, or just natural underhive hardiness, Jonny survived the operation, stumbling out of the doc's workshop with a bladed cyber arm, a whirring bionic eye and numerous internal 'upgrades'. Taking the name Jonny Razor, for his deadly new appendage, the scummer headed back to Guilder Crossing. Within a few cycles he had risen up the ranks, due in no small part to his new gifts. It was also at this time Jonny discovered the 'obedience' organs the Mangler had put inside him, his own body rebelling against him if he tried to go against the Narco Lord's wishes. Now Balthazar loans Jonny out to gangs for extra muscle, and to show off the benefits and drawbacks of loyalty to the Black Network.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Jonny Razor",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "estus-jet",
+   "gang": "hired-guns",
+   "name": "Estus Jet",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: 2 wounds.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "5+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "autopistol",
+     "name": "Autopistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "throwing-knives",
+     "name": "throwing knives",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "stiletto-knife",
+     "name": "stiletto knife",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Combat Master",
+     "text": "The fighter never suffers penalties to their hit rolls for interference, and can always grant assists, regardless of how many enemy fighters they are engaged with."
+    },
+    {
+     "name": "Starting skill: Parry",
+     "text": "The fighter can parry attacks as though they were carrying a weapon with the Parry trait. If they already have one or more weapons with this Trait, they can parry one additional attack."
+    }
+   ],
+   "specialRules": null,
+   "cost": 130,
+   "background": "As Esmerelda, Holdmother of the Dust Falls Deep 9 Orphanarium, tells it, she found Jet under an overturned cart in the aftermath of what appeared to be a Ratskin ambush on some green hivers. There was little left of the hivers, the area splattered in blood and littered with body parts. The only clue to the child's identity was a tarnished collar around her neck, the only legible letters on it _EST SU_JE_T. Jet was taught all the skills she needed to survive by Esmerelda. These were skills all the girls of the Deep 9 learned, like how to break someone's neck with a dropkick, the kill points on an ash devil, and how to tell the difference between Second Best that'll kill you and Second Best that will only make you blind. The best of Esmerelda's girls could then expect good jobs as Guilder guards, or hired guns – with creds going back to Esmerelda of course. Jet, however, decided to take another path. Using her talents she got in with the Archwerks Overboss Gideon Scav to become his right-hand woman. It was not long before Jet was running Gideon's racket out of Dust Falls and moving shipments of counterfeit wargear and weapons. This gave her ample opportunities to indulge in her favoured pastime – killing fools. She claims to sell the fastest bullets in the underhive, and challenges any potential customers to prove her wrong. Unsurprisingly, between Jet yelling 'RUN!' and her squeezing the trigger, her claims have remained intact.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Estus Jet",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "vunder-gorvos",
+   "gang": "hired-guns",
+   "name": "Vunder Gorvos",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 2+), 2 wounds.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "5+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "7+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "9+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "stub-gun",
+     "name": "2x stub guns",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "shotgun",
+     "name": "shotgun (solid & scatter)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "sword",
+     "name": "sword",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Rain Of Blows",
+     "text": "This fighter treats the Fight action as Fight (Simple) rather than Fight (Basic). In other words, this fighter may make two Fight (Simple) actions when activated. Allow the fighter to make 2 consecutive Fight actions when charging (and potentially receiving 2 reaction attacks as well)."
+    },
+    {
+     "name": "Starting skill: Step Aside",
+     "text": "If the fighter is hit in close combat, the fighter can attempt to step aside. Make an Initiative test for them. If the test is passed, the attack misses. This skill can only be used once per enemy in each round of close combat – in other words, if an enemy makes more than one attack, the fighter can only attempt to step aside from one of them."
+    }
+   ],
+   "specialRules": null,
+   "cost": 145,
+   "background": "Vunder is part of the self-styled nobility of the underhive. Decades ago three crime families took over Two Tunnels, Draek's Gantry and the Grey Wastes Trading Post. Together they formed a triumvirate to rule over the three settlements and the dozen or so surrounding domes between the Dust Falls drop and the Ash Gates interchange. Against the odds, the families didn't turn on each other or fall prey to criminal rivals. Instead, they managed to endure until their children grew up to inherit the lands of their parents. The Gorvos family runs Two Tunnels alongside the Faebrun and Kaorka clans, and Vunder is heir apparent to the Gorvos line. Unfortunately for the Gorvos family, Vunder is an idiot. Clad in underhive finery, Vunder genuinely believes himself a hive noble. He apes any uphive fashions or affectations he happens to hear about, and goes out his way to antagonise Guilders and Enforcers who don't properly 'respect' his position. Needless to say, he is universally despised and has survived only by virtue of his linage. Vunder's sister, Gaen, has been working for years to rid her family of him. On the pretext of having him prove his noble superiority, Gaen organises 'alliances' with local gangs, whereby Vunder will accompany them on business important to the family. So far, Vunder has been 'hired' out to numerous local factions, though much to Gaen's frustration, has yet to get himself killed.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Vunder Gorvos",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "gaen-the-gunk-queen-gorvos",
+   "gang": "hired-guns",
+   "name": "Gaen 'The Gunk Queen' Gorvos",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: 2 wounds. Key rules: Gorvos Twins (Twins of the Two Tunnels).",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "5+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "6+"
+     },
+     {
+      "label": "Wil",
+      "value": "8+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "autogun",
+     "name": "Autogun",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "throwing-knives",
+     "name": "throwing knives",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "sword",
+     "name": "sword",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "gunk-bomb",
+     "name": "gunk bomb",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "mesh-armour",
+     "name": "Mesh armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Backstab",
+     "text": "Any weapons used by this fighter with the Melee trait also gain the Backstab trait. If they already have this Trait, add 2 to the attack's Strength rather than the usual 1 when the Trait is used. If benefiting from this skill, apply an additional -1 AP."
+    },
+    {
+     "name": "Starting skill: Nerves Of Steel",
+     "text": "When the fighter is hit by a ranged attack, make a Cool test for them. If it is passed, they may choose not to become Prone and Pinned."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Gorvos Twins (Twins of the Two Tunnels)",
+     "text": "This fighter can be chosen as an Outcast Leader with the following effects: • Gaen Gorvos: Leader with Mastermind (skill set) • Vunder Gorvos: Champion with Survivor (skill set). • Affiliation: Recidivist (Criminal Organisation). • Gunk Bombs: All members of the gang can take Gunk Bombs for 20 credits."
+    }
+   ],
+   "cost": 150,
+   "background": "It's difficult to find entitled and spoiled underhivers, given the crushing poverty and endemic violence of their surroundings – though they do exist. Gaen 'the Gunk Queen' Gorvos is one such anomalous individual; a pauper princess who has risen to control the notorious Gorvos clan of the Two Tunnels triumvirate. Gaen shares some of the traits of a junk noble with her brother Vunder, though unlike Vunder, she has no delusions about the world she inhabits. She knows the only way for the Gorvos clan to hold onto power is through fear and violence; that and getting rid of her stupid brother. While Vunder swans about pretending to be Two Tunnels royalty (if there were such a thing), Gaen is getting on with the business of making creds. It is not for her overuse of 'McSkav's Mohawk Grease' that Gaen is called the Gunk Queen. One of Gorvos' major holdings is the Two Tunnels' Gunk Tank, a vast reserve of fermented run-off from Hive City that has kept the settlement in creds for centuries. As the Gunk Queen of Two Tunnels, Gaen makes it her personal mission to oversee the gunk trade and crack down on anyone with designs on her turf. She often hires on to gangs to oversee operations personally, furnishing her companions with gunk rounds and gunk bombs if they run off the competition. For the last few years Gaen has been involved in a clandestine war with the crime boss Balthazar, who has his own designs on Two Tunnels. More than one of Balthazar's agents has even gotten a first-hand look at the prize their employer is trying to claim – as Gaen personally drowns them in the gunk tank. Recently, the conflict has escalated as Gaen's brother Vunder has been (quite unwillingly) working with Balthazar's gangs, forcing Gaen to redouble her efforts to rid herself of her annoying sibling.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Gaen 'The Gunk Queen' Gorvos",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Judgement",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "abomination-of-badzone-12",
+   "gang": "hired-guns",
+   "name": "Abomination of Badzone 12",
+   "category": "dramatis-personae",
+   "type": "Named Hive Scum",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 3+), tough (T 5), strong (S 5), 4 wounds. Key rules: Mindless Beast, Outlaw, Chaotic.",
+   "role": "Named Hive Scum; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "-"
+     },
+     {
+      "label": "S",
+      "value": "5"
+     },
+     {
+      "label": "T",
+      "value": "5"
+     },
+     {
+      "label": "W",
+      "value": "4"
+     },
+     {
+      "label": "I",
+      "value": "5+"
+     },
+     {
+      "label": "A",
+      "value": "4"
+     },
+     {
+      "label": "Ld",
+      "value": "-"
+     },
+     {
+      "label": "Cl",
+      "value": "-"
+     },
+     {
+      "label": "Wil",
+      "value": "-"
+     },
+     {
+      "label": "Int",
+      "value": "-"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": null,
+     "name": "The ever-mutating hide of the Abomination of Badzone 12 grants it a save equivalent to wearing heavy carapace armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-ferocious-jaws",
+     "name": "Ferocious Jaws",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-claws-tentacles-and-other-strange-appendages",
+     "name": "Claws, tentacles and other strange appendages",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Fearsome",
+     "text": "If an enemy wishes to make a Charge (Double) action that would result in them making one or more close combat attacks against this fighter, they must make a Willpower test before moving. If the test is failed, they cannot move and their activation ends immediately."
+    },
+    {
+     "name": "Starting skill: True Grit",
+     "text": "When making an Injury roll for this fighter, roll one less Injury dice (for example, a Damage 2 weapon would roll one dice). Against attacks with Damage 1, roll two dice – the player controlling the fighter with True Grit can then choose one dice to discard before the effects of the other are resolved."
+    },
+    {
+     "name": "Starting skill: Unstoppable",
+     "text": "Before making a Recovery test for this fighter in the End phase, roll a D6. If the result is 4 or more, one Flesh Wound they have suffered previously is discarded. If they do not have any Flesh Wounds, and the result is a 4 or more, roll one additional dice for the Recovery test and choose one to discard."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Mindless Beast",
+     "text": "The only actions the Abomination of Badzone 12 can make are Move, Charge, Fight and Coup de Grace. Any Cool or Willpower checks made for the Abomination of Badzone 12 automatically pass, but any Leadership or Intelligence checks automatically fail."
+    },
+    {
+     "name": "Chaotic",
+     "text": "The Abomination of Badzone 12 can only be hired by Corpse Grinder Cult, Helot Chaos Cults or Chaos Corrupted gangs."
+    },
+    {
+     "name": "Outlaw",
+     "text": "The Abomination of Badzone 12 is an Outlaw Hired Gun."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Chaotic only"
+    }
+   ],
+   "cost": 280,
+   "background": "There are things that live in the depths of the hive that defy explanation or classification. These are horrors so vile that they seem to instinctively seek the darkness as if they know their very presence is anathema to the light of the God-Emperor. The Abomination of Badzone 12 is such a stain upon decency and reason. A crawling, slithering, staggering thing of claws and tentacles and eyes, the Abomination lives in the depths of Hive Primus. In the dark cycles of power-down it sometimes creeps up from its lair, looking for more satisfying fare than mutant or rat. Blood-spattered holesteads and ravaged caravans are left in its wake, possessions and goods left behind, but every scrap of meat and bone consumed. The Abomination has even destroyed fledgling settlements, those who thought themselves safe from raiders only to perish beneath the claws of the gigantic spawn. Underhive rumour has it that the Abomination is the remains of the Cult of the Sump Mother, a malefic church based upon the worship of the sump as a living god. Fused by their profane deity into a single howling entity, the Abomination feeds upon itself in its madness, fanged mouths biting into screaming faces as scythed limbs drag it through the hive. Sometimes cults lure the Abomination out with promises of food, intent on loosing it against their foes. Though this is not without peril, and the cult might just as easily find themselves to be the Abomination's prey.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Abomination of Badzone 12",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042842/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hive-scum/"
+    },
+    {
+     "type": "book",
+     "title": "The Book of Ruin",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "ajex-gorgoth",
+   "gang": "goliath",
+   "name": "Ajex Gorgoth",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "goliath",
+   "tieNote": "Goliath only",
+   "summary": "On the table: skilled in close combat (WS 2+), tough (T 4), strong (S 5), 3 wounds.",
+   "role": "Named House Agent; law-abiding gangs; hire: goliath",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\" (3\")"
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "5+"
+     },
+     {
+      "label": "S",
+      "value": "5"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "3+ (4+)"
+     },
+     {
+      "label": "A",
+      "value": "4"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "carapace-armour-heavy",
+     "name": "Carapace (heavy)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Powered servo claw",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "great chainsword",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Bull Charge",
+     "text": "When the fighter makes close combat attacks as part of a Charge (Double) action, any weapons with the Melee trait they use gain the Knockback trait and are resolved at +1 Strength."
+    },
+    {
+     "name": "Starting skill: Immovable Stance",
+     "text": "This fighter may perform the Tank (Double) action during their activation: Tank (Double): Until the start of this fighter's next activation, this fighter increases their armour save by 2 to a maximum of 2+ and cannot be moved from their current location by any skills such as Hurl or Overseer, or any weapon traits such as Knockback or Drag, nor can they be Pinned."
+    },
+    {
+     "name": "Starting skill: Naaargah!",
+     "text": "During this fighter's activation they may attempt to perform a third action after completing their first two. Roll a D6. If the dice roll is equal to or less than their Toughness then they perform the action. If the roll is greater than their Toughness, or is a 6, their activation ends immediately. Whether or not they were successful, when their activation ends, this fighter is automatically Pinned (this Pinning cannot be negated by skills such as Nerves of Steel )."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Who can hire this fighter",
+     "text": "Goliath only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "The Fist of Hive Primus is the largest Goliath enclave on Necromunda, and Ajex Gorgoth is its master. One of the eight Alphas of Hive Primus, he serves Over-tyrant Varran Gor by ruling the manufactorums, slave pits, fighting arenas and forges of the Fist. Unlike his counterparts in other Clan Houses, Ajex is far from some middling bureaucrat or hive overseer, content to live his life counting quotas and gathering up tithe chits. The Lord of the Fist is a far more 'hands on' master, either fighting in the House of Pain – the Fist's largest fighting pit – or descending into the underhive to expand the territories of the clan and gather slaves for its factories. Ajex's long and bloody history began in the forge pits of Vat City, gathering up molten- slag spilled from the great weapon presses. A Natborn, Ajex's cunning was apparent even then, the future Alpha using cast-off metal to fashion his own weapons. Over the following years, Ajex fought his way up to lead the Forge Lords gang, augmenting his body with home-made bionics and blades, including replacing his nose when it was bitten off in a fight. His 'powered' armour is something he fashioned himself, the weight far beyond what most normal fighters couldhope to carry. Fed on dirty promethium, it emits clouds of greasy black smoke, but also gives his servo claw the strength to rip off an Ambot's head. Ajex eventually became the ruler of the Fist when he defeated its previous Alpha, whose skull he still carries around on a trophy rack fixed to his back. Varran Gor is watching Ajex's career with great interest, lest Gor's skull also end up adorning the Alpha's armour.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Ajex Gorgoth",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Chains",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "arachnotek-golem",
+   "gang": "van-saar",
+   "name": "Arachnotek Golem",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "van-saar",
+   "tieNote": "Van Saar only",
+   "summary": "On the table: skilled in close combat (WS 3+), a good shot (BS 3+), tough (T 5), strong (S 5), 3 wounds. Key rules: Petition, Combined Consciousness, Abominable Intelligence, Seemingly Invulnerable.",
+   "role": "Named House Agent; law-abiding gangs; hire: van-saar",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "5"
+     },
+     {
+      "label": "T",
+      "value": "5"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "variable (see rule)"
+     },
+     {
+      "label": "Cl",
+      "value": "variable (see rule)"
+     },
+     {
+      "label": "Wil",
+      "value": "variable (see rule)"
+     },
+     {
+      "label": "Int",
+      "value": "variable (see rule)"
+     }
+    ],
+    "note": "Leadership, Cool, Willpower and Intelligence are taken from the donor fighter for the battle (Combined Consciousness). They are not missing values. 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "carapace-armour-light",
+     "name": "Light carapace (4+)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "bio-booster",
+     "name": "bio-booster",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-hystrar-energy-projector",
+     "name": "'Hystrar' energy projector",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "shock-claw",
+     "name": "Shock claw",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Catfall",
+     "text": "When this fighter falls or jumps down from a ledge, they count the vertical distance moved as being half of what it actually is, rounded up. In addition, if they are not Prone and Seriously Injured or taken Out of Action by a fall, make an Initiative test for them – if it is passed, they remain Standing rather than being Prone and Pinned. When falling into a pitfall, mark the closest edge. At the end of that round, place the fighter next to the pitfall on a 4+."
+    },
+    {
+     "name": "Starting skill: Clamber",
+     "text": "When this fighter climbs, the distance they move is not halved. In other words, they always count as climbing up or down a ladder. Move freely through ductways without spending a Crawl Through (Double) action."
+    },
+    {
+     "name": "Starting skill: Cold & Calculating",
+     "text": "Once per round, when making a Cool or Willpower check, this fighter may make the check against their Intelligence characteristic instead."
+    },
+    {
+     "name": "Starting skill: Mental Mastery",
+     "text": "This fighter cannot become subject to the Insane condition. In addition, if this fighter is chosen as the target of a Wyrd Power, and is Standing and Active or Prone and Pinned, they may attempt to Disrupt the power as if they were a Psyker."
+    },
+    {
+     "name": "Starting skill: Rad-phaged",
+     "text": "When this fighter is hit by a weapon with the Gas or Toxin traits, the opposing player must roll two D6 and discard the highest roll when rolling to see if this fighter is affected. In addition, should this fighter suffer a hit from a weapon with the Rad-phage trait, roll an additional D6 as normal. However, on a roll of 4 or higher, they do not suffer an additional Flesh Wound. Instead, the fighter may discard a Flesh Wound they have already suffered. Finally, in any scenario that uses the Pitch Black rules, this fighter always counts as being Revealed."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Petition",
+     "text": "A Van Saar gang does not simply hire the Arachnotek Golem. Instead, it may agree to aid a gang when a petition is made by a gang leader. If a gang wishes to hire the Arachnotek Golem, the controlling player must roll on the following table during the appropriate step of the prebattle sequence:"
+    },
+    {
+     "name": "Combined Consciousness",
+     "text": "The Arachnotek Golem does not have a consciousness of its own, as others might understand such things, and relies instead upon the thoughts and memories of others to give it a semblance of self-awareness. Therefore, when it joins a gang, the controlling player must choose a fighter to loan their consciousness to it. This can even be a fighter that is currently In Recovery. This donor fighter is effectively removed from the gang for the duration of the battle and replaced by the Arachnotek Golem. For the duration of the battle, all characteristics on the Arachnotek Golem's profile which are presented as a question mark (?) are replaced by the characteristics of the donor fighter. For the duration of the battle, the Arachnotek Golem gains the skills of the donor fighter."
+    },
+    {
+     "name": "Abominable Intelligence",
+     "text": "Should the gang the Arachnotek Golem has joined win the battle, the donor fighter is returned with their faculties intact. However, should the gang lose the battle, the Arachnotek Golem deems them worthless and leaves immediately, taking its new-found memories with it. The donor fighter is left a drooling imbecile – their Leadership, Cool, Willpower and Intelligence characteristics are all reduced to 12+."
+    },
+    {
+     "name": "Seemingly Invulnerable",
+     "text": "The Arachnotek Golem itself feels no pain. The Arachnotek Golem may make a 5+ save roll against any attack made against it. This save cannot be modified by a weapon's Armour Piercing value."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Van Saar only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "The Arachnotek Golem is a technological horror born from the deranged imagination of the Archeotek, Sater Davos. It began its existence as a means for the Van Saar to cheat death. This was in the centuries before the clan perfected their environment suits, and Davos dabbled in full cybernetica bodies as replacements for the failing flesh of his people. It is said that dead and dying Van Saar Archeoteks were brought before the Golem, where they breathed their last upon its iron skin, and gave over their fading engrams to the mechanical man. The theory was that they would live on as ghosts in the machine spirit of the Golem, and the great minds of the Van Saar might somehow be preserved. Like so many things devised by the Archeoteks, the Arachnotek Golem was both a great success and a great failure for the clan. Unfortunately for Davos, and all who would come after him, the engramic coding imprinted on the Golem could never find purchase, and so the mind of the deceased would live on in the machine for a time before fading – meaning more dead and dying had to be brought before it so it might enjoy some semblance of life. Of course, even in this damaged state the Golem found its place within the clan. Centuries later, the Arachnotek Golem is a tool of revenge. Its body has been added to over the years to make it a device of war, towering over most mortal hivers, its armoured torso held aloft on spider legs and armed with an assortment of archaeo-arcane weaponry created by some of the most powerful Archeoteks to have ever lived. Bold Van Saar gangs might petition the services of the Golem by offering up one of their brothers or sisters so the machine might absorb their engramic spirit for a time – such a melding is not without its risks, however, and can leave the donor little more than a blithering idiot.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Arachnotek Golem",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Artifice",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "athera-and-stix",
+   "gang": "escher",
+   "name": "Athera & Stix",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "escher",
+   "tieNote": "Escher & Lady Credo's Rebellion only",
+   "summary": "On the table: skilled in close combat (WS 2+), a good shot (BS 3+), 2 wounds.",
+   "role": "Named House Agent; law-abiding gangs; hire: escher",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "2+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": null,
+   "skills": null,
+   "specialRules": [
+    {
+     "name": "Who can hire this fighter",
+     "text": "Escher & Lady Credo's Rebellion only"
+    },
+    {
+     "name": "Companion: Athera",
+     "text": "Profile: M 5\" WS 2+ BS 3+ S 3 T 3 W 2 I 2+ A 3 Ld 7+ Cl 5+ Wil 6+ Int 7+; Adina's Champion: • After deployment, challenge an enemy fighter. • Gain the following until attacking any other model: +1 A & Spring Up (Agility). • +1 A & Spring Up (Agility).; Favoured of Stix: Stix is always deployed within 3\" (Exotic Beast).; Petition: A gang allied with the Lady Credo's Rebellion can petition to have her join them. Roll on the generic Agent petition table before the battle."
+    },
+    {
+     "name": "Companion: Stix",
+     "text": "Profile: M 6\" WS 5+ BS - S 2 T 2 W 1 I 2+ A 1 Ld 7+ Cl 7+ Wil 8+ Int 8+; Omen of Fortune: While within 3\" of its owner, the owner may pass a Willpower test to avoid being hit (once per activation). Make the test immediately after a successful roll to hit has been made against the fighter. The attack counts as missed. Place Templates and Blasts as normal for the purposes of determining hits against other models, but the owner is assumed to have dodged clear. Save can be made only once per round.; Precognition: • 3+ save (unmodifiable by AP). • 4+ save (bonus, invulnerable) against Blast/Template only. If successful, this fighter does not count as being hit.; Flight: Ignores all terrain, moves freely between levels without restriction and can never fall. May not ignore impassable terrain or walls and may not end its movement with its base overlapping an obstacle or the base of another fighter."
+    }
+   ],
+   "cost": {
+    "credits": 40,
+    "note": "40 or 80 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 40, 6-10 pays 80)."
+   },
+   "background": null,
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Athera & Stix",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Cinderak Burning",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "cyniss",
+   "gang": "escher",
+   "name": "Cyniss, the Mother of Poisons",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "escher",
+   "tieNote": "Escher only",
+   "summary": "On the table: 2 wounds. Key rules: Master Clan Chymist.",
+   "role": "Named House Agent; law-abiding gangs; hire: escher",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "6+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "mesh-armour",
+     "name": "Mesh armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Wrist-mounted needler",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Medicae",
+     "text": "This skill cannot be gained by a vehicle and if randomly selected, a new skill is randomly selected. This fighter may make the Treat Wounds (Basic) action: Treat Wounds (Basic): Roll a D6. On a 3+ a friendly fighter within 1\" either regains a lost Wound or loses a Flesh Wound (controlling player's choice)."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Master Clan Chymist",
+     "text": "When activating, can apply 1 Chem-alchemy Toxin effect the wrist-mounted needler (lasts for this round)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Escher only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "Of all the Prymari Wytches, Mother Cyniss is by far the most respected and feared. She has a seat on the Council of Crones and, if it is to be believed, the ear of Matriarch Primus Adina herself. Cyniss' power comes from her control of the Hive Primus Chymist Cults and the Prymari Death-maidens. Old, even by the standards of the Council of Crones, Cyniss has maintained her youthful appearance through countless rejuve treatments, her timeless appearance concealing her extreme age. Despite having led the Prymari Wytches for almost two centuries, Cyniss still ventures out into the underhive in search of promising candidates for the Death-maidens, or rare ingredients for her potions. Given her importance and power, she usually travels in the company of Death-maidens or with a loyal Escher gang. The benefits of helping Cyniss on one of her expeditions are the finest chems for the gang, sharpening their senses and increasing their reflexes far beyond what youth and muscle alone could achieve. Cyniss herself is no easy target either. Beneath her Clan Chymist's robe she hides a wealth of poisons and chems to feed her wrist-mounted needle pistols. With a contemptuous gesture, Cyniss can unleash a flurry of these darts, paralysing, rendering unconscious, or even killing her foes. And should a round or blade find its way into Cyniss' flesh, subdermal chem-pumps stand ready to flood her system with stimms or hyper-coagulants, preserving her from harm and giving Cyniss time to make whoever wounded her pay for their mistake.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Cyniss, the Mother of Poisons",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Blades",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "lady-haera",
+   "gang": "hired-guns",
+   "name": "Lady Haera",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 2+), a good shot (BS 3+), 2 wounds. Key rules: Homing Teleport, Watch-skulls, Petition.",
+   "role": "Named House Agent; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "5+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "carapace-armour-light",
+     "name": "Light carapace (4+)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "refractor-field",
+     "name": "refractor field",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-phase-sword",
+     "name": "Phase sword",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-power-spear",
+     "name": "Power spear",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Backstab",
+     "text": "Any weapons used by this fighter with the Melee trait also gain the Backstab trait. If they already have this Trait, add 2 to the attack's Strength rather than the usual 1 when the Trait is used. If benefiting from this skill, apply an additional -1 AP."
+    },
+    {
+     "name": "Starting skill: Dodge",
+     "text": "If this fighter suffers a wound from a ranged or close combat attack, roll a D6. On a 6, the attack is dodged and has no further effect; otherwise, continue to make a save or resolve the wound as normal. If the model dodges a weapon that uses a Blast marker or Flame template, a roll of 6 does not automatically cancel the attack – instead, it allows the fighter to move up to 2\" before seeing if they are hit. They cannot move within 1\" of an enemy fighter"
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Homing Teleport",
+     "text": "Each time the power spear is used to make a ranged attack, roll a 3+, otherwise the the spear can only be used once more as a ranged attack (it runs out of charge after returning to the owner). If thrown without a charge, it cannot be used again for the rest of the battle."
+    },
+    {
+     "name": "Watch-skulls",
+     "text": "360° vision arc."
+    },
+    {
+     "name": "Petition",
+     "text": "A gang allied with the Imperial House can petition to have her join them. Roll on the generic Agent petition table before the battle."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Imperial House only"
+    }
+   ],
+   "cost": {
+    "credits": 40,
+    "note": "40 or 80 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 40, 6-10 pays 80)."
+   },
+   "background": "Even by the grim standards of Necromunda's nobility, Haera is a sociopath and a backstabbing murderer. Before she was old enough to leave her nursery chambers, Haera was manipulating and torturing her servants. One of her favourite games was making up some imagined crime to place upon a newly arrived nanny or guard and then forcing them to frame one of her other keepers for the offence, lest she reveal their 'secret'. It was excellent training for the life she would lead as one of Lord Helmawr's Trueborn children and a claimant to the Helmawr throne. Some say old Gerontius Helmawr only named her Trueborn because her mother, the consort Junos Gileain Ulanti, reminded him of his own mother. Though others say it was because he recognised Haera's talent for treachery early on and thought naming her Trueborn would keep his other children on their toes. Haera has grown into a dangerous young woman, as deadly as any underhive ganger and just as mean. Her most fearsome attribute, however, is her mind; long before the Great Darkness, she was exploiting her siblings and turning them against each other for her own amusement. Those who have thought to move against her more directly have discovered she is also far from helpless when it comes to personal danger – trained by the finest blademasters of the spire, she is easily the equal of any noble swordsman or swordswoman. The fabulous wealth of the Helmawr family affords her exceptional weapons and wargear; her refractor field infused carapace armour and watch-skulls protecting her while she dispatches foes withher phase sword and power spear.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Lady Haera",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Cinderak Burning",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "margo-merdena",
+   "gang": "orlock",
+   "name": "Margo Merdena",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "orlock",
+   "tieNote": "Orlock only",
+   "summary": "On the table: skilled in close combat (WS 2+), a good shot (BS 3+), 3 wounds. Key rules: Queen of the Road.",
+   "role": "Named House Agent; law-abiding gangs; hire: orlock",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "2+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "5+"
+     },
+     {
+      "label": "Cl",
+      "value": "6+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "flak-armour",
+     "name": "Flak armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Leg blades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "harpoon fist",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Bring it on!",
+     "text": "The fighter gains the ability to make the Issue Challenge (Basic) action: Issue Challenge (Basic): Choose an enemy fighter within 12\". Until the end of this round, or until the chosen fighter is attacked by a friendly fighter, they must make a Willpower check if they wish to make a ranged or close combat attack that targets any fighter other than the fighter who issued the challenge (fighters that have been challenged ignore the normal rules for target priority as detailed in the Necromunda Rulebook)."
+    },
+    {
+     "name": "Starting skill: Clamber",
+     "text": "When this fighter climbs, the distance they move is not halved. In other words, they always count as climbing up or down a ladder. Move freely through ductways without spending a Crawl Through (Double) action."
+    },
+    {
+     "name": "Starting skill: Spring Up",
+     "text": "If this fighter is Prone and Pinned when they are activated, make an Initiative test for them. If the test is passed, the fighter may make a Stand Up (Basic) action for free. If the test is failed, the fighter may still stand up, but it costs one action, as usual."
+    },
+    {
+     "name": "Starting skill: Sprint",
+     "text": "If this fighter makes two Move (Simple) actions when activated during a round, they can use the second to Sprint. This lets them move at double their Movement characteristic for the second Move (Simple) action."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Queen of the Road",
+     "text": "All Faction fighters on the battlefield can use this fighter's Cool characteristic instead of their own."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Orlock only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "The seventh daughter of Slate Merdena, Margo runs the Dustsea road crews for Clan Orlock. Young for a Road Boss – still shy of her 30th grand cycle – she has nonetheless garnered a lot of respect from her peers for opening up the Dustsea road to Hive Rothgol. For years, the Dustsea, Deadsea and Drysea crews were at odds, their fractious gangs fighting for control of the vast wasteland off the western edge of the Palatine Plateau. While they struggled, Ash Waste Nomad tribes, mutie packs, wasteland critters and other clan gangs raided the roads between Hive Primus and the western hive clusters. Margo changed all that. In brutal succession she bested a dozen Orlock gang bosses, uniting their riders under her control, and launching a raid against the largest Ash Waste Nomad settlement in the Deadsea. During the savage battle a Dust Stalker tore off her legs, Margo killing the beast with her harpoon gun and using its coil to staunch the bleeding. For an hour she lay in a pool of her own blood, killing anything that was foolish enough to try to finish her off. And afterwards she fashioned new legs from the wheel blades and axle springs of her wrecked ash-runner. After that, the rest of the gangs fell into line and her influence continued to spread. Margo moves terrifyingly fast for a woman with cyber-augmented legs, often dashing across the ash in a blur of movement to hack someone apart with an axe kick. To help her get around on her rig, she has created a gauntlet-mounted harpoon gun, firing a spear into her intended target and then dragging it, or herself to where she needs to be. This comes in especially handy when boarding enemy vehicles, but no less so when it comes to climbing through the tangled ruin of the underhive.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Margo Merdena",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Iron",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "necrana",
+   "gang": "escher",
+   "name": "Necrana",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "escher",
+   "tieNote": "Escher only",
+   "summary": "On the table: skilled in close combat (WS 2+), tough (T 4), 3 wounds. Key rules: Immortal Death-Maiden.",
+   "role": "Named House Agent; law-abiding gangs; hire: escher",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "4+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "needle-pistol",
+     "name": "Needle pistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "venom-claw",
+     "name": "venom claw",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "mesh-armour",
+     "name": "Mesh armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Hit & Run",
+     "text": "After making a Charge (Double) action, this fighter may make a Retreat (Basic) action for free before their opponent makes any reaction attacks. Note that even if the Retreat action is unsuccessful, this fighter's opponent may only make reaction attacks once."
+    },
+    {
+     "name": "Starting skill: Rain Of Blows",
+     "text": "This fighter treats the Fight action as Fight (Simple) rather than Fight (Basic). In other words, this fighter may make two Fight (Simple) actions when activated. Allow the fighter to make 2 consecutive Fight actions when charging (and potentially receiving 2 reaction attacks as well)."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Immortal Death-Maiden",
+     "text": "• Unaffected by Coup de Grace (Simple) action. • Treats any Out of Action as Serious Injury instead. • Does not roll Injury dice in the Recovery phase. Instead, roll equal to or less than the Toughness to recover (suffering a Flesh Wound as normal). • Goes Out of Action when Toughness is reduced to 0 (as normal)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Escher only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "No one remembers Necrana's real name. All those who knew her when she was alive have long since died, and Necrana herself rarely speaks, if she speaks at all. Wrapped in stained and torn robes, the Death-maiden ancient is a nightmare given form to the gangs of Hive Ceres and beyond. Years of battle have left her flesh pocked with bullet wounds and scarred by blades, the punishment far more than anything living could survive. And yet Necrana endures, her face slowly rotting away beneath her mask of stained bandages. While age has slowed Necrana's reactions, the embalming toxins that fill her body have made her far more resilient to compensate. As her enemies will attest, the Death-maiden has risen from kill-shots, and supposedly fatal blows, time and time again. There are those within the Moraegan who have argued to let Necrana be put to rest – it being well-known that should a Death-maiden stop receiving her regular treatments she will die for good. These other Death-maidens believe to keep one of their own active for so long is an affront to the laws of the House, and an act of extreme cruelty. The Ceres Chymist Cult who minister to Necrana argue that Necrana continues to hunt for the clan willingly. What they haven't told anyone, however, is Necrana hasn't taken their elixirs for years...",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Necrana",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Blades",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "orrin-grimjarl",
+   "gang": "squat",
+   "name": "Orrin Grimjarl",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: skilled in close combat (WS 3+), a good shot (BS 3+), tough (T 4), 3 wounds. Key rules: Petition, Last Charter Lord of the Jardlan, Stubborn To The Last.",
+   "role": "Named House Agent; law-abiding gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "2"
+     },
+     {
+      "label": "Ld",
+      "value": "5+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "5+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "mesh-armour",
+     "name": "Mesh armour",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Techmite Exovator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "fractal-pulse-beamer",
+     "name": "Fractal pulse beamer",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "listed-rock-drill",
+     "name": "Rock-drill",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "ironhead-autopistol-card-variant",
+     "name": "Ironhead autopistol",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "frag-grenade",
+     "name": "Frag grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "krak-grenade",
+     "name": "Krak grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "smoke-grenade-card-profile-2",
+     "name": "Smoke grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Stubborn to the Last",
+     "text": "Before being taken out of Action, make a Shoot/Fight (Basic) action (even if not Ready)."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Petition",
+     "text": "A gang does not simply hire Orrin Grimjarl. Instead, he may agree to aid a gang when a petition is made by a gang leader. If a gang wishes to hire Orrin Grimjarl, the controlling player must roll on the following table during the appropriate step of the pre-battle sequence: | D6+Rep | Result | | :----: | :----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | | 1-8 | Orrin Grimjarl heeds the gang's plea for aid. The gang may hire him for this battle for 100 credits. | | 9-15 | Orrin Grimjarl reluctantly agrees to aid the gang, but it will cost them. The gang may hire him for this battle for 200 credits. 16+ | Orrin Grimjarl feels the gang is capable of fighting its own battles. The gang may not hire him for this battle. | Note that a gang may make a petition to hire a House Agent, or it may roll on the House Favours table. It may not do both."
+    },
+    {
+     "name": "Last Charter Lord of the Jardlan",
+     "text": "Any friendly fighter within 9\" of Orrin Grimjarl may use his Cool characteristic when making a Cool test."
+    },
+    {
+     "name": "Stubborn To The Last",
+     "text": "When this fighter is taken Out of Action, before being removed from the table they may immediately make either a Shoot (Basic) or Fight (Basic) action even if they do not have a Ready marker."
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "During the Great Darkness, Jardlan's Holdfast was destroyed by the Tsun'ghar and only a handful of Jardlan Squats remained – among them, the outcast engineer Orrin Grimjarl. Many squats so shamed by the destruction of their people would take an oath of vengeance and spend what days they had left hunting down the enemies of the mining clans. Not so Orrin. Determined that Jardlan should not fade into history like so many clans before it, he vowed to restore the ancestral hold of his people, no matter the kinds of allies he must make to see it come to pass. A brilliant, if somewhat eccentric, engineer, Orrin is an outcast from the technical doctrines of his clan and he has created all manner of bespoke wargear and weaponry for his own personal use. The most unusual of these is without a doubt his 'fractal pulse beamer' – a negative energy laser weapon made up of dozens of opposable lenses – capable of cutting down into rich mineral seams or just as equally carving limbs off troublesome wasters.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Orrin Grimjarl, Last Charter Lord of Jardlan",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Ruins of Jardlan",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "servant-of-the-silent-ones",
+   "gang": "delaque",
+   "name": "Servant of the Silent Ones",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "delaque",
+   "tieNote": "Delaque only",
+   "summary": "On the table: tough (T 5), strong (S 4), 3 wounds, fast (M 8\"). Key rules: Psychoteric Echo Chamber.",
+   "role": "Named House Agent; law-abiding gangs; hire: delaque",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "8\" (7\")"
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "4"
+     },
+     {
+      "label": "T",
+      "value": "5"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "4+ (5+)"
+     },
+     {
+      "label": "A",
+      "value": "5"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "4+"
+     },
+     {
+      "label": "Wil",
+      "value": "5+"
+     },
+     {
+      "label": "Int",
+      "value": "7+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "carapace-armour-heavy",
+     "name": "Carapace (heavy)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "bio-scanner",
+     "name": "bio-scanner",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "respirator",
+     "name": "respirator",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Subsonic wail",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "electro-tendril",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Clamber",
+     "text": "When this fighter climbs, the distance they move is not halved. In other words, they always count as climbing up or down a ladder. Move freely through ductways without spending a Crawl Through (Double) action."
+    },
+    {
+     "name": "Starting skill: Infiltrate",
+     "text": "If this fighter should be set up at the start of a battle, they may instead be placed to one side. Then, immediately before the start of the first round, their controlling player may set them up anywhere on the battlefield that is not visible to any enemy fighters, and not within 6\" of any of them. If both players have fighters with this skill, take turns to set one up, starting with the winner of a roll-off. Infiltrate can break many scenarios. In those cases, make 2 move actions before the 1st round instead."
+    },
+    {
+     "name": "Starting skill: Sprint",
+     "text": "If this fighter makes two Move (Simple) actions when activated during a round, they can use the second to Sprint. This lets them move at double their Movement characteristic for the second Move (Simple) action."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Psychoteric Echo Chamber",
+     "text": "Once per round, if a friendly Faction Psyker within 12\" uses a Wyrd Power, this fighter can make the same Wyrd Power (resolved one after the other, starting with the active fighter). This fighter does not count as being active or activated (does not lose Ready)."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Delaque only"
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "The Servant is a creature built of memory, plasteel and genetic scraps. It began as a collective dream experienced by the Star Chamber, dozens of powerful Delaque leaders feeling the will of the Psychoterica impressed down upon them. Like some sleeping giant trying to rise from the depths, the Servant took shape from this dream, much as the stalkers are shaped by the psychic talents of a Whisperer into a tool for the clan. Unlike the Piscean and Cephalopod Stalkers, however, the Servant is no mere animal guided by the mental commands of its controller. Rather, not long after its shell was created to match the vision of the Star Chamber, and a cultured cranial soup poured into its cortex, it became self-aware. Guided by ancient memories, some echoing down across the aeons from the Silent Ones, others fresher, coming from its Piscean heritage, the Servant has become an effective tool of the Star Chamber in its plans to awaken the original Necromundans. Held aloft on a bundle of mechanical tendrils, the Servant can stand taller than an Ogryn or flatten itself out until it is only a few spans above the ground. The spherical jaws that make up its body and protect its 'brain' are in constant motion, giving the appearance of some grim cross between octopus and shark – not that most Necromundans would know what either of these Ancient Terran beasts actually look like. It can also move with surprising speed, using the bundles of its tendrils to run along dome ceilings or dash up ladders. In the service of the House, it can also be quite deadly, its tendrils charged with electricity and its 'mouth' able to emit a stunning wail.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Servant of the Silent Ones",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Shadow",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "axon-hammer",
+   "gang": "goliath",
+   "name": "Axon Hammer",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "goliath",
+   "tieNote": "Goliath only",
+   "summary": "On the table: skilled in close combat (WS 3+), a good shot (BS 3+), tough (T 4), strong (S 4), 3 wounds. Key rules: Petition, Fists of Steel, Wastes' Most Wanted, \"You Get What You Pay For\", Outlaw.",
+   "role": "Named House Agent; outlaw gangs; hire: goliath",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "3+"
+     },
+     {
+      "label": "S",
+      "value": "4"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "5+"
+     },
+     {
+      "label": "Cl",
+      "value": "4+"
+     },
+     {
+      "label": "Wil",
+      "value": "7+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "Hire cost is printed as '* credits' (variable, petition-based or included with another character). 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": "combi-weapon-bolter-plasma-gun",
+     "name": "Boltgun / plasma gun (combi)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "frag-grenade",
+     "name": "Frag grenades",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "furance-plates",
+     "name": "Furnace plates",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": "refractor-field",
+     "name": "refractor field",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Fists of Steel",
+     "text": "Unarmed attacks made by this fighter count as having a Strength 2 higher than normal and inflict 2 damage."
+    },
+    {
+     "name": "Starting skill: Hip Shooting",
+     "text": "If the model is a vehicle, it treats the Move & Shoot action as (Simple) rather than (Basic) as long as it does not attack with a weapon that has the Unwieldy trait (note that even if a skill or Wargear item allows a model to ignore one aspect of the Unwieldy trait, Unwieldy weapons retain the Trait). If the model is a fighter and is Standing and Active, they can make the following action: Run and Gun (Double): The fighter may move up to double their Movement characteristic and then make an attack with a ranged weapon. The hit roll suffers an additional -1 modifier, and Unwieldy weapons can never be used in conjunction with this skill. Apply -1 hit modifier when using this skill."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Petition",
+     "text": "A Goliath gang does not simply hire Axon. Instead, he may agree to aid a gang when a petition is made by a gang leader. If a gang wishes to hire Axon, the controlling player must roll on the following table during the appropriate step of the pre-battle sequence: [table] D6+Rep | Result ; 1-8 | Axon heeds the gang's plea for aid. The gang may hire him for this battle for 100 credits. ; 9-15 | Axon reluctantly agrees to aid the gang, but it will cost them. The gang may hire him for this battle for 200 credits. ; 16+ | Axon feels the gang is capable of fighting its own battles. The gang may not hire him for this battle."
+    },
+    {
+     "name": "Fists of Steel",
+     "text": "Unarmed attacks made by Axon count as having +2 Strength, have no AP and have a Damage of 2."
+    },
+    {
+     "name": "Wastes' Most Wanted",
+     "text": "Axon Hammer has one of the highest bounties on his head of any raider in the wastes. If a gang gets either a Memorable Death result when taking Axon Out of Action (66 on the Lasting Injury table) or captures him, they add 200 credits to their Stash during the battle's End phase as they collect the bounty."
+    },
+    {
+     "name": "\"You Get What You Pay For\"",
+     "text": "Unlike other fighters, Axon Hammer is not counted during the Choose Crew step of the pre-battle sequence. Instead, at the end of this step, he may be added to the crew, regardless of the Crew Selection method in use. This may take the number of fighters in a starting crew above the number specified by the scenario."
+    },
+    {
+     "name": "Outlaw",
+     "text": "Axon Hammer is an Outlaw Hired Gun."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Goliath only"
+    }
+   ],
+   "cost": {
+    "credits": null,
+    "note": "Hire cost is variable (printed as *)."
+   },
+   "background": "A hero among the Goliath of the Ash Wastes, Axon Hammer is the brutal leader of the Irontree Reavers. A Natborn from Cinderak City, Axon was brought up among Ash Waste Nomad raids and toxic dust storms. Even from his early days as a prospect, Axon's talents leaned not just into killing outlanders and winning fist fights, but also working on the Maulers, rigs and runners of his Clan. While still a member of the Redroad Brotherhood gang, he built his custom Cargo-8 from the wreckage of a Mercator Gelt Ridgerunner. Covered in armoured plates, spikes and rivet cannon, he dubbed it the Behemoth and set about carving out a bloody name for himself and his gang in the Great Crater and beyond. Today, Axon is an adventurer and road warrior who stalks the Spider Points in the shadow of the Palatine Cluster. He plagues the Orlock trade routes − so much so that the Clan House has placed a massive bounty on his head − and operates out of both Primus and Traizor for his Goliath masters. He also ranges far and wide across the Great Equatorial Wastes, is reputed to have explored the warrens beneath the Cinderdeeps and even as far as the tunnels that connect the Dust Wall to the ruins of Hive Secundus. During the Great Darkness, Axon joined with Gorshiv in the attack on Cinderak City and the ash gates, personally scouring the Spider Points of Escher outriders. With the war between the Clans just getting started, Axon is now turning his attention to the growing battle for Hive Temenos and the Saints Waste − the loyal brothers of the Irontree Reavers at his back.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Axon Hammer",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Vaults of Temenos",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "klovis-the-redeemer-and-malakev",
+   "gang": "cawdor",
+   "name": "Klovis the Redeemer & Malakev",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": "cawdor",
+   "tieNote": "Cawdor only",
+   "summary": "On the table: skilled in close combat (WS 3+), 3 wounds.",
+   "role": "Named House Agent; outlaw gangs; hire: cawdor",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "5\""
+     },
+     {
+      "label": "WS",
+      "value": "3+"
+     },
+     {
+      "label": "BS",
+      "value": "6+"
+     },
+     {
+      "label": "S",
+      "value": "3"
+     },
+     {
+      "label": "T",
+      "value": "3"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "3+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "7+"
+     },
+     {
+      "label": "Cl",
+      "value": "5+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "8+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": null,
+   "skills": null,
+   "specialRules": [
+    {
+     "name": "Who can hire this fighter",
+     "text": "Cawdor only"
+    },
+    {
+     "name": "Companion: Klovis the Redeemer",
+     "text": "Profile: M 5\" WS 3+ BS 6+ S 3 T 3 W 3 I 3+ A 3 Ld 7+ Cl 5+ Wil 6+ Int 8+; Fearsome Reputation (Same as Terrifying): Pass a Willpower test to target this fighter with a Fight (Basic) or Shoot (Basic) action, or the action ends immediately (wasted).; Articles of Faith (3): • Generates a number of Faith dice (as shown in parentheses) in the same ways as any other Faction fighter. • Can perform Articles of Faith (Path of the Redeemer).; The Liber Excruciatus: If both fighters are Active and within 1\" of each other, Klovis can spend a Basic action (Know your Fate): D3 enemies (chosen by Klovis) with LOS to Klovis and within 9\" of Klovis must make a Nerve test with a -1 modifier. Restless Faith is completely useless on an Agent."
+    },
+    {
+     "name": "Companion: Malakev",
+     "text": "Profile: M 4\" WS 5+ BS 6+ S 2 T 4 W 2 I 5+ A 1 Ld 7+ Cl 6+ Wil 7+ Int 8+; Bodyguard (Klovis): If the other fighter is within 2\" and hit by a ranged attack, the hit and all its effects can be transferred to this fighter.; Dedicated Follower: • Included with Klovis (cannot be hired on his own). • Must be deployed within 3\" of Klovis (at the start of the battle).; Scribe: • +D3 Reputation to the hiring gang if both Malakev & Klovis are on the battlefield (not Seriously Injured) at the end of a battle. Malakev is probably not an agent, and should instead have the following attributes: • Outlaw Faction fighter (Hired Fighter). • Generates no Faith dice. • Cannot perform any Articles of Faith."
+    }
+   ],
+   "cost": {
+    "credits": 100,
+    "note": "100 or 200 credits per battle, set by the Petition roll (D6+Reputation: 1-5 pays 100, 6-10 pays 200)."
+   },
+   "background": "The Redeemer is a legend among the people of Necromunda – a furious firebrand and fanatical warrior, whose devotion to the Redemption is unmatched by his peers. Once he was a noble of Clan Cawdor known as Lord Klovis, and enjoyed the wealth of the clan's upper classes in Hive Primus. Some even say he could have taken up the mantle of Thane, should he have wanted it, but instead chose a different path. Casting off the trappings of nobility, the Redeemer set out into the underhive to purge the unclean and spread the word of the Redemption. It was not long before he had drawn a band of zealous followers, fighters drawn to the strength of his convictions and the brutal methods he favoured. Deacon Malakev, a diminutive servoscribe, is perhaps the most well-known of these. A devoted member of the faith turned into a servitor, he follows the Redeemer on his crusades diligently recording his great deeds, as well as carrying the Liber Excruciatus, Klovis' infamous book of tortures. A lifetime of bringing the righteous Redemption to the outcasts and heretics of Necromunda has hardened the Redeemer against such petty notions as pity or mercy, and those who face him know they can expect no quarter from the zealous warrior. To further terrify his foes, the Redeemer wears a flaming crown upon his head, its blazing fires spitting and sparking as his furious gaze burns into his enemies. His former wealth as a noble, and his connections to the upper circles of House Cawdor, afford him weapons and wargear of exceptional quality. His crimson robes hide quilted mesh armour able to stop auto rounds and las blasts, while he favours well-maintained chain weapons like his custom eviscerator, known as the Sword of Persecution. Rumour has it that he has even built a fortress somewhere out in the Ash Wastes, and has his own armoured transport that he uses to purge the wilds of mutants, monsters and other heretics. The greatest strength of the Redeemer, however, is not his considerable skill as a warrior, or the unique weapons he carries, but rather the strength of his faith. In many ways he is the embodiment of the Redemption, a pure expression of religious fury given form. Followers of the Redemption fight harder under his gaze, just as enemies of the faith quail in fear – a terror only reinforced by the Redeemer's methods for 'cleansing' the souls of unbelievers through torture. As the Redeemer himself likes to say: 'If it doesn't hurt, it doesn't count!'",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Klovis the Redeemer & Malakev",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "House of Faith",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "the-prophet",
+   "gang": "hired-guns",
+   "name": "The Prophet",
+   "category": "dramatis-personae",
+   "type": "Named House Agent",
+   "tiedTo": null,
+   "tieNote": null,
+   "summary": "On the table: tough (T 4), strong (S 5), 2 wounds, fast (M 8\"). Key rules: Petition, Blessed by the Lost Saint, Beacon of Redemption, Articles of Faith, Outlaw.",
+   "role": "Named House Agent; outlaw gangs",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "8\""
+     },
+     {
+      "label": "WS",
+      "value": "4+"
+     },
+     {
+      "label": "BS",
+      "value": "4+"
+     },
+     {
+      "label": "S",
+      "value": "5"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "2"
+     },
+     {
+      "label": "I",
+      "value": "4+"
+     },
+     {
+      "label": "A",
+      "value": "1"
+     },
+     {
+      "label": "Ld",
+      "value": "5+"
+     },
+     {
+      "label": "Cl",
+      "value": "6+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "6+"
+     }
+    ],
+    "note": "Hire cost is printed as '* credits' (variable, petition-based or included with another character). 2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": null,
+     "name": "Servo harness (benefits already included in fighter profile)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Iron Will",
+     "text": "Subtract 1 from the result of any of your Bottle checks whilst this model is on the battlefield and is not Prone and Seriously Injured or Wrecked."
+    },
+    {
+     "name": "Starting skill: Overseer",
+     "text": "If the model is Standing and Active or Mobile, they can attempt to make the following action: Order (Double): Make a Leadership test for this model. If the test is passed, pick a friendly fighter within 6\". That fighter can immediately make two actions as though it were their turn to activate, even if they are not Ready. If they are Ready, these actions do not remove their Ready marker."
+    },
+    {
+     "name": "Starting skill: Unstoppable",
+     "text": "Before making a Recovery test for this fighter in the End phase, roll a D6. If the result is 4 or more, one Flesh Wound they have suffered previously is discarded. If they do not have any Flesh Wounds, and the result is a 4 or more, roll one additional dice for the Recovery test and choose one to discard."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Petition",
+     "text": "A House Cawdor, Crusading gang or gang allied to Lady Credo's Rebellion does not simply hire the Prophet. Instead, he may come to the aid of a gang when a petition is made by a gang's Leader. If a gang wishes to hire the Prophet, the controlling player must roll on the following table during the appropriate step of the pre-battle sequence: [table] D6+Rep | Result ; 1-8 | The Prophet heeds the gang's plea for aid. The gang may hire him for this battle for 80 credits. ; 9-15 | The Prophet reluctantly agrees to aid the gang, but it will cost them. The gang may hire him for this battle for 160 credits. ; 16+ | The Prophet feels the gang is capable of fighting its own battles. The gang may not hire him for this battle. Note that a gang may make a petition to hire the Prophet, or it may roll on their House Favours table. They may not do both. Only House Cawdor gangs, Crusading gangs or gangs allied to Lady Credo's Rebellion may petition the Prophet."
+    },
+    {
+     "name": "Blessed by the Lost Saint",
+     "text": "The Prophet seems to lead a blessed life; none can act against him, either looking upon him with awe or finding they purposefully miss. If an enemy model wishes to make a Fight (Basic) or Shoot (Basic) action that targets the Prophet, they must make a Willpower check. If the check is failed, they cannot perform the action and their action ends immediately. In addition, the Prophet has a 3+ save that cannot be modified or ignored by any rule."
+    },
+    {
+     "name": "Beacon of Redemption",
+     "text": "Any friendly fighter that can draw a line of sight to the Prophet may apply a +2 modifier to Cool and Willpower checks."
+    },
+    {
+     "name": "Articles of Faith",
+     "text": "If hired by a House Cawdor gang, the Prophet generates Faith dice as a normal House Cawdor fighter. However, his faith is such that in each End phase, his controlling player rolls four D6 for him, rather than the usual one. He follows the Path of the Fanatic."
+    },
+    {
+     "name": "Outlaw",
+     "text": "The Prophet is an Outlaw Hired Gun."
+    },
+    {
+     "name": "Starting equipment",
+     "text": "None"
+    }
+   ],
+   "cost": {
+    "credits": null,
+    "note": "Hire cost is variable (printed as *)."
+   },
+   "background": "The Prophet − as he became widely known to his followers and foes alike − emerged from the ruins of Cinderak City in the wake of the battle between the Goliaths and Escher. On a planet overrun with madmen and hive preachers, he might well have become just one more crazed voice in the crowd, had it not been for the strange relic he carried. The ancient remains of a Redemptor Priest held aloft on a pole, the relic was surrounded by a palpable aura of devotion, and those who looked upon it felt as if the God-Emperor Himself stood before them, such was the faith it inspired. Among his followers, the Prophet is variously believed to be a reincarnation of Encorderius Brayne − the first leader of the Redemption, or perhaps a manifestation of the Lost Saint to whom many Redemptionists offer up their prayers − sent to carry the relic, and the word, to the people. To his enemies, he is denounced as a Daemon masquerading as a leader of the faith, or a xenos infiltrator working psychic magic upon his flock. The truth, as is often the case, might lie somewhere between the two. It is said that the Prophet speaks to the relic. Pilgrims often observe the two conversing, albeit with the Prophet doing most of the talking. The word of the Prophet, the blessed voice that can sway crowds and turn the faithless into the faithful, is believed to come from this relic. Though he carries only the skeletal remains of the saint and the banner they rest atop, the Prophet can walk into battle with little fear for his life. Enemies that try to bring him harm find themselves overcome by his divine presence and either lower their weapons or shoot wide at the last moment. Such is his power, that he can direct an enemy with a word and only the most strong willed can resist. In this way, his followers have observed him turn grizzled gang leaders against their own, or even stay rabid animals intent only on slaughter. The greatest strength the Prophet possesses, however, is doubtless the zealousness he inspires in those around him. To simply stand in the presence of the Prophet and his relic is to know utter conviction and devotion to the Redemption, such that choosing to give up one's life to save that of their holy leader is a decision made with no thought or reservation at all.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): The Prophet",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042800/https://necrovox.org/docs/gangs/gang-additions/hired-guns/agents/"
+    },
+    {
+     "type": "book",
+     "title": "The Aranthian Succession: Vaults of Temenos",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "old-three-eyes",
+   "gang": "goliath",
+   "name": "Old Three-Eyes",
+   "category": "dramatis-personae",
+   "type": "Hired fighter",
+   "tiedTo": "goliath",
+   "tieNote": "Goliath only",
+   "summary": "On the table: skilled in close combat (WS 2+), tough (T 4), strong (S 4), 3 wounds. Key rules: Unpredictable, Mother of Sumpkrocs.",
+   "role": "Hired fighter; hire: goliath",
+   "profile": {
+    "stats": [
+     {
+      "label": "M",
+      "value": "4\""
+     },
+     {
+      "label": "WS",
+      "value": "2+"
+     },
+     {
+      "label": "BS",
+      "value": "-"
+     },
+     {
+      "label": "S",
+      "value": "4"
+     },
+     {
+      "label": "T",
+      "value": "4"
+     },
+     {
+      "label": "W",
+      "value": "3"
+     },
+     {
+      "label": "I",
+      "value": "5+"
+     },
+     {
+      "label": "A",
+      "value": "3"
+     },
+     {
+      "label": "Ld",
+      "value": "8+"
+     },
+     {
+      "label": "Cl",
+      "value": "4+"
+     },
+     {
+      "label": "Wil",
+      "value": "6+"
+     },
+     {
+      "label": "Int",
+      "value": "10+"
+     }
+    ],
+    "note": "2017-2023 edition rules."
+   },
+   "wargearList": [
+    {
+     "wargear": null,
+     "name": "Ferocious Jaws (same as Flensing knife)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    },
+    {
+     "wargear": null,
+     "name": "Scaly hide 1 (same as Light carapace armour)",
+     "cost": null,
+     "note": "carried (fixed equipment)"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Starting skill: Impetuous",
+     "text": "When this fighter consolidates at the end of a close combat, they may move up to 4\", rather than the usual 2\". If eligible, can both Coup de Grace and Consolidate (2\") after a Fight action."
+    },
+    {
+     "name": "Starting skill: Nerves Of Steel",
+     "text": "When the fighter is hit by a ranged attack, make a Cool test for them. If it is passed, they may choose not to become Prone and Pinned."
+    },
+    {
+     "name": "Starting skill: Hurl",
+     "text": "If the fighter is Standing and Engaged, they can perform the following action: Hurl (Basic): Pick an enemy fighter engaged by and in base contact with this fighter, or a Prone and Seriously Injured enemy fighter within 1\" of this fighter. Make an Initiative test for the enemy fighter. If failed, the enemy fighter is hurled. Move the enemy fighter D3\" in a direction of your choice – if they were Standing, they become Prone and Pinned after moving. If they come into base contact with a Standing fighter, vehicle or any terrain, they stop moving and suffer a Strength 3, Damage 1 hit. If they come into base contact with another model, that model also suffers a Strength 3, Damage 1 hit, and if the model is a fighter, they become Prone and Pinned. This action can also be performed for free after successfully performing a Charge (Double) action instead of a free Fight (Basic) action."
+    }
+   ],
+   "specialRules": [
+    {
+     "name": "Unpredictable",
+     "text": "• Can't be included in Group Activations. • Can't benefit from Leading By Example. • All attacks have reckless."
+    },
+    {
+     "name": "Mother of Sumpkrocs",
+     "text": "Any Sumpkroc within 6\" can use this fighter's Cool & Willpower."
+    },
+    {
+     "name": "Who can hire this fighter",
+     "text": "Goliath only"
+    }
+   ],
+   "cost": 175,
+   "background": "There is a story, told most often by itinerant fungus farmers deep in their cups, or by hucksters keen for a mark, that describes what some call the 'Mother of the Sumps' – the first and greatest of all the Sumpkrocs. They claim that the beast that eventually came to be known as Old Three-eyes started out as a cute, if somewhat snappy, pet, purchased by an uphive noble from an off-world trader for a sum that would make a Guilder wince. The pet was gifted to the noble's favourite daughter in celebration of her majority, but within the year the creature had grown to such a size that she threatened her mistress' life and limb. After the pet ate the governess and three of the House Yeomen, she was forced down a sluice-tube, never to bother the House again. A hardy beast of muscle and tooth, the creature survived the ordeal and was later discovered in the underhive by members of House Goliath, having grown huge (not to mention sprouting two additional heads). Goliath gangers captured the beast, though not without loss, and turned her over to the House masters, who cloned her and brought into existence the line from which all underhive Sumpkrocs are bred. The original creature, so the stories say, grew so large she escaped the breeding chambers and fled into the depths of the Sump. There, the drunken fungus farmers claim, she resides to this day, a monster capable of slaughtering entire gangs. It is said that bold Goliath gangs can even lure Old Three-eyes out of her lair with the right kind of bait (a trussed-up Delaque does the job nicely!). Of course, once the lumbering three-headed beast enters the fray, the gang is advised to keep their distance.",
+   "sources": [
+    {
+     "type": "web",
+     "title": "Necro-vox (community rules reference, archived): Old Three-Eyes",
+     "page": null,
+     "url": "https://web.archive.org/web/20240125042755/https://necrovox.org/docs/gangs/gang-additions/hired-guns/hired-fighters/"
+    },
+    {
+     "type": "book",
+     "title": "House of Chains",
+     "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+     "url": null
+    }
+   ]
+  }
+ ]
+}

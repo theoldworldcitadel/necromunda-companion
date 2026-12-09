@@ -1,0 +1,246 @@
+{
+ "schemaVersion": "1.0",
+ "note": "App-side corrections applied after the Game DESIGN merge (tools/build.py). Round-5 data (8 Dec 18:04) fixed the Arachni-rig option lists, the grav-cutter N/A rows and the Techmite roles, so those overlays were removed; the rest are listed in docs/data-issues-for-game-design.md.",
+ "sources": {
+  "WC_NEW_ORLOCKS": {
+   "title": "Warhammer Community: New Orlocks revealed for Necromunda (28 Sep 2026)",
+   "url": "https://www.warhammer-community.com/en-gb/articles/tuafs5pk/new-orlocks-revealed-for-necromunda/"
+  },
+  "TBT_HOA": {
+   "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+   "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+  },
+  "TBT_ORLOCK": {
+   "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+   "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+  },
+  "TBT_N26": {
+   "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+   "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+  },
+  "SQUAT_KIT": {
+   "title": "Forge World kit listing: Urson Grimjarl, Jardlan Nomad Hunter (18 Nov 2023)",
+   "url": "https://www.warhammer.com/en-US/shop/urson-grimjarl-jardlan-nomad-hunter-2023"
+  },
+  "VS_KIT": {
+   "title": "Forge World kit: Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021); the checked photo labels call the Cyberachnids 'Pet'",
+   "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+  },
+  "NV_VS": {
+   "title": "Necro-vox community reference, House Van Saar gang list (archived copy of the official books, snapshot 25 Jan 2024): Arachni-rig options",
+   "url": "https://web.archive.org/web/20240125042810/https://necrovox.org/docs/gangs/gang-lists/house-van-saar/"
+  },
+  "NV_VS_EQ": {
+   "title": "Necro-vox community reference, House Van Saar equipment list (archived copy): footnote 'N/A: Ash waste grav-cutter is restricted to Van Saar Primes, Augmeks and Teks'",
+   "url": "https://web.archive.org/web/20240125042916/https://necrovox.org/docs/gangs/gang-lists/house-van-saar/equipment-list/"
+  },
+  "ORLOCK_AM_KIT": {
+   "title": "Kit page: Orlock Arms Masters & Wreckers (warhammer.com, 31 Oct 2020)",
+   "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+  },
+  "SB_HOA": {
+   "title": "Sprues & Brews: Halls of the Ancients - Necromunda Review (28 Dec 2024)",
+   "url": "https://spruesandbrews.com/2024/12/28/halls-of-the-ancients-necromunda-review/"
+  },
+  "WC_TEK": {
+   "title": "Warhammer Community: Hive Secundus – the Van Saar Tek-Hunters (18 Jul 2024, official)",
+   "url": "https://www.warhammer-community.com/en-gb/articles/pGTnz36u/hive-secundus-the-van-saar-tek-hunters-are-on-a-desperate-mission-to-save-their-house/"
+  }
+ },
+ "units": {
+  "squat-svenotar-scout-trike": {
+   "type": "Vehicle (Svenotar Scout Trike)",
+   "category": "vehicle",
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     "TBT_HOA"
+    ]
+   },
+   "rulesPending": "Halls of the Ancients (2025)",
+   "editionNotes": []
+  },
+  "squat-exo-master": {
+   "rulesPending": "Halls of the Ancients (2025)",
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     "TBT_HOA"
+    ]
+   },
+   "reportedRules": {
+    "label": "Reported by Sprues & Brews, not from the book",
+    "text": "The Sprues & Brews review of Halls of the Ancients reports that the Exo Master has the rule Paragon of the Ancestors and wears an Exo Suit (5+ save, immune to Blaze and Rad-phage).",
+    "sources": [
+     "SB_HOA"
+    ]
+   },
+   "kitsAdd": [
+    "ironhead-squat-prospectors-exo-kyn"
+   ]
+  },
+  "squat-exo-kyn": {
+   "rulesPending": "Halls of the Ancients (2025)",
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     "TBT_HOA"
+    ]
+   },
+   "reportedRules": {
+    "label": "Reported by Sprues & Brews, not from the book",
+    "text": "The Sprues & Brews review of Halls of the Ancients reports that the Exo-kyn has Hot Headed and Fast Learner, can be promoted to Exo Master and can take two of the new Exotic Beasts (the Autoveyor and the Exovator).",
+    "sources": [
+     "SB_HOA"
+    ]
+   }
+  },
+  "van-saar-augurtek": {
+   "rulesPending": "Hive Secundus / Book of Desolation (2024)"
+  },
+  "van-saar-gunntek": {
+   "rulesPending": "Hive Secundus / Book of Desolation (2024)"
+  },
+  "van-saar-bioteknist": {
+   "rulesPending": "Hive Secundus / Book of Desolation (2024)"
+  },
+  "van-saar-teknomat": {
+   "rulesPending": "Hive Secundus / Book of Desolation (2024)"
+  },
+  "orlock-ogryn-minder": {
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     "WC_NEW_ORLOCKS",
+     "TBT_ORLOCK"
+    ]
+   },
+   "editionNotes": [
+    {
+     "label": "Classification",
+     "text": "Filed as a Brute. Tabletop Battles calls the Ogryn Minders 'the hot new Brute'; Warhammer Community describes them as bodyguards for Leaders and Champions.",
+     "sources": [
+      "TBT_ORLOCK",
+      "WC_NEW_ORLOCKS"
+     ]
+    }
+   ]
+  },
+  "vespa-minx-merdena": {
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     "TBT_N26"
+    ]
+   }
+  },
+  "van-saar-cyberachnid": {
+   "editionNotes": [
+    {
+     "label": "Kit wording",
+     "text": "The checked photo set labels the Cyberachnids 'Pet'. The 2017–2023 rules data lists the Cyberachnid as an Exotic Beast.",
+     "sources": [
+      "VS_KIT"
+     ]
+    }
+   ]
+  },
+  "urson-grimjarl": {
+   "tieNote": "Squat Bounty Hunter",
+   "editionNotes": [
+    {
+     "label": "Weapon wording",
+     "text": "The kit listing calls Urson's weapon a custom sniper rifle. The rules data names it the Jardlan 'longshot' hunting rifle, which is the name used here and in the weapon filter.",
+     "sources": [
+      "SQUAT_KIT"
+     ]
+    }
+   ]
+  },
+  "mind-locked-wyrd": {
+   "tieNote": "Alliance fighter (Psi-Syndica); outlaw gangs",
+   "role": "Alliance fighter (Psi-Syndica); outlaw gangs"
+  },
+  "orlock-wrecker": {
+   "editionNotesAdd": [
+    {
+     "label": "Kit wording",
+     "text": "The photo caption in the kit text reads 'Specialist (Wrecker)'. The rules data lists the Wrecker as a Prospect, and that is the type shown here.",
+     "sources": [
+      "ORLOCK_AM_KIT"
+     ]
+    }
+   ]
+  },
+  "orlock-arms-master": {
+   "editionNotesAdd": [
+    {
+     "label": "Kit wording",
+     "text": "The photo caption in the kit text reads 'Specialist (Arms Master)'. The rules data lists the Arms Master as a Champion (Specialist), and that is the type shown here.",
+     "sources": [
+      "ORLOCK_AM_KIT"
+     ]
+    }
+   ]
+  },
+  "servalen-and-hardcase-cyber-mastiff": {
+   "role": "Bounty Hunter; law-abiding gangs"
+  },
+  "squat-techmite-autoveyor": {
+   "editionNotesAdd": [
+    {
+     "label": "Later 2017-edition book",
+     "text": "Halls of the Ancients (2025) also lets Charter Masters, Drill Masters, Exo Masters and Exo-kyn take a Techmite Autoveyor (and a Techmite Exovator). The 'Claim Jumper only' wording is the 2017–2023 rules data, from before that book.",
+     "sources": [
+      "SB_HOA",
+      "TBT_HOA"
+     ]
+    }
+   ]
+  },
+  "squat-techmite-oculi": {
+   "editionNotesAdd": [
+    {
+     "label": "Later 2017-edition book",
+     "text": "Halls of the Ancients (2025) also lets Charter Masters and Drill Masters take a Techmite Oculi. The 'Urson Grimjarl only' wording is the 2017–2023 rules data, from before that book.",
+     "sources": [
+      "SB_HOA",
+      "TBT_HOA"
+     ]
+    }
+   ]
+  }
+ },
+ "dramatisMissing": [
+  "Lady Credo",
+  "Asun'ghar and Terror's Shadow",
+  "Madryc Helbane and Lugrun",
+  "Baetrum Arturos III"
+ ],
+ "photoRoles": {
+  "orlock/am-b": "Prospect (Wrecker)",
+  "orlock/am-wrecker": "Prospect (Wrecker)",
+  "orlock/am-master": "Champion (Specialist, Arms Master)"
+ },
+ "gangNotes": {
+  "squat": [
+   {
+    "label": "Later 2017-edition book",
+    "text": "The Squat gang list and its weapon options here follow the 2017–2023 rules data (Book of the Outlands). They predate Halls of the Ancients (2025), which replaces the Prospector gang list with new weapon options and gives Techmite access to Charter Masters, Drill Masters, Exo-kyn and Exo Masters.",
+    "sources": [
+     "SB_HOA",
+     "TBT_HOA"
+    ]
+   }
+  ],
+  "van-saar": [
+   {
+    "label": "Later 2017-edition book",
+    "text": "The Van Saar gang list here follows the 2017–2023 rules data (House of Artifice). It predates Hive Secundus / Book of Desolation (2024), a later 2017-edition book that adds the Tek-hunters (Augurtek, Gunntek, Bioteknist, Teknomat); their rules are not in this app's data.",
+    "sources": [
+     "WC_TEK"
+    ]
+   }
+  ]
+ }
+}

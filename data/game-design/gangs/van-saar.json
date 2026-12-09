@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "1.0",
+ "id": "van-saar",
+ "name": "House Van Saar",
+ "overview": "“Necromunda is a vast machine and the sons and daughters of House Van Saar are its engineers. While other clans and Noble Houses have been content to embrace the slavish traditions of the Imperium, in particular its superstitious fear of technology, those of House Van Saar have sought to unravel the mysteries of humanity's lost age of advancement and progress.” (official book text as transcribed by the Necro-vox community reference)\n\nGang composition: House Van Saar follows the normal rules for Gang Composition.\n\n2017-2023 rules: House of Artifice.\n\n2026 (Necromunda Skirmish): Covered by the 2026 gang book 'Gangs of the Underhive' (listed there as 'six house gangs'). Has its own 2026 Underhive Crew boxed set (one for each of the six houses). 2026-era kits in miniatures: Van Saar Underhive Crew.",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): House Van Saar gang list",
+   "page": null,
+   "url": "https://web.archive.org/web/20240125042810/https://necrovox.org/docs/gangs/gang-lists/house-van-saar/"
+  },
+  {
+   "type": "book",
+   "title": "House of Artifice",
+   "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+   "url": null
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: Saturday Pre-orders – Gang warfare erupts in the underhive (official)",
+   "page": "Article read on 6 Dec 2026. Earlier photo research dates the pre-order to 1 Aug 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: The Big Summer Preview – Back to the Underhive (official)",
+   "page": "Article read on 6 Dec 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/9er1rhow/the-big-summer-preview-back-to-the-underhive/"
+  }
+ ]
+}

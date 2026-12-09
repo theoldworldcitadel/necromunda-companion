@@ -1,0 +1,9 @@
+{
+ "schemaVersion": "1.0",
+ "short": "Rules data: Necromunda 2017 edition (N18), books to Oct 2023",
+ "label": "Necromunda 2017 edition (N18), books to Oct 2023 (community copy of the official books)",
+ "detail": "Every stat, cost, skill, rule and wargear profile in this app is from the Necromunda 2017 edition (N18), as transcribed by the Necro-vox community reference from the books up to October 2023. That is a fan-run copy of the official Games Workshop books. It is now offline, so the data was read from Internet Archive snapshots dated 25 Jan 2024. It is not the official text. The 2017 edition itself ran until the 2026 edition launched; later N18 books, such as Hive Secundus (2024) and Halls of the Ancients (2025), are outside this data, and their fighter types are shown as rules pending.",
+ "n26": "The Warhammer Necromunda Skirmish edition (2026) launched on 15 Aug 2026. This app holds no 2026 numbers or rules. Where 2026 treats a unit differently, the entry carries a sourced “Edition note”. Fighter types that exist only in 2026 are shown as rules pending.",
+ "terms": "Labels follow the 2017–2023 rules data (for example Exotic Beast). Where the rules data gives a unit's type or role, that wording is used; later N18 books (Hive Secundus 2024, Halls of the Ancients 2025) and 2026 wording appear only as sourced notes or as 'not in this app's data' markers.",
+ "line": "Rules data: Necromunda 2017 edition (N18), books to Oct 2023"
+}

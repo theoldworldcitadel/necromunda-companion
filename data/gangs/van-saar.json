@@ -1,0 +1,3471 @@
+{
+ "schemaVersion": "1.0",
+ "id": "van-saar",
+ "name": "House Van Saar",
+ "source": {
+  "type": "verified-gallery",
+  "title": "Necromunda: House Van Saar miniatures",
+  "path": "/workspace/van-saar-gallery",
+  "review": "/workspace/van-saar-gallery-review"
+ },
+ "overview": null,
+ "sections": [
+  {
+   "id": "gallery-1",
+   "title": "Underhive Crew, 2018 gang and upgrades"
+  },
+  {
+   "id": "gallery-2",
+   "title": "Archeoteks, Tek-hunters and Ash Wastes Arachni-rig"
+  },
+  {
+   "id": "gallery-3",
+   "title": "Forge World kits"
+  },
+  {
+   "id": "gallery-4",
+   "title": "Hive Secundus starter and legacy metal"
+  }
+ ],
+ "kits": [
+  {
+   "id": "van-saar-underhive-crew",
+   "gang": "van-saar",
+   "section": "gallery-1",
+   "title": "Van Saar Underhive Crew (released 15 Aug 2026)",
+   "boxName": "Van Saar Underhive Crew",
+   "category": "gang-kit",
+   "facts": "Loaded boxed set (GW-301-68) of 16 plastic miniatures: 10 Van Saar Gang fighters (one buildable as an optional Van Saar Prime), 2 Archeoteks and 4 Neoteks on Grav-Cutters, plus a Van Saar Weapons & Upgrades frame set. 413 components, 12x 25mm and 4x 32mm bases, 6 groove stems. It reuses the sculpts of the Van Saar Gang and Archeoteks & Grav-cutters kits. The fighter-by-fighter build options below come from the 2018 Van Saar Gang kit text, because the box text only says the fighters have interchangeable heads and weapon arms.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "2x Gang body 1: lasgun and power knife, or suppression laser",
+     "note": "Possible match: running fighter with a large shoulder gun (uncertain, not matched)"
+    },
+    {
+     "photographed": false,
+     "text": "2x Gang body 2: plasma gun and shock stave, or rad cannon",
+     "note": "Possible match: running fighter with a blue-lensed backpack (uncertain, not matched)"
+    },
+    {
+     "photographed": false,
+     "text": "2x Gang body 3: lascarbine or lasgun",
+     "note": "Two fighters carry long rifles, but which rifle is which is not confirmed"
+    },
+    {
+     "photographed": true,
+     "text": "2x Gang body 4: combi-weapon (lasgun/melta) and Hrystrar energy shield, or lasgun",
+     "note": "Photos: fighter with a curved energy shield (shield build confirmed; arm weapon not identified)"
+    },
+    {
+     "photographed": false,
+     "text": "2x Gang body 5: two plasma pistols, or two laspistols",
+     "note": "Possible match: helmeted fighter with a pistol-type arm gun (uncertain)"
+    },
+    {
+     "photographed": false,
+     "text": "Optional Van Saar Prime (one of the 10 fighters)",
+     "note": "Promo card shows a leader-style fighter with a big gun; that it is the Prime build is unconfirmed"
+    },
+    {
+     "photographed": true,
+     "text": "2x Archeotek: one with a spider-rig (extra servo-arms)",
+     "note": "Photo: Archeotek with four servo-arms and spine"
+    },
+    {
+     "photographed": true,
+     "text": "2x Archeotek: one with a rad beamer",
+     "note": "Same sculpt photographed on the Archeoteks & Grav-cutters box"
+    },
+    {
+     "photographed": true,
+     "text": "4x Neotek on Grav-Cutter, each with laspistol and energy shield, 4 heads",
+     "note": "Photos: two single shots plus a four-view panel; all four heads are not shown separately"
+    },
+    {
+     "photographed": true,
+     "text": "Weapons & Upgrades frame: 2 plasma cannons, 2 multi-meltas, 2 shock mauls, 2 servo claws, 4 meltaguns, 4 grav guns, 2 power knives, 4 rad guns, 4 flamers, 2 laspistols, 2 hand flamers, 10 alternative heads (5 variants x2), 4 additional gun arms",
+     "note": "Parts layout and the gang and Archeotek/Neotek sprues photographed (not labelled item by item)"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Underhive Crew: retailer page with full kit text",
+     "site": "hobbyworkshop.co.uk",
+     "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+    },
+    {
+     "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+    },
+    {
+     "label": "Van Saar Underhive Crew, mirrored photos and set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599097"
+    }
+   ],
+   "images": [
+    "van-saar/uc-box",
+    "van-saar/uc-group",
+    "van-saar/uc-field",
+    "van-saar/uc-g1",
+    "van-saar/uc-g2",
+    "van-saar/uc-g3",
+    "van-saar/uc-p1",
+    "van-saar/uc-p2",
+    "van-saar/uc-p3",
+    "van-saar/uc-p4",
+    "van-saar/uc-prime",
+    "van-saar/uc-arch",
+    "van-saar/uc-neo1",
+    "van-saar/uc-neo2",
+    "van-saar/uc-parts",
+    "van-saar/uc-sprue-g",
+    "van-saar/uc-sprue-ag"
+   ]
+  },
+  {
+   "id": "van-saar-gang",
+   "gang": "van-saar",
+   "section": "gallery-1",
+   "title": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+   "boxName": "Van Saar Gang",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 10 miniatures (GW 300-29), 25mm round bases. Kit text: 2 each of 5 body designs, 20 heads (12 bare, 8 helmeted), 10 pairs of shoulder pads, grenades and pouches. The boxed fighters are the same sculpts as the gang fighters in the Underhive Crew above.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "2x body 1: lasgun and power knife, or suppression laser",
+     "note": "No separate photo matched; see Underhive Crew above"
+    },
+    {
+     "photographed": false,
+     "text": "2x body 2: plasma gun and shock stave, or rad cannon",
+     "note": "No separate photo matched"
+    },
+    {
+     "photographed": false,
+     "text": "2x body 3: lascarbine or lasgun",
+     "note": "No separate photo matched"
+    },
+    {
+     "photographed": true,
+     "text": "2x body 4: combi-weapon (lasgun/melta) and Hrystrar energy shield, or lasgun",
+     "note": "Shield build photographed on the Underhive Crew fighters (same sculpt)"
+    },
+    {
+     "photographed": false,
+     "text": "2x body 5: two plasma pistols, or two laspistols",
+     "note": "No separate photo matched"
+    },
+    {
+     "photographed": true,
+     "text": "20 heads (12 bare, 8 helmeted), 10 pairs of shoulder pads, grenades and pouches",
+     "note": "Photo: a sprue from the kit"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Gang on warhammer.com",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Necromunda-Van-Saar-Gang-2018"
+    },
+    {
+     "label": "Van Saar Gang, retailer page",
+     "site": "elementgames.co.uk",
+     "url": "https://elementgames.co.uk/warhammer-40k/necromunda-van-saar-gang"
+    },
+    {
+     "label": "Van Saar Gang kit text, mirrored",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599006"
+    }
+   ],
+   "images": [
+    "van-saar/vg-box",
+    "van-saar/vg-sprue"
+   ]
+  },
+  {
+   "id": "van-saar-weapons-upgrades",
+   "gang": "van-saar",
+   "section": "gallery-1",
+   "title": "Van Saar Weapons & Upgrades (released 9 Oct 2021)",
+   "boxName": "Van Saar Weapons & Upgrades",
+   "category": "upgrades",
+   "facts": "Plastic upgrade kit (GW 300-78), 66 pieces, compatible with the Van Saar Gang and Archeoteks & Grav-cutters kits. It adds weapons, alternative heads and arms; it is not a set of new fighters. The same frame is included in the Underhive Crew box.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2 plasma cannons, 2 multi-meltas, 2 shock mauls, 2 servo claws, 2 power knives",
+     "note": "Parts layout photographed (not labelled item by item)"
+    },
+    {
+     "photographed": true,
+     "text": "4 meltaguns, 4 grav guns, 4 rad guns, 4 flamers, 2 laspistols, 2 hand flamers",
+     "note": "Parts layout photographed (not labelled item by item)"
+    },
+    {
+     "photographed": true,
+     "text": "10 alternative heads (5 variants x2) and 4 additional gun arms",
+     "note": "Parts layout photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Weapons & Upgrades",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-weapons-and-upgrades-2021"
+    },
+    {
+     "label": "Van Saar Weapons & Upgrades, retailer page",
+     "site": "hobbyworkshop.co.uk",
+     "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-weapons-upgrades.html"
+    },
+    {
+     "label": "Van Saar Weapons & Upgrades, set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99120599033"
+    }
+   ],
+   "images": [
+    "van-saar/wu-parts"
+   ]
+  },
+  {
+   "id": "van-saar-archeoteks-grav-cutters",
+   "gang": "van-saar",
+   "section": "gallery-2",
+   "title": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+   "boxName": "Van Saar Archeoteks & Grav-cutters",
+   "category": "gang-kit",
+   "facts": "Plastic kit (GW 300-71) of 138 parts building 2 Archeoteks and 4 Neoteks, with four 32mm bases, two 25mm bases and six 45mm groove stems. Archeoteks are Champions; one has a rad beamer, the other a spider-rig. Each Neotek rides a grav-cutter with a laspistol and an energy shield, and the kit has four heads.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Archeotek with a rad beamer",
+     "note": "Photo: Archeotek with a shoulder-mounted beamer, hose and claw. By elimination with the spider-rig model"
+    },
+    {
+     "photographed": true,
+     "text": "Archeotek with a spider-rig",
+     "note": "Photo: Archeotek with four servo-arms"
+    },
+    {
+     "photographed": true,
+     "text": "4x Neotek on grav-cutter, each with laspistol and energy shield, four heads",
+     "note": "Photos: two single shots, a group shot and a panel; all four heads are not separately shown"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Archeoteks & Grav-cutters",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+    },
+    {
+     "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+     "site": "northeastmodelcentre.co.uk",
+     "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+    },
+    {
+     "label": "Unboxing and build",
+     "site": "spikeybits.com",
+     "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+    }
+   ],
+   "images": [
+    "van-saar/ag-box",
+    "van-saar/ag-group",
+    "van-saar/ag-rad",
+    "van-saar/ag-spider",
+    "van-saar/ag-neo1",
+    "van-saar/ag-neo2",
+    "van-saar/ag-panel"
+   ]
+  },
+  {
+   "id": "van-saar-tek-hunters",
+   "gang": "van-saar",
+   "section": "gallery-2",
+   "title": "Van Saar Tek-hunters (released 31 Aug 2024)",
+   "boxName": "Van Saar Tek-hunters",
+   "category": "gang-kit",
+   "facts": "Plastic kit (GW 301-33) of 8 specialists, 178 components, 8x 25mm bases, also in the Hive Secundus box. Two identical sprues each hold four bodies. Each Tek-hunter wears an armoured bodyglove and a shoulder-mounted photo-lumen.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "2x Augurtek with lasgun, or Gunntek with long las rifle and refraction cloak",
+     "note": "Gunntek build photographed (long las, cloak); the Augurtek-with-lasgun alternative is not"
+    },
+    {
+     "photographed": true,
+     "text": "2x Bioteknist with lasgun, or Augurtek with las carbine, augurspex and vox array",
+     "note": "Photos: Bioteknist with lasgun; Augurtek with twin vox antennae"
+    },
+    {
+     "photographed": true,
+     "text": "2x Bioteknist with servo-medicae and laspistol, or Gunntek with lasgun",
+     "note": "Photo: hooded Bioteknist with a raised syringe/tool on a hose (detail crop and group shot); the pistol-type gun is not confirmed. The Gunntek-with-lasgun alternative is not photographed"
+    },
+    {
+     "photographed": true,
+     "text": "2x Teknomat, each with a rad gun or a flamer/man-catcher combi-weapon",
+     "note": "Photo: Teknomat with twin-muzzle gun and an arm rod above, probably the combi-weapon (not confirmed)"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Tek-hunters",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+    },
+    {
+     "label": "Van Saar Tek-hunters, retailer page with full kit text",
+     "site": "wargamestore.com",
+     "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+    },
+    {
+     "label": "Hive Secundus review with sprue breakdown",
+     "site": "taleofpainters.com",
+     "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+    }
+   ],
+   "images": [
+    "van-saar/th-box",
+    "van-saar/th-group",
+    "van-saar/th-tm",
+    "van-saar/th-bio",
+    "van-saar/th-gun",
+    "van-saar/th-aug",
+    "van-saar/th-p2"
+   ]
+  },
+  {
+   "id": "van-saar-ash-wastes-arachni-rig",
+   "gang": "van-saar",
+   "section": "gallery-2",
+   "title": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+   "boxName": "Van Saar Ash Wastes Arachni-rig",
+   "category": "gang-kit",
+   "facts": "Plastic kit (GW 301-22) of 120 components building 2 Ash Wastes Arachni-rigs ('Ash-jumpers') with jump boosters, 2x 50mm round bases with flying stems. Each has twinned heavy las carbines, two servo-arms, and a choice of arm guns, with a closed or open canopy. Two pilot heads are included. Not to be confused with the Forge World Arachni-rig.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2x Ash Wastes Arachni-rig with twinned heavy las carbines and servo-arms",
+     "note": "Photos: both rigs together, and each rig on its own"
+    },
+    {
+     "photographed": false,
+     "text": "Arm guns: plasma gun or flamer, and rad gun or harpoon launcher",
+     "note": "Close-ups show gun arms but do not name the weapon"
+    },
+    {
+     "photographed": true,
+     "text": "Open canopy with pilot, 2 pilot heads",
+     "note": "Photo: panel shows the pilot's face in an open canopy; both heads are not separately shown"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Ash Wastes Arachni-rig",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+    },
+    {
+     "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+     "site": "comixzone.com",
+     "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+    }
+   ],
+   "images": [
+    "van-saar/ar-box",
+    "van-saar/ar-group",
+    "van-saar/ar-a",
+    "van-saar/ar-b",
+    "van-saar/ar-panel"
+   ]
+  },
+  {
+   "id": "van-saar-arachni-rig",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin)",
+   "boxName": "Van Saar Arachni-rig (Forge World)",
+   "category": "gang-kit",
+   "facts": "Forge World resin kit of one Van Saar Arachni-rig, 20 components, 40mm base. Heavy carapace or light carapace armour; four servo-arms, one swappable for a rad gun and one for a plasma gun. Live warhammer.com stock and price are not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "1x Arachni-rig, light or heavy carapace, four servo-arms, optional rad gun and plasma gun",
+     "note": "Photos: painted model and a four-view panel; the armour weight is not stated in the photos"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Arachni-rig",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-arachni-rig-2021"
+    },
+    {
+     "label": "Van Saar Arachni-rig, set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599063"
+    }
+   ],
+   "images": [
+    "van-saar/fw-ar-a",
+    "van-saar/fw-ar-b"
+   ]
+  },
+  {
+   "id": "van-saar-champions-in-mesh-and-flak-armour",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+   "boxName": "Van Saar Champions in Mesh and Flak Armour (Forge World)",
+   "category": "gang-kit",
+   "facts": "Forge World resin blister of two Champions, 17 components, 2x 25mm bases: one armed with a lasgun, the other with a las sub-carbine and servo-claw. One wears mesh armour and one flak armour, usable as an Augmek and an Archeotek. Listed by independent retailers including Redcap Games and Plastic Wargaming; current stock is not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Champion with a lasgun",
+     "note": "Photo: cloaked fighter with a long lasgun"
+    },
+    {
+     "photographed": true,
+     "text": "Champion with a las sub-carbine and servo-claw",
+     "note": "Photo: the other fighter; the servo-claw is not clearly visible, so the pairing is by elimination"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Champions in Mesh & Flak Armour",
+     "site": "redcapgames.co.uk",
+     "url": "https://redcapgames.co.uk/products/van-saar-champions-in-mesh-flak-armour"
+    },
+    {
+     "label": "Van Saar Champions in Mesh and Flak Armour",
+     "site": "plasticwargaming.com",
+     "url": "https://www.plasticwargaming.com/en/van-saar-champions-in-mesh-and-flak-armour/"
+    },
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599058"
+    }
+   ],
+   "images": [
+    "van-saar/fw-ch-a",
+    "van-saar/fw-ch-b",
+    "van-saar/fw-ch-pack"
+   ]
+  },
+  {
+   "id": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+   "boxName": "Van Saar Champion in Carapace Armour with Cyberachnids (Forge World)",
+   "category": "gang-kit",
+   "facts": "Forge World resin kit, 36 components: one Augmek with a portable lascannon and three Cyberachnids (spider-like cyber-animals); one 25mm and three 32mm bases. Listed by independent retailers including Redcap Games and Black Legion Market; current stock is not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "1x Augmek Champion in carapace armour with a portable lascannon",
+     "note": "Photo: armoured Champion; lascannon not separately identified"
+    },
+    {
+     "photographed": true,
+     "text": "3x Cyberachnid",
+     "note": "Photos: three Cyberachnids shown separately"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+    },
+    {
+     "label": "Van Saar Champion with Cyberachnids, retailer page",
+     "site": "redcapgames.co.uk",
+     "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+    },
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99860599059"
+    }
+   ],
+   "images": [
+    "van-saar/fw-cy-group",
+    "van-saar/fw-cy-aug",
+    "van-saar/fw-cy-1",
+    "van-saar/fw-cy-2",
+    "van-saar/fw-cy-3"
+   ]
+  },
+  {
+   "id": "van-saar-ash-waste-upgrades",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Ash Waste Upgrades (4 Nov 2023, resin)",
+   "boxName": "Van Saar Ash Waste Upgrades (Forge World)",
+   "category": "upgrades",
+   "facts": "Forge World resin kit of 30 components: 10 unique heads, 10 backpacks and 10 flasks, for the plastic Van Saar models. Warhammer Community (21 Oct 2023) says 30 components; some retailers call it a 40-piece kit while listing the same 30 parts.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "10 heads, 10 backpacks, 10 flasks",
+     "note": "Photo: painted overview of all parts"
+    }
+   ],
+   "links": [
+    {
+     "label": "Saturday pre-order: House Van Saar suit up and enter the Ash Wastes",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/fd8FUjAa/saturday-pre-order-house-van-saar-suit-up-and-enter-the-ash-wastes/"
+    },
+    {
+     "label": "Van Saar Ash Waste Upgrades, retailer page",
+     "site": "blacklegionmarket.co",
+     "url": "https://blacklegionmarket.co/product/van-saar-ash-waste-upgrades/"
+    }
+   ],
+   "images": [
+    "van-saar/fw-ash"
+   ]
+  },
+  {
+   "id": "van-saar-weapons-set-1",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Weapons Set 1 (14 Sep 2018, resin)",
+   "boxName": "Van Saar Weapons Set 1 (Forge World)",
+   "category": "upgrades",
+   "facts": "Resin upgrade kit: power knife, servo claw, shock baton, hand flamer, las sub-carbine, combi-plasmagun, 2 flamers, 2 gravguns, rad gun, meltagun, plasma cannon, shockstave, plus arms and shoulders. A listing was found at Anrygame; live warhammer.com stock is not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Weapons: power knife, servo claw, shock baton, hand flamer, las sub-carbine, combi-plasmagun, 2 flamers, 2 gravguns, rad gun, meltagun, plasma cannon, shockstave, arms and shoulders",
+     "note": "Photo: unpainted parts, not labelled item by item"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Weapons Set 1",
+     "site": "anrygame.com",
+     "url": "https://anrygame.com/product/van-saar-weapons-set-1"
+    },
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599016"
+    }
+   ],
+   "images": [
+    "van-saar/fw-w1"
+   ]
+  },
+  {
+   "id": "van-saar-weapons-set-2",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Weapons Set 2 (14 Sep 2018, resin)",
+   "boxName": "Van Saar Weapons Set 2 (Forge World)",
+   "category": "upgrades",
+   "facts": "Resin upgrade kit: power knife, servo claw, shock baton, hand flamer, las sub-carbine, combi-plasmagun, flamer, gravgun, 2 rad guns, 2 meltaguns, lasgun, shockstave, plus arms and shoulders. No live stock listing was found, so it may be discontinued.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Weapons: power knife, servo claw, shock baton, hand flamer, las sub-carbine, combi-plasmagun, flamer, gravgun, 2 rad guns, 2 meltaguns, lasgun, shockstave, arms and shoulders",
+     "note": "Photo: parts, not labelled item by item"
+    }
+   ],
+   "links": [
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599017"
+    },
+    {
+     "label": "Forge World Van Saar upgrade packs, announcement",
+     "site": "belloflostsouls.net",
+     "url": "https://www.belloflostsouls.net/2018/09/fw-the-van-saar-upgrade-packs-are-up-for-pre-order.html"
+    }
+   ],
+   "images": [
+    "van-saar/fw-w2"
+   ]
+  },
+  {
+   "id": "van-saar-energy-shield-set",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Energy Shield Set (14 Sep 2018, resin)",
+   "boxName": "Van Saar Energy Shield Set (Forge World)",
+   "category": "upgrades",
+   "facts": "Resin upgrade kit: 4 Hystrar pattern energy shields (modelled open), 1 closed shield, hand flamer, plasma pistol, las carbine, flamer, shock stave, plus arms and shoulders. An eBay Australia listing was the only offering found; no confirmed retailer stock.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "4 open energy shields, 1 closed shield, hand flamer, plasma pistol, las carbine, flamer, shock stave",
+     "note": "Photos: parts layout and a built example"
+    }
+   ],
+   "links": [
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599018"
+    },
+    {
+     "label": "Forge World Van Saar upgrade packs, announcement",
+     "site": "belloflostsouls.net",
+     "url": "https://www.belloflostsouls.net/2018/09/fw-the-van-saar-upgrade-packs-are-up-for-pre-order.html"
+    }
+   ],
+   "images": [
+    "van-saar/fw-es-a",
+    "van-saar/fw-es-b"
+   ]
+  },
+  {
+   "id": "van-saar-head-upgrade-set",
+   "gang": "van-saar",
+   "section": "gallery-3",
+   "title": "Forge World Van Saar Head Upgrade Set (11 Jan 2019, resin)",
+   "boxName": "Van Saar Head Upgrade Set (Forge World)",
+   "category": "upgrades",
+   "facts": "Resin kit of 12 heads for the plastic Van Saar Gang. No confirmed stock listing was found, so it may be discontinued.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "12 heads",
+     "note": "Photo: all 12 heads"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Head Upgrade Set",
+     "site": "incomgaming.co.uk",
+     "url": "https://www.incomgaming.co.uk/products/van-saar-head-upgrade-set"
+    },
+    {
+     "label": "Set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599027"
+    }
+   ],
+   "images": [
+    "van-saar/fw-heads"
+   ]
+  },
+  {
+   "id": "necromunda-hive-secundus",
+   "gang": "van-saar",
+   "section": "gallery-4",
+   "title": "Starter set with Van Saar: Necromunda Hive Secundus (released 3 Aug 2024)",
+   "boxName": "Necromunda: Hive Secundus",
+   "category": "starter",
+   "facts": "Boxed game (GW 301-34) with 29 miniatures: 8 Van Saar Tek-hunters, 2 Orrus Spyre Hunters, a Caryatid Prime, 6 Malstrain Genestealers, 4 Malstrain Tyramites and 8 Brood Scum, plus rules and terrain. Pre-order was 20 Jul 2024; release 3 Aug 2024. Only the 8 Tek-hunters are Van Saar; they are the same sculpts as the Tek-hunters kit. Other factions are out of scope.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "8x Van Saar Tek-hunters",
+     "note": "Same sculpts as the Tek-hunters kit, which is photographed build by build"
+    }
+   ],
+   "links": [
+    {
+     "label": "Necromunda: Hive Secundus",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-hive-secundus-2024"
+    },
+    {
+     "label": "Hive Secundus, head into the depths",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/t2535Gm8/necromunda-hive-secundus-head-into-the-depths-with-a-complete-two-player-campaign/"
+    }
+   ],
+   "images": [
+    "van-saar/hs-box"
+   ]
+  },
+  {
+   "id": "house-van-saar-citadel-metal-1995",
+   "gang": "van-saar",
+   "section": "gallery-4",
+   "title": "Legacy metal range, out of production (1995)",
+   "boxName": "House Van Saar (Citadel metal, 1995)",
+   "category": "legacy",
+   "facts": "Original 1995 Citadel white-metal Van Saar range, sculpted by Gary Morley, with an 8-figure gang box (GW 0051) and blisters (8105A juves, 8105B gangers, 8105C leader, 8105E heavy). Per the Lost Minis wiki entry for 0051, the box holds 1 Leader (plasma pistol and chainsword), 1 Heavy (heavy stubber), 4 Gangers (shotgun; lasgun; autogun and laspistol; autogun) and 2 Juves (laspistol; autopistol and stub gun). A Miniswap listing for 8105J gives a different mix (1 leader, 1 heavy, 1 juve, 5 gangers); sources conflict, so the box contents below follow Lost Minis. The whole 1995-97 range, listed separately, is 14 figures: 2 leaders, 2 heavies, 6 gangers and 4 juves (one other index lists 13). This range is not sold by Games Workshop; it is shown for completeness, with photos of the box and one blister only, and the individual figures are listed but not pictured.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Gang box of 8 figures (GW 0051), per Lost Minis: 1 Leader (plasma pistol and chainsword), 1 Heavy (heavy stubber), 4 Gangers (shotgun; lasgun; autogun and laspistol; autogun), 2 Juves (laspistol; autopistol and stub gun)",
+     "note": "Photos: box front, box back, unpainted contents; the eight figures are not identified one by one in the photos"
+    },
+    {
+     "photographed": false,
+     "text": "Whole 1995-97 range, 2x Leader: plasma pistol and chainsword; meltagun and chainsword",
+     "note": "Not photographed individually"
+    },
+    {
+     "photographed": false,
+     "text": "Whole 1995-97 range, 2x Heavy: heavy stubber; heavy plasma gun",
+     "note": "Not photographed individually"
+    },
+    {
+     "photographed": false,
+     "text": "Whole 1995-97 range, 6x Ganger: lasgun; shotgun; autogun and laspistol; autogun; lasgun and autopistol; boltgun",
+     "note": "Not photographed individually"
+    },
+    {
+     "photographed": false,
+     "text": "Whole 1995-97 range, 4x Juve: laspistol; autopistol and stub gun; autopistol; stub gun and club",
+     "note": "Only the 8105A juves blister is photographed; the individual juves are not matched to it"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar 1995 range, collector guide",
+     "site": "collecting-citadel-miniatures.com",
+     "url": "http://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+    },
+    {
+     "label": "0051 House Van Saar",
+     "site": "miniatures-workshop.com",
+     "url": "https://miniatures-workshop.com/lostminiswiki/index.php?title=0051_House_Van_Saar"
+    },
+    {
+     "label": "Van Saar, set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-0051"
+    }
+   ],
+   "images": [
+    "van-saar/lg-box",
+    "van-saar/lg-back",
+    "van-saar/lg-parts",
+    "van-saar/lg-juves"
+   ]
+  },
+  {
+   "id": "van-saar-gang-99110599005",
+   "gang": "van-saar",
+   "section": "gallery-4",
+   "title": "Second-generation metal Van Saar Gang box (c.2003, Specialist Games)",
+   "boxName": "Van Saar Gang (99110599005)",
+   "category": "legacy",
+   "facts": "Specialist Games / Fanatic white-metal gang box, product code 99110599005 (also listed as GAW8105J / N008). The 2005 Specialist Games Catalogue, page 16, lists the box as containing 1 Leader, 1 Heavy, 2 Juves and 4 Gangers, and later retailer listings add that the models were chosen at random from the Van Saar range. Miniset gives a 1 January 2003 date that is a placeholder; Noble Knight dated the mail-order box to 2003. The same catalogue page shows the then-current range: two Leaders (meltagun and chainsword; plasma pistol and chainsword), multipart Heavies (plasma gun or heavy stubber, each a body plus weapon plus backpack), New Van Saar Body 1, 2 and 3, Heads 1 and 2, and Weapons Sprues 1, 2 and 3. The Collecting Citadel Miniatures guide to the 1999-onwards range, and the US 2005-2006 catalogue, also list a Body 4; the UK 2005 catalogue page shows Bodies 1 to 3 only. This range is out of production; only the box front and windowed back are photographed, and the figures inside are not visible one by one.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Gang box (99110599005): 1 Leader, 1 Heavy, 2 Juves and 4 Gangers",
+     "note": "Photos: box front (code 99110599005) and windowed back; the eight figures are not separately visible"
+    },
+    {
+     "photographed": false,
+     "text": "Leaders: meltagun and chainsword; plasma pistol and chainsword",
+     "note": "Listed on the 2005 catalogue page; not photographed as separate figures here"
+    },
+    {
+     "photographed": false,
+     "text": "Multipart Heavies: plasma gun or heavy stubber (body, weapon and backpack)",
+     "note": "Listed on the 2005 catalogue page; not photographed as separate figures here"
+    },
+    {
+     "photographed": false,
+     "text": "New Van Saar Body 1, 2 and 3; Heads 1 and 2; Weapons Sprues 1, 2 and 3",
+     "note": "Listed on the 2005 UK catalogue page. CCM and the US 2005-06 catalogue also list a Body 4; not photographed separately here"
+    }
+   ],
+   "links": [
+    {
+     "label": "Van Saar Gang, set data",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99110599005"
+    },
+    {
+     "label": "2005 Specialist Games Catalogue, House Van Saar, p.16",
+     "site": "solegends.com (archived)",
+     "url": "https://web.archive.org/web/20200806032235/http://www.solegends.com/citcat2005spc/c2005spcp0016-02.htm"
+    },
+    {
+     "label": "Necromunda 1999 onwards, collectors' guide",
+     "site": "collecting-citadel-miniatures.com",
+     "url": "https://www.collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1999_onwards_-_Collectors_Guide"
+    }
+   ],
+   "images": [
+    "van-saar/lg2-box",
+    "van-saar/lg2-back"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": "van-saar/uc-box",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-box.webp",
+   "thumb": "img/van-saar/uc-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Underhive Crew box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/uc-box.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-group",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-group.webp",
+   "thumb": "img/van-saar/uc-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Underhive Crew, assembled group",
+   "role": "All 16 miniatures",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/uc-group.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-field",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-field.webp",
+   "thumb": "img/van-saar/uc-field.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Underhive Crew on a battlefield",
+   "role": "All 16 miniatures",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/uc-field.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-g1",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-g1.webp",
+   "thumb": "img/van-saar/uc-g1.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Gang fighter, running with a large gun on the shoulder",
+   "role": "Gang fighter",
+   "loadout": "Large cylindrical gun carried at the shoulder",
+   "note": "Weapon and body match uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-g2",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-g2.webp",
+   "thumb": "img/van-saar/uc-g2.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Gang fighter, running with a backpack",
+   "role": "Gang fighter",
+   "loadout": "Blue-lensed backpack unit, holstered pistol",
+   "note": "Build match uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-g3",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-g3.webp",
+   "thumb": "img/van-saar/uc-g3.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Gang fighter with energy shield",
+   "role": "Gang fighter",
+   "loadout": "Energy shield on the left arm, gun arm raised",
+   "note": "Shield build confirmed, gun type not identified",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield"
+   ]
+  },
+  {
+   "id": "van-saar/uc-p1",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-p1.webp",
+   "thumb": "img/van-saar/uc-p1.thumb.webp",
+   "width": 754,
+   "height": 770,
+   "label": "Van Saar Gang fighter with energy shield, close view",
+   "role": "Gang fighter",
+   "loadout": "Energy shield, gun arm pointing",
+   "note": "Crop of an official four-view panel; same build as above",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield"
+   ]
+  },
+  {
+   "id": "van-saar/uc-p2",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-p2.webp",
+   "thumb": "img/van-saar/uc-p2.thumb.webp",
+   "width": 754,
+   "height": 770,
+   "label": "Van Saar Gang fighter, helmeted",
+   "role": "Gang fighter",
+   "loadout": "Pistol-type gun arm pointing, second arm gun lowered",
+   "note": "Crop of the four-view panel; build uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-p3",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-p3.webp",
+   "thumb": "img/van-saar/uc-p3.thumb.webp",
+   "width": 754,
+   "height": 786,
+   "label": "Van Saar Gang fighter with long gun",
+   "role": "Gang fighter",
+   "loadout": "Long rifle held low",
+   "note": "Crop of the four-view panel; rifle type uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "long-rifle"
+   ]
+  },
+  {
+   "id": "van-saar/uc-p4",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-p4.webp",
+   "thumb": "img/van-saar/uc-p4.thumb.webp",
+   "width": 754,
+   "height": 786,
+   "label": "Van Saar Gang fighter with rifle across the chest",
+   "role": "Gang fighter",
+   "loadout": "Rifle (lascarbine or lasgun)",
+   "note": "Crop of the four-view panel; rifle type uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "las-carbine",
+    "lasgun"
+   ]
+  },
+  {
+   "id": "van-saar/uc-prime",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-prime.webp",
+   "thumb": "img/van-saar/uc-prime.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Gang fighter, promo card",
+   "role": "Gang fighter, possibly the Prime",
+   "loadout": "Large green gun",
+   "note": "Official promo card; build unconfirmed",
+   "uncertain": true,
+   "kind": "promo",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/uc-prime.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-arch",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-arch.webp",
+   "thumb": "img/van-saar/uc-arch.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Archeotek with spider-rig",
+   "role": "Champion (Archeotek)",
+   "loadout": "Spider-rig: extra servo-arms; pistol-type gun in one hand",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-neo1",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-neo1.webp",
+   "thumb": "img/van-saar/uc-neo1.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Neotek on Grav-Cutter, view 1",
+   "role": "Neotek",
+   "loadout": "Laspistol and energy shield, flying base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield",
+    "laspistol"
+   ]
+  },
+  {
+   "id": "van-saar/uc-neo2",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-neo2.webp",
+   "thumb": "img/van-saar/uc-neo2.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Neotek on Grav-Cutter, view 2",
+   "role": "Neotek",
+   "loadout": "Laspistol and energy shield, flying base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield",
+    "laspistol"
+   ]
+  },
+  {
+   "id": "van-saar/uc-parts",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-parts.webp",
+   "thumb": "img/van-saar/uc-parts.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Model size chart and Weapons & Upgrades parts",
+   "role": "Box contents",
+   "loadout": "Weapon, arm and head parts, shown x2",
+   "note": "One frame of parts, labels not given",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/uc-parts.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-sprue-g",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-sprue-g.webp",
+   "thumb": "img/van-saar/uc-sprue-g.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Gang frames from the Underhive Crew",
+   "role": "Kit frame",
+   "loadout": "Bodies, heads, arms and weapons",
+   "note": "Official sprue photo, marked x2",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/uc-sprue-g.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/uc-sprue-ag",
+   "gang": "van-saar",
+   "kit": "van-saar-underhive-crew",
+   "file": "img/van-saar/uc-sprue-ag.webp",
+   "thumb": "img/van-saar/uc-sprue-ag.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Archeotek and Grav-cutter frames from the Underhive Crew",
+   "role": "Kit frame",
+   "loadout": "Archeotek and Neotek parts",
+   "note": "Official sprue photo, marked x2",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Van Saar Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Van Saar Underhive Crew: retailer page with full kit text",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-underhive-crew.html"
+     },
+     {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     {
+      "label": "Van Saar Underhive Crew, mirrored photos and set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599097"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Saturday pre-orders: gang warfare erupts in the underhive",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/uc-sprue-ag.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/vg-box",
+   "gang": "van-saar",
+   "kit": "van-saar-gang",
+   "file": "img/van-saar/vg-box.webp",
+   "thumb": "img/van-saar/vg-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Gang box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Box art shows all 10 fighters",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+    "links": [
+     {
+      "label": "Van Saar Gang on warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Van-Saar-Gang-2018"
+     },
+     {
+      "label": "Van Saar Gang, retailer page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/warhammer-40k/necromunda-van-saar-gang"
+     },
+     {
+      "label": "Van Saar Gang kit text, mirrored",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599006"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Gang on warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Van-Saar-Gang-2018"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/vg-sprue",
+   "gang": "van-saar",
+   "kit": "van-saar-gang",
+   "file": "img/van-saar/vg-sprue.webp",
+   "thumb": "img/van-saar/vg-sprue.thumb.webp",
+   "width": 1000,
+   "height": 666,
+   "label": "Van Saar Gang sprue",
+   "role": "Kit frame",
+   "loadout": "Bodies, heads, arms and weapons, unassembled",
+   "note": "Retailer photo of one sprue",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+    "links": [
+     {
+      "label": "Van Saar Gang on warhammer.com",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Van-Saar-Gang-2018"
+     },
+     {
+      "label": "Van Saar Gang, retailer page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/warhammer-40k/necromunda-van-saar-gang"
+     },
+     {
+      "label": "Van Saar Gang kit text, mirrored",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599006"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/vg-sprue.large.webp",
+    "width": 1100,
+    "height": 733
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/wu-parts",
+   "gang": "van-saar",
+   "kit": "van-saar-weapons-upgrades",
+   "file": "img/van-saar/wu-parts.webp",
+   "thumb": "img/van-saar/wu-parts.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Weapons & Upgrades parts, painted",
+   "role": "Upgrade set",
+   "loadout": "Weapons, heads and arms on show",
+   "note": "No box photo found; shows the frame contents",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Van Saar Weapons & Upgrades (released 9 Oct 2021)",
+    "links": [
+     {
+      "label": "Van Saar Weapons & Upgrades",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-weapons-and-upgrades-2021"
+     },
+     {
+      "label": "Van Saar Weapons & Upgrades, retailer page",
+      "site": "hobbyworkshop.co.uk",
+      "url": "https://www.hobbyworkshop.co.uk/necromunda-van-saar-weapons-upgrades.html"
+     },
+     {
+      "label": "Van Saar Weapons & Upgrades, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99120599033"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Weapons & Upgrades",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-weapons-and-upgrades-2021"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ag-box",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-box.webp",
+   "thumb": "img/van-saar/ag-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Archeoteks & Grav-cutters box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ag-group",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-group.webp",
+   "thumb": "img/van-saar/ag-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Archeoteks and Neoteks, assembled",
+   "role": "All 6 miniatures",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ag-rad",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-rad.webp",
+   "thumb": "img/van-saar/ag-rad.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Archeotek with rad beamer",
+   "role": "Champion (Archeotek)",
+   "loadout": "Rad beamer on the shoulder with a hose and claw; pistol-type gun in hand",
+   "note": "Beamer identified by elimination against the spider-rig model",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "rad-beamer"
+   ]
+  },
+  {
+   "id": "van-saar/ag-spider",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-spider.webp",
+   "thumb": "img/van-saar/ag-spider.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Archeotek with spider-rig",
+   "role": "Champion (Archeotek)",
+   "loadout": "Spider-rig of servo-arms; pistol-type gun in hand",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ag-neo1",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-neo1.webp",
+   "thumb": "img/van-saar/ag-neo1.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Neotek on Grav-cutter, view 1",
+   "role": "Neotek",
+   "loadout": "Laspistol and energy shield, flying base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield",
+    "laspistol"
+   ]
+  },
+  {
+   "id": "van-saar/ag-neo2",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-neo2.webp",
+   "thumb": "img/van-saar/ag-neo2.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Neotek on Grav-cutter, view 2",
+   "role": "Neotek",
+   "loadout": "Laspistol and energy shield, flying base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield",
+    "laspistol"
+   ]
+  },
+  {
+   "id": "van-saar/ag-panel",
+   "gang": "van-saar",
+   "kit": "van-saar-archeoteks-grav-cutters",
+   "file": "img/van-saar/ag-panel.webp",
+   "thumb": "img/van-saar/ag-panel.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Neotek and Archeotek details, box-back panel",
+   "role": "Neotek and Archeotek",
+   "loadout": "Shield, gun arm and servo-arm close-ups",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+    "links": [
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Van-Saar-Archeoteks-and-Grav-cutters-2020"
+     },
+     {
+      "label": "Van Saar Archeoteks & Grav-cutters, retailer page",
+      "site": "northeastmodelcentre.co.uk",
+      "url": "https://northeastmodelcentre.co.uk/product/gaming/games-workshop/necromunda/house-van-saar/van-saar-archeoteks-grav-cutters/"
+     },
+     {
+      "label": "Unboxing and build",
+      "site": "spikeybits.com",
+      "url": "https://spikeybits.com/van-saar-archeoteks-grav-cutters-unboxing-build/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/th-box",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-box.webp",
+   "thumb": "img/van-saar/th-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Tek-hunters box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/th-box.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/th-group",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-group.webp",
+   "thumb": "img/van-saar/th-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Tek-hunters, assembled group",
+   "role": "All 8 miniatures",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/th-group.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/th-tm",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-tm.webp",
+   "thumb": "img/van-saar/th-tm.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Teknomat, hooded with heavy gun",
+   "role": "Specialist (Teknomat)",
+   "loadout": "Two-handed gun with twin muzzles and an arm rod above, probably the flamer/man-catcher combi-weapon",
+   "note": "Rad gun alternative not ruled out; a hooded fighter with a blue-marked gun in the group shot may be the rad-gun build",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "combi-weapon",
+    "flamer",
+    "man-catcher"
+   ]
+  },
+  {
+   "id": "van-saar/th-bio",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-bio.webp",
+   "thumb": "img/van-saar/th-bio.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Bioteknist with lasgun",
+   "role": "Specialist (Bioteknist)",
+   "loadout": "Lasgun held across the body, raised servo-arms",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "lasgun"
+   ]
+  },
+  {
+   "id": "van-saar/th-gun",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-gun.webp",
+   "thumb": "img/van-saar/th-gun.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Van Saar Gunntek with long las and refraction cloak",
+   "role": "Specialist (Gunntek)",
+   "loadout": "Long las rifle, cloak",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "long-las-rifle"
+   ]
+  },
+  {
+   "id": "van-saar/th-aug",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-aug.webp",
+   "thumb": "img/van-saar/th-aug.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Augurtek with vox array and detail crops",
+   "role": "Specialist (Augurtek)",
+   "loadout": "Twin vox antennae; las carbine in the crops",
+   "note": "Panel of three crops, one fighter is shown whole",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/th-aug.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": [
+    "las-carbine"
+   ]
+  },
+  {
+   "id": "van-saar/th-p2",
+   "gang": "van-saar",
+   "kit": "van-saar-tek-hunters",
+   "file": "img/van-saar/th-p2.webp",
+   "thumb": "img/van-saar/th-p2.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Bioteknist with servo-medicae, and cloaked Gunntek",
+   "role": "Specialist (Bioteknist and Gunntek)",
+   "loadout": "Left: raised servo-medicae tool on a hose, pistol-type gun (not confirmed). Right: long las and cloak",
+   "note": "Two crops from the official panel",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Tek-hunters (released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     {
+      "label": "Van Saar Tek-hunters, retailer page with full kit text",
+      "site": "wargamestore.com",
+      "url": "https://www.wargamestore.com/necromunda-van-saar-tek-hunters.html"
+     },
+     {
+      "label": "Hive Secundus review with sprue breakdown",
+      "site": "taleofpainters.com",
+      "url": "https://taleofpainters.com/2024/07/review-necromunda-hive-secundus/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Tek-hunters",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-tek-hunters-2024"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/th-p2.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": [
+    "long-las-rifle",
+    "servo-medicae"
+   ]
+  },
+  {
+   "id": "van-saar/ar-box",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-wastes-arachni-rig",
+   "file": "img/van-saar/ar-box.webp",
+   "thumb": "img/van-saar/ar-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Van Saar Ash Wastes Arachni-rig box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+      "site": "comixzone.com",
+      "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     "exact": true,
+     "basis": "described as an official photo; the only official page listed for this kit"
+    }
+   },
+   "large": {
+    "file": "img/van-saar/ar-box.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ar-group",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-wastes-arachni-rig",
+   "file": "img/van-saar/ar-group.webp",
+   "thumb": "img/van-saar/ar-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Two Ash Wastes Arachni-rigs, assembled",
+   "role": "Arachni-rig (2)",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+      "site": "comixzone.com",
+      "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/ar-group.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ar-a",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-wastes-arachni-rig",
+   "file": "img/van-saar/ar-a.webp",
+   "thumb": "img/van-saar/ar-a.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Ash Wastes Arachni-rig, view 1",
+   "role": "Arachni-rig",
+   "loadout": "Mid-leap, gun arm forward",
+   "note": "Arm gun type not identified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+      "site": "comixzone.com",
+      "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ar-b",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-wastes-arachni-rig",
+   "file": "img/van-saar/ar-b.webp",
+   "thumb": "img/van-saar/ar-b.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Ash Wastes Arachni-rig, view 2",
+   "role": "Arachni-rig",
+   "loadout": "Leaping, both gun arms out",
+   "note": "Arm gun type not identified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+      "site": "comixzone.com",
+      "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/ar-panel",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-wastes-arachni-rig",
+   "file": "img/van-saar/ar-panel.webp",
+   "thumb": "img/van-saar/ar-panel.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Ash Wastes Arachni-rig details",
+   "role": "Arachni-rig",
+   "loadout": "Open canopy with pilot, gun arms, servo-arm",
+   "note": "Four-view panel",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-ash-wastes-arachni-rig-2023"
+     },
+     {
+      "label": "Van Saar Ash Wastes Arachni-rig, retailer page",
+      "site": "comixzone.com",
+      "url": "https://www.comixzone.com/necromunda-van-saar-ash-wastes-arachni-rig.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/ar-panel.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-ar-a",
+   "gang": "van-saar",
+   "kit": "van-saar-arachni-rig",
+   "file": "img/van-saar/fw-ar-a.webp",
+   "thumb": "img/van-saar/fw-ar-a.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Arachni-rig, painted",
+   "role": "Brute (Arachni-rig)",
+   "loadout": "Servo-arms, one with a hand claw forward",
+   "note": "Armour weight and gun swaps not identified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-arachni-rig-2021"
+     },
+     {
+      "label": "Van Saar Arachni-rig, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599063"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-ar-b",
+   "gang": "van-saar",
+   "kit": "van-saar-arachni-rig",
+   "file": "img/van-saar/fw-ar-b.webp",
+   "thumb": "img/van-saar/fw-ar-b.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Arachni-rig, view 2",
+   "role": "Brute (Arachni-rig)",
+   "loadout": "Servo-arms",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Arachni-rig",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-van-saar-arachni-rig-2021"
+     },
+     {
+      "label": "Van Saar Arachni-rig, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599063"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-ch-a",
+   "gang": "van-saar",
+   "kit": "van-saar-champions-in-mesh-and-flak-armour",
+   "file": "img/van-saar/fw-ch-a.webp",
+   "thumb": "img/van-saar/fw-ch-a.thumb.webp",
+   "width": 390,
+   "height": 740,
+   "label": "Van Saar Champion with lasgun, cloaked",
+   "role": "Champion (Augmek, likely)",
+   "loadout": "Lasgun held at the hip",
+   "note": "Which armour (mesh or flak) not stated",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champions in Mesh & Flak Armour",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champions-in-mesh-flak-armour"
+     },
+     {
+      "label": "Van Saar Champions in Mesh and Flak Armour",
+      "site": "plasticwargaming.com",
+      "url": "https://www.plasticwargaming.com/en/van-saar-champions-in-mesh-and-flak-armour/"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599058"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "lasgun"
+   ]
+  },
+  {
+   "id": "van-saar/fw-ch-b",
+   "gang": "van-saar",
+   "kit": "van-saar-champions-in-mesh-and-flak-armour",
+   "file": "img/van-saar/fw-ch-b.webp",
+   "thumb": "img/van-saar/fw-ch-b.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Champion with las sub-carbine",
+   "role": "Champion (Archeotek, likely)",
+   "loadout": "Compact gun in one hand, tentacle hoses",
+   "note": "Servo-claw not visible",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champions in Mesh & Flak Armour",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champions-in-mesh-flak-armour"
+     },
+     {
+      "label": "Van Saar Champions in Mesh and Flak Armour",
+      "site": "plasticwargaming.com",
+      "url": "https://www.plasticwargaming.com/en/van-saar-champions-in-mesh-and-flak-armour/"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599058"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-ch-pack",
+   "gang": "van-saar",
+   "kit": "van-saar-champions-in-mesh-and-flak-armour",
+   "file": "img/van-saar/fw-ch-pack.webp",
+   "thumb": "img/van-saar/fw-ch-pack.thumb.webp",
+   "width": 669,
+   "height": 1000,
+   "label": "Champions in Mesh and Flak Armour, blister pack",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champions in Mesh & Flak Armour",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champions-in-mesh-flak-armour"
+     },
+     {
+      "label": "Van Saar Champions in Mesh and Flak Armour",
+      "site": "plasticwargaming.com",
+      "url": "https://www.plasticwargaming.com/en/van-saar-champions-in-mesh-and-flak-armour/"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599058"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/fw-ch-pack.large.webp",
+    "width": 1004,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-cy-group",
+   "gang": "van-saar",
+   "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "file": "img/van-saar/fw-cy-group.webp",
+   "thumb": "img/van-saar/fw-cy-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Champion with three Cyberachnids, painted",
+   "role": "Champion with pets",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+     },
+     {
+      "label": "Van Saar Champion with Cyberachnids, retailer page",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599059"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-cy-aug",
+   "gang": "van-saar",
+   "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "file": "img/van-saar/fw-cy-aug.webp",
+   "thumb": "img/van-saar/fw-cy-aug.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Van Saar Champion in carapace armour",
+   "role": "Champion (Augmek)",
+   "loadout": "Armoured, spine-tail rig",
+   "note": "Lascannon not clearly identified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+     },
+     {
+      "label": "Van Saar Champion with Cyberachnids, retailer page",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599059"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-cy-1",
+   "gang": "van-saar",
+   "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "file": "img/van-saar/fw-cy-1.webp",
+   "thumb": "img/van-saar/fw-cy-1.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Cyberachnid, view 1",
+   "role": "Pet (Cyberachnid)",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+     },
+     {
+      "label": "Van Saar Champion with Cyberachnids, retailer page",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599059"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-cy-2",
+   "gang": "van-saar",
+   "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "file": "img/van-saar/fw-cy-2.webp",
+   "thumb": "img/van-saar/fw-cy-2.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Cyberachnid, view 2",
+   "role": "Pet (Cyberachnid)",
+   "loadout": "Blade-legs raised",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+     },
+     {
+      "label": "Van Saar Champion with Cyberachnids, retailer page",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599059"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-cy-3",
+   "gang": "van-saar",
+   "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+   "file": "img/van-saar/fw-cy-3.webp",
+   "thumb": "img/van-saar/fw-cy-3.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Cyberachnid, view 3",
+   "role": "Pet (Cyberachnid)",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+    "links": [
+     {
+      "label": "Van Saar Champion in Carapace Armour with Cyberachnids",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/van-saar-champion-with-cyberachnids-2021"
+     },
+     {
+      "label": "Van Saar Champion with Cyberachnids, retailer page",
+      "site": "redcapgames.co.uk",
+      "url": "https://redcapgames.co.uk/products/van-saar-champion-with-cyberarachnids"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99860599059"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-ash",
+   "gang": "van-saar",
+   "kit": "van-saar-ash-waste-upgrades",
+   "file": "img/van-saar/fw-ash.webp",
+   "thumb": "img/van-saar/fw-ash.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Ash Waste Upgrades, painted",
+   "role": "Upgrade set",
+   "loadout": "Heads, backpacks and flasks",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Ash Waste Upgrades (4 Nov 2023, resin)",
+    "links": [
+     {
+      "label": "Saturday pre-order: House Van Saar suit up and enter the Ash Wastes",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/fd8FUjAa/saturday-pre-order-house-van-saar-suit-up-and-enter-the-ash-wastes/"
+     },
+     {
+      "label": "Van Saar Ash Waste Upgrades, retailer page",
+      "site": "blacklegionmarket.co",
+      "url": "https://blacklegionmarket.co/product/van-saar-ash-waste-upgrades/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-w1",
+   "gang": "van-saar",
+   "kit": "van-saar-weapons-set-1",
+   "file": "img/van-saar/fw-w1.webp",
+   "thumb": "img/van-saar/fw-w1.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Weapons Set 1, parts",
+   "role": "Upgrade set",
+   "loadout": "Unpainted weapon parts and arms",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Weapons Set 1 (14 Sep 2018, resin)",
+    "links": [
+     {
+      "label": "Van Saar Weapons Set 1",
+      "site": "anrygame.com",
+      "url": "https://anrygame.com/product/van-saar-weapons-set-1"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599016"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-w2",
+   "gang": "van-saar",
+   "kit": "van-saar-weapons-set-2",
+   "file": "img/van-saar/fw-w2.webp",
+   "thumb": "img/van-saar/fw-w2.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Weapons Set 2, parts",
+   "role": "Upgrade set",
+   "loadout": "Weapon parts and arms",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Weapons Set 2 (14 Sep 2018, resin)",
+    "links": [
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599017"
+     },
+     {
+      "label": "Forge World Van Saar upgrade packs, announcement",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/09/fw-the-van-saar-upgrade-packs-are-up-for-pre-order.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-es-a",
+   "gang": "van-saar",
+   "kit": "van-saar-energy-shield-set",
+   "file": "img/van-saar/fw-es-a.webp",
+   "thumb": "img/van-saar/fw-es-a.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Energy Shield Set, assembled examples",
+   "role": "Upgrade set",
+   "loadout": "Fighters with open energy shields",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Energy Shield Set (14 Sep 2018, resin)",
+    "links": [
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599018"
+     },
+     {
+      "label": "Forge World Van Saar upgrade packs, announcement",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/09/fw-the-van-saar-upgrade-packs-are-up-for-pre-order.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "energy-shield"
+   ]
+  },
+  {
+   "id": "van-saar/fw-es-b",
+   "gang": "van-saar",
+   "kit": "van-saar-energy-shield-set",
+   "file": "img/van-saar/fw-es-b.webp",
+   "thumb": "img/van-saar/fw-es-b.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Energy Shield Set, parts",
+   "role": "Upgrade set",
+   "loadout": "Shields and weapon parts",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Energy Shield Set (14 Sep 2018, resin)",
+    "links": [
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599018"
+     },
+     {
+      "label": "Forge World Van Saar upgrade packs, announcement",
+      "site": "belloflostsouls.net",
+      "url": "https://www.belloflostsouls.net/2018/09/fw-the-van-saar-upgrade-packs-are-up-for-pre-order.html"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/fw-heads",
+   "gang": "van-saar",
+   "kit": "van-saar-head-upgrade-set",
+   "file": "img/van-saar/fw-heads.webp",
+   "thumb": "img/van-saar/fw-heads.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Van Saar Head Upgrade Set, 12 heads",
+   "role": "Upgrade set",
+   "loadout": "12 unpainted heads",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World Van Saar Head Upgrade Set (11 Jan 2019, resin)",
+    "links": [
+     {
+      "label": "Van Saar Head Upgrade Set",
+      "site": "incomgaming.co.uk",
+      "url": "https://www.incomgaming.co.uk/products/van-saar-head-upgrade-set"
+     },
+     {
+      "label": "Set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599027"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/hs-box",
+   "gang": "van-saar",
+   "kit": "necromunda-hive-secundus",
+   "file": "img/van-saar/hs-box.webp",
+   "thumb": "img/van-saar/hs-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Necromunda: Hive Secundus box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Box and contents spread; the Tek-hunters are not separately visible",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Starter set with Van Saar: Necromunda Hive Secundus (released 3 Aug 2024)",
+    "links": [
+     {
+      "label": "Necromunda: Hive Secundus",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-hive-secundus-2024"
+     },
+     {
+      "label": "Hive Secundus, head into the depths",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/t2535Gm8/necromunda-hive-secundus-head-into-the-depths-with-a-complete-two-player-campaign/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/hs-box.large.webp",
+    "width": 1100,
+    "height": 1136
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg-box",
+   "gang": "van-saar",
+   "kit": "house-van-saar-citadel-metal-1995",
+   "file": "img/van-saar/lg-box.webp",
+   "thumb": "img/van-saar/lg-box.thumb.webp",
+   "width": 1000,
+   "height": 664,
+   "label": "House Van Saar gang box, 1995",
+   "role": "Box",
+   "loadout": "8 metal figures shown on the box",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Legacy metal range, out of production (1995)",
+    "links": [
+     {
+      "label": "Van Saar 1995 range, collector guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "http://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     {
+      "label": "0051 House Van Saar",
+      "site": "miniatures-workshop.com",
+      "url": "https://miniatures-workshop.com/lostminiswiki/index.php?title=0051_House_Van_Saar"
+     },
+     {
+      "label": "Van Saar, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-0051"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/lg-box.large.webp",
+    "width": 1100,
+    "height": 730
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg-back",
+   "gang": "van-saar",
+   "kit": "house-van-saar-citadel-metal-1995",
+   "file": "img/van-saar/lg-back.webp",
+   "thumb": "img/van-saar/lg-back.thumb.webp",
+   "width": 1000,
+   "height": 666,
+   "label": "House Van Saar gang box, back",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Legacy metal range, out of production (1995)",
+    "links": [
+     {
+      "label": "Van Saar 1995 range, collector guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "http://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     {
+      "label": "0051 House Van Saar",
+      "site": "miniatures-workshop.com",
+      "url": "https://miniatures-workshop.com/lostminiswiki/index.php?title=0051_House_Van_Saar"
+     },
+     {
+      "label": "Van Saar, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-0051"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/lg-back.large.webp",
+    "width": 1100,
+    "height": 733
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg-parts",
+   "gang": "van-saar",
+   "kit": "house-van-saar-citadel-metal-1995",
+   "file": "img/van-saar/lg-parts.webp",
+   "thumb": "img/van-saar/lg-parts.thumb.webp",
+   "width": 1000,
+   "height": 656,
+   "label": "House Van Saar box contents, unpainted metal",
+   "role": "Box contents",
+   "loadout": "Unpainted metal figures and bases",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Legacy metal range, out of production (1995)",
+    "links": [
+     {
+      "label": "Van Saar 1995 range, collector guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "http://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     {
+      "label": "0051 House Van Saar",
+      "site": "miniatures-workshop.com",
+      "url": "https://miniatures-workshop.com/lostminiswiki/index.php?title=0051_House_Van_Saar"
+     },
+     {
+      "label": "Van Saar, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-0051"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": {
+    "file": "img/van-saar/lg-parts.large.webp",
+    "width": 1100,
+    "height": 722
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg-juves",
+   "gang": "van-saar",
+   "kit": "house-van-saar-citadel-metal-1995",
+   "file": "img/van-saar/lg-juves.webp",
+   "thumb": "img/van-saar/lg-juves.thumb.webp",
+   "width": 500,
+   "height": 833,
+   "label": "House Van Saar Juves blister (8105A)",
+   "role": "Juves",
+   "loadout": "Metal juves with blades and pistols",
+   "note": "Blister photo only",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Legacy metal range, out of production (1995)",
+    "links": [
+     {
+      "label": "Van Saar 1995 range, collector guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "http://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     {
+      "label": "0051 House Van Saar",
+      "site": "miniatures-workshop.com",
+      "url": "https://miniatures-workshop.com/lostminiswiki/index.php?title=0051_House_Van_Saar"
+     },
+     {
+      "label": "Van Saar, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-0051"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg2-box",
+   "gang": "van-saar",
+   "kit": "van-saar-gang-99110599005",
+   "file": "img/van-saar/lg2-box.webp",
+   "thumb": "img/van-saar/lg2-box.thumb.webp",
+   "width": 551,
+   "height": 713,
+   "label": "Second-generation Van Saar Gang box, front",
+   "role": "Box",
+   "loadout": "99110599005 / N008, windowed metal box",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Second-generation metal Van Saar Gang box (c.2003, Specialist Games)",
+    "links": [
+     {
+      "label": "Van Saar Gang, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99110599005"
+     },
+     {
+      "label": "2005 Specialist Games Catalogue, House Van Saar, p.16",
+      "site": "solegends.com (archived)",
+      "url": "https://web.archive.org/web/20200806032235/http://www.solegends.com/citcat2005spc/c2005spcp0016-02.htm"
+     },
+     {
+      "label": "Necromunda 1999 onwards, collectors' guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://www.collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1999_onwards_-_Collectors_Guide"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "van-saar/lg2-back",
+   "gang": "van-saar",
+   "kit": "van-saar-gang-99110599005",
+   "file": "img/van-saar/lg2-back.webp",
+   "thumb": "img/van-saar/lg2-back.thumb.webp",
+   "width": 541,
+   "height": 699,
+   "label": "Second-generation Van Saar Gang box, back",
+   "role": "Box",
+   "loadout": "Window showing metal parts and bases",
+   "note": "Figures inside are not identifiable one by one",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Second-generation metal Van Saar Gang box (c.2003, Specialist Games)",
+    "links": [
+     {
+      "label": "Van Saar Gang, set data",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99110599005"
+     },
+     {
+      "label": "2005 Specialist Games Catalogue, House Van Saar, p.16",
+      "site": "solegends.com (archived)",
+      "url": "https://web.archive.org/web/20200806032235/http://www.solegends.com/citcat2005spc/c2005spcp0016-02.htm"
+     },
+     {
+      "label": "Necromunda 1999 onwards, collectors' guide",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://www.collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1999_onwards_-_Collectors_Guide"
+     }
+    ],
+    "provenance": [],
+    "photoSource": null
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  }
+ ],
+ "notes": [],
+ "heroImage": "van-saar/uc-group"
+}

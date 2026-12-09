@@ -1,0 +1,818 @@
+{
+ "schemaVersion": "1.0",
+ "wargear": [
+  {
+   "id": "lasgun",
+   "name": "Lasgun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "laspistol",
+   "name": "Laspistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "las-carbine",
+   "name": "Las carbine",
+   "aliases": [
+    "lascarbine"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "las-sub-carbine",
+   "name": "Las sub-carbine",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "long-las-rifle",
+   "name": "Long las rifle",
+   "aliases": [
+    "long las"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "suppression-laser",
+   "name": "Suppression laser",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "plasma-gun",
+   "name": "Plasma gun",
+   "aliases": [
+    "plasmagun"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "plasma-pistol",
+   "name": "Plasma pistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "rad-cannon",
+   "name": "Rad cannon",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "rad-gun",
+   "name": "Rad gun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "rad-beamer",
+   "name": "Rad beamer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-las-carbine",
+   "name": "Heavy las carbine",
+   "aliases": [
+    "heavy las carbines"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "meltagun",
+   "name": "Meltagun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-melta",
+   "name": "Heavy melta",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-flamer",
+   "name": "Heavy flamer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "flamer",
+   "name": "Flamer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "combi-weapon",
+   "name": "Combi-weapon",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "power-knife",
+   "name": "Power knife",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "shock-stave",
+   "name": "Shock stave",
+   "aliases": [
+    "shockstave"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "servo-claw",
+   "name": "Servo claw",
+   "aliases": [
+    "servoclaw",
+    "servo-claws"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "energy-shield",
+   "name": "Energy shield",
+   "aliases": [
+    "energy shields"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "autogun",
+   "name": "Autogun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "autopistol",
+   "name": "Autopistol",
+   "aliases": [
+    "auto pistol"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "stub-gun",
+   "name": "Stub gun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "servo-shotgun",
+   "name": "Servo shotgun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "sawn-off-shotgun",
+   "name": "Sawn-off shotgun",
+   "aliases": [
+    "sawn-off shotguns"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "combat-shotgun",
+   "name": "Combat shotgun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-bolter",
+   "name": "Heavy bolter",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "boltgun",
+   "name": "Boltgun",
+   "aliases": [
+    "bolter"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "bolt-pistol",
+   "name": "Bolt pistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-stubber",
+   "name": "Heavy stubber",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "harpoon-launcher",
+   "name": "Harpoon launcher",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "grenade-launcher",
+   "name": "Grenade launcher",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "pneumatic-hammer",
+   "name": "Pneumatic hammer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "fighting-knife",
+   "name": "Fighting knife",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "outrider-flail",
+   "name": "Outrider flail",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "blasting-charge",
+   "name": "Blasting charge",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "mechanic-kit",
+   "name": "Mechanic kit",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "scrap-welder",
+   "name": "Scrap welder",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "trophy-mace",
+   "name": "Trophy mace",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "spud-jacker",
+   "name": "Spud-jacker",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "scrap-shield",
+   "name": "Scrap shield",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "knuckledusters",
+   "name": "Knuckledusters",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ripper-gun",
+   "name": "Ripper gun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "arc-hammer",
+   "name": "Arc hammer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "demolition-charge",
+   "name": "Demolition charge",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "chainsaw",
+   "name": "Chainsaw",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "power-hammer",
+   "name": "Power hammer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "power-fist",
+   "name": "Power fist",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ironhead-power-fist",
+   "name": "Ironhead power fist",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ironhead-combat-shotgun",
+   "name": "Ironhead combat shotgun",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ironhead-inferno-pistol",
+   "name": "Ironhead inferno pistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ironhead-grenade-launcher",
+   "name": "Ironhead grenade launcher",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "ironhead-autopistol",
+   "name": "Ironhead autopistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "power-pick",
+   "name": "Power pick",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "chainaxe",
+   "name": "Chainaxe",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "inferno-pistol",
+   "name": "Inferno pistol",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "bolt-spitter",
+   "name": "Bolt spitter",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "heavy-drill",
+   "name": "Heavy drill",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "mining-laser",
+   "name": "Mining laser",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "stone-burner",
+   "name": "Stone burner",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "rock-saw",
+   "name": "Rock saw",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "circular-stone-saw",
+   "name": "Circular stone saw",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "two-handed-hammer",
+   "name": "Two-handed hammer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "shivver-blade",
+   "name": "Shivver blade",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "serpent-s-fangs",
+   "name": "Serpent's fangs",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "jardlan-longshot-hunting-rifle",
+   "name": "Jardlan longshot hunting rifle",
+   "aliases": [
+    "jardlan 'longshot' hunting rifle"
+   ],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "fractal-pulse-beamer",
+   "name": "Fractal pulse beamer",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "portable-lascannon",
+   "name": "Portable lascannon",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "servo-medicae",
+   "name": "Servo-medicae",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "augurspex",
+   "name": "Augurspex",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "man-catcher",
+   "name": "Man-catcher",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "refraction-cloak",
+   "name": "Refraction cloak",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "rocket-launcher",
+   "name": "Rocket launcher",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "maul",
+   "name": "Maul",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "storm-welder",
+   "name": "Storm-welder",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "hydraulic-drill",
+   "name": "Hydraulic drill",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "gem-extractor",
+   "name": "Gem extractor",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  },
+  {
+   "id": "axe",
+   "name": "Axe",
+   "aliases": [],
+   "profile": null,
+   "traits": null,
+   "cost": null,
+   "rarity": null,
+   "status": "name-only"
+  }
+ ]
+}

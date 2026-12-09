@@ -1,0 +1,384 @@
+{
+ "schemaVersion": "1.0",
+ "note": "Writes data/photo-sources.json: the specific source page for Van Saar photos whose page the kit data alone did not name.",
+ "photos": {
+  "van-saar/uc-group": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-0.jpg"
+  },
+  "van-saar/uc-field": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-12.jpg"
+  },
+  "van-saar/uc-g1": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-1.jpg"
+  },
+  "van-saar/uc-g2": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-2.jpg"
+  },
+  "van-saar/uc-g3": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-3.jpg"
+  },
+  "van-saar/uc-arch": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-4.jpg"
+  },
+  "van-saar/uc-neo1": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-5.jpg"
+  },
+  "van-saar/uc-neo2": {
+   "label": "Van Saar Underhive Crew (released 15 Aug 2026): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599097",
+   "basis": "built from miniset.net/files/set/gw-99120599097-6.jpg"
+  },
+  "van-saar/vg-sprue": {
+   "label": "Van Saar Gang, retailer page",
+   "site": "elementgames.co.uk",
+   "url": "https://elementgames.co.uk/warhammer-40k/necromunda-van-saar-gang",
+   "basis": "built from the Element Games product image 70123"
+  },
+  "van-saar/ag-group": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-0.jpg"
+  },
+  "van-saar/ag-rad": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-2.jpg"
+  },
+  "van-saar/ag-spider": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-3.jpg"
+  },
+  "van-saar/ag-neo1": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-4.jpg"
+  },
+  "van-saar/ag-neo2": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-5.jpg"
+  },
+  "van-saar/ag-panel": {
+   "label": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599024",
+   "basis": "built from miniset.net/files/set/gw-99120599024-6.jpg"
+  },
+  "van-saar/th-group": {
+   "label": "Van Saar Tek-hunters (released 31 Aug 2024): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599068",
+   "basis": "built from miniset.net/files/set/gw-99120599068-0.jpg"
+  },
+  "van-saar/th-tm": {
+   "label": "Van Saar Tek-hunters (released 31 Aug 2024): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599068",
+   "basis": "built from miniset.net/files/set/gw-99120599068-6.jpg"
+  },
+  "van-saar/th-bio": {
+   "label": "Van Saar Tek-hunters (released 31 Aug 2024): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599068",
+   "basis": "built from miniset.net/files/set/gw-99120599068-5.jpg"
+  },
+  "van-saar/th-gun": {
+   "label": "Van Saar Tek-hunters (released 31 Aug 2024): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599068",
+   "basis": "built from miniset.net/files/set/gw-99120599068-7.jpg"
+  },
+  "van-saar/ar-group": {
+   "label": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599056",
+   "basis": "built from miniset.net/files/set/gw-99120599056-0.jpg"
+  },
+  "van-saar/ar-a": {
+   "label": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599056",
+   "basis": "built from miniset.net/files/set/gw-99120599056-2.jpg"
+  },
+  "van-saar/ar-b": {
+   "label": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599056",
+   "basis": "built from miniset.net/files/set/gw-99120599056-3.jpg"
+  },
+  "van-saar/ar-panel": {
+   "label": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599056",
+   "basis": "built from miniset.net/files/set/gw-99120599056-5.jpg"
+  },
+  "van-saar/fw-ar-a": {
+   "label": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599063",
+   "basis": "built from miniset.net/files/set/gw-99850599063-0.jpg"
+  },
+  "van-saar/fw-ar-b": {
+   "label": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599063",
+   "basis": "built from miniset.net/files/set/gw-99850599063-1.jpg"
+  },
+  "van-saar/fw-ch-a": {
+   "label": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599058",
+   "basis": "built from miniset.net/files/set/gw-99850599058-0.jpg"
+  },
+  "van-saar/fw-ch-b": {
+   "label": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599058",
+   "basis": "built from miniset.net/files/set/gw-99850599058-3.jpg"
+  },
+  "van-saar/fw-ch-pack": {
+   "label": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599058",
+   "basis": "built from miniset.net/files/set/gw-99850599058-1.jpg"
+  },
+  "van-saar/fw-cy-group": {
+   "label": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99860599059",
+   "basis": "built from miniset.net/files/set/gw-99860599059-0.jpg"
+  },
+  "van-saar/fw-cy-aug": {
+   "label": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99860599059",
+   "basis": "built from miniset.net/files/set/gw-99860599059-2.jpg"
+  },
+  "van-saar/fw-cy-1": {
+   "label": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99860599059",
+   "basis": "built from miniset.net/files/set/gw-99860599059-3.jpg"
+  },
+  "van-saar/fw-cy-2": {
+   "label": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99860599059",
+   "basis": "built from miniset.net/files/set/gw-99860599059-4.jpg"
+  },
+  "van-saar/fw-cy-3": {
+   "label": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99860599059",
+   "basis": "built from miniset.net/files/set/gw-99860599059-5.jpg"
+  },
+  "van-saar/fw-ash": {
+   "label": "Forge World Van Saar Ash Waste Upgrades (4 Nov 2023, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599079",
+   "basis": "built from miniset.net/files/set/gw-99850599079-0.jpg"
+  },
+  "van-saar/fw-w1": {
+   "label": "Forge World Van Saar Weapons Set 1 (14 Sep 2018, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599016",
+   "basis": "built from miniset.net/files/set/gw-99850599016-0.jpg"
+  },
+  "van-saar/fw-w2": {
+   "label": "Forge World Van Saar Weapons Set 2 (14 Sep 2018, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599017",
+   "basis": "built from miniset.net/files/set/gw-99850599017-0.jpg"
+  },
+  "van-saar/fw-es-a": {
+   "label": "Forge World Van Saar Energy Shield Set (14 Sep 2018, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599018",
+   "basis": "built from miniset.net/files/set/gw-99850599018-1.jpg"
+  },
+  "van-saar/fw-es-b": {
+   "label": "Forge World Van Saar Energy Shield Set (14 Sep 2018, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599018",
+   "basis": "built from miniset.net/files/set/gw-99850599018-0.jpg"
+  },
+  "van-saar/fw-heads": {
+   "label": "Forge World Van Saar Head Upgrade Set (11 Jan 2019, resin): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599027",
+   "basis": "built from miniset.net/files/set/gw-99850599027-0.jpg"
+  },
+  "van-saar/hs-box": {
+   "label": "Starter set with Van Saar: Necromunda Hive Secundus (released 3 Aug 2024): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-60010599005",
+   "basis": "built from miniset.net/files/set/gw-60010599005-0.jpg"
+  },
+  "van-saar/lg-box": {
+   "label": "Legacy metal range, out of production (1995): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-0051",
+   "basis": "built from miniset.net/files/set/gw-0051-0.jpg"
+  },
+  "van-saar/lg-back": {
+   "label": "Legacy metal range, out of production (1995): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-0051",
+   "basis": "built from miniset.net/files/set/gw-0051-1.jpg"
+  },
+  "van-saar/lg-parts": {
+   "label": "Legacy metal range, out of production (1995): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-0051",
+   "basis": "built from miniset.net/files/set/gw-0051-2.jpg"
+  },
+  "van-saar/lg-juves": {
+   "label": "Legacy metal range, out of production (1995): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-8105a",
+   "basis": "built from miniset.net/files/set/gw-8105a-0.jpg"
+  },
+  "van-saar/lg2-box": {
+   "label": "Second-generation metal Van Saar Gang box (c.2003, Specialist Games): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99110599005",
+   "basis": "built from miniset.net/files/set/gw-99110599005-0.jpg"
+  },
+  "van-saar/lg2-back": {
+   "label": "Second-generation metal Van Saar Gang box (c.2003, Specialist Games): set page on Miniset",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99110599005",
+   "basis": "built from miniset.net/files/set/gw-99110599005-1.jpg"
+  },
+  "squat/wu-parts": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599070",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599070-0.jpg (264 SIFT inliers)"
+  },
+  "squat/tr-a": {
+   "label": "Warhammer Community: Embrace three-wheeled freedom on a new Squat Scout Trike",
+   "site": "warhammer-community.com",
+   "url": "https://www.warhammer-community.com/en-gb/articles/xvxsshw6/embrace-three-wheeled-freedom-on-a-new-squat-scout-trike/",
+   "basis": "image match with the Squat gallery source file wc/nec_trikes-oct14-feature.jpg (887 SIFT inliers)"
+  },
+  "squat/ek-group": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (922 SIFT inliers)"
+  },
+  "squat/ek-1": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (481 SIFT inliers)"
+  },
+  "squat/ek-2": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (335 SIFT inliers)"
+  },
+  "squat/ek-3": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (575 SIFT inliers)"
+  },
+  "squat/ek-4": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (503 SIFT inliers)"
+  },
+  "squat/ek-v1": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (240 SIFT inliers)"
+  },
+  "squat/ek-v2": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99120599073",
+   "basis": "image match with the Squat gallery source file raw/gw-99120599073-0.jpg (296 SIFT inliers)"
+  },
+  "squat/ed-painted": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599084",
+   "basis": "image match with the Squat gallery source file raw/gw-99850599084-0.jpg (1763 SIFT inliers)"
+  },
+  "squat/ch-painted": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599109",
+   "basis": "image match with the Squat gallery source file raw/gw-99850599109-0.jpg (1306 SIFT inliers)"
+  },
+  "squat/ch-grey": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599109",
+   "basis": "image match with the Squat gallery source file raw/gw-99850599109-5.jpg (874 SIFT inliers)"
+  },
+  "squat/cj-painted": {
+   "label": "Warhammer Community pre-order article",
+   "site": "warhammer-community.com",
+   "url": "https://www.warhammer-community.com/en-gb/articles/rtn61gys/forge-world-pre-orders-stake-claims-with-a-squat-and-his-robot-pet/",
+   "basis": "image match with the Squat gallery source file wc3/rtn61gys-xlfbmochoseiwyob.jpg (2021 SIFT inliers)"
+  },
+  "squat/cj-panel": {
+   "label": "Miniset catalogue entry",
+   "site": "miniset.net",
+   "url": "https://miniset.net/sets/gw-99850599101",
+   "basis": "image match with the Squat gallery source file raw/gw-99850599101-3.jpg (2498 SIFT inliers)"
+  },
+  "squat/hj-pair": {
+   "label": "Warhammer Community: Two more Abyssal Ferrymen",
+   "site": "warhammer-community.com",
+   "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/",
+   "basis": "image match with the Squat gallery source file newsrc/imgs/wc2-nec_ferrymen-mar17-minis-pkmnbphn25.jpg (2260 SIFT inliers)"
+  },
+  "squat/hj-hagthor": {
+   "label": "Warhammer Community: Two more Abyssal Ferrymen",
+   "site": "warhammer-community.com",
+   "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/",
+   "basis": "image match with the Squat gallery source file newsrc/imgs/wc2-nec_ferrymen-mar17-hagthorjarlun_detail-tmptueomif.jpg (2454 SIFT inliers)"
+  },
+  "squat/hj-aster": {
+   "label": "Warhammer Community: Two more Abyssal Ferrymen",
+   "site": "warhammer-community.com",
+   "url": "https://www.warhammer-community.com/en-gb/articles/eeduulzn/two-more-abyssal-ferrymen-are-waiting-to-guide-you-into-the-underhells/",
+   "basis": "image match with the Squat gallery source file newsrc/imgs/wc2-nec_ferrymen-mar17-asterfelsturn_detail-ihpmkkcciq.jpg (2412 SIFT inliers)"
+  }
+ }
+}

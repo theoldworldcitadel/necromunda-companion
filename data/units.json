@@ -1,0 +1,3787 @@
+{
+ "schemaVersion": "1.0",
+ "units": [
+  {
+   "id": "orlock-road-captain",
+   "gang": "orlock",
+   "name": "Road Captain",
+   "type": "Leader",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-sergeants-cyber-mastiffs",
+     "kitTitle": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+     "index": 0,
+     "text": "2x Road Captain: fighting knife; grenade launcher or trophy mace; fist or mastiff leash; optional Guard mastiff on base",
+     "photographed": true,
+     "note": "Photo: Road Captain with Guard mastiff.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-underhive-crew",
+     "kitTitle": "Orlock Underhive Crew (released 15 Aug 2026)",
+     "index": 0,
+     "text": "10x Orlock Gang fighters, one buildable as optional Road Captain",
+     "photographed": false,
+     "note": "Same sculpts as Orlock Gang; no Road Captain photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rs-captain"
+   ],
+   "wargear": [
+    "fighting-knife",
+    "grenade-launcher",
+    "trophy-mace"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-road-sergeant",
+   "gang": "orlock",
+   "name": "Road Sergeant",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-sergeants-cyber-mastiffs",
+     "kitTitle": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+     "index": 1,
+     "text": "2x Road Sergeant: optional hip bolt pistol, pointing hand or bolt pistol, spud-jacker or scrap shield",
+     "photographed": true,
+     "note": "Photo: pointing hand and spud-jacker, hip pistol. The other Sergeant of this pair is not separately matched.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-road-sergeants-cyber-mastiffs",
+     "kitTitle": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+     "index": 2,
+     "text": "2x Road Sergeant: partial servo-harness with harpoon launcher, or full servo-harness with servo-claws",
+     "photographed": false,
+     "note": "Two photos are likely these builds (running harpoon; heavy harness) but neither is confirmed.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rs-sgt-b",
+    "orlock/rs-sgt-a",
+    "orlock/rs-sgt-c"
+   ],
+   "wargear": [
+    "bolt-pistol",
+    "harpoon-launcher",
+    "scrap-shield",
+    "servo-claw",
+    "spud-jacker"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-road-shooter",
+   "gang": "orlock",
+   "name": "Road Shooter",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 0,
+     "text": "2x Road Shooter: stub gun and servo shotgun, or a pair of sawn-off shotguns",
+     "photographed": false,
+     "note": "No separate photo matched. One long-gun photo may be a servo shotgun; that is unverified.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rw-d"
+   ],
+   "wargear": [
+    "sawn-off-shotgun",
+    "servo-shotgun",
+    "stub-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+     }
+    ]
+   },
+   "n26Only": true,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-road-blaster",
+   "gang": "orlock",
+   "name": "Road Blaster",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 1,
+     "text": "2x Road Blaster (meltagun or plasma gun) or Road Engineer (blasting charge and autogun)",
+     "photographed": true,
+     "note": "Photo: Road Engineer with blasting charge and autogun. The goggled heavy-gun photo is a likely Road Blaster; exact weapon unverified.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 2,
+     "text": "2x Road Blaster (boltgun or flamer) or Road Engineer (mechanic kit and scrap welder)",
+     "photographed": true,
+     "note": "Photo: Road Engineer with mechanic kit and scrap welder.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rw-blaster"
+   ],
+   "wargear": [
+    "boltgun",
+    "flamer",
+    "meltagun",
+    "plasma-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+     }
+    ]
+   },
+   "n26Only": true,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-road-engineer",
+   "gang": "orlock",
+   "name": "Road Engineer",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 1,
+     "text": "2x Road Blaster (meltagun or plasma gun) or Road Engineer (blasting charge and autogun)",
+     "photographed": true,
+     "note": "Photo: Road Engineer with blasting charge and autogun. The goggled heavy-gun photo is a likely Road Blaster; exact weapon unverified.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 2,
+     "text": "2x Road Blaster (boltgun or flamer) or Road Engineer (mechanic kit and scrap welder)",
+     "photographed": true,
+     "note": "Photo: Road Engineer with mechanic kit and scrap welder.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rw-b",
+    "orlock/rw-c"
+   ],
+   "wargear": [
+    "autogun",
+    "blasting-charge",
+    "mechanic-kit",
+    "scrap-welder"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+     }
+    ]
+   },
+   "n26Only": true,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-road-enforcer",
+   "gang": "orlock",
+   "name": "Road Enforcer",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 3,
+     "text": "2x Road Enforcer: pneumatic hammer with autopistol or second pneumatic hammer",
+     "photographed": true,
+     "note": "Photo: two pneumatic hammers.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-road-warriors",
+     "kitTitle": "Orlock Road Warriors (released 14 Nov 2026)",
+     "index": 4,
+     "text": "2x Road Enforcer: fighting knife and outrider flail",
+     "photographed": true,
+     "note": "Photo: knife and outrider flail.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/rw-enforcer",
+    "orlock/rw-a"
+   ],
+   "wargear": [
+    "autopistol",
+    "fighting-knife",
+    "outrider-flail",
+    "pneumatic-hammer"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+     }
+    ]
+   },
+   "n26Only": true,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-gang-fighter",
+   "gang": "orlock",
+   "name": "Orlock Gang fighter",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 0,
+     "text": "10 bodies, 2 each of 5 designs, furnace plate armour",
+     "photographed": true,
+     "note": "Five fighter photos (matched by eye).",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 1,
+     "text": "20 heads (10 designs x2), 10 shoulder-pad sets (5 designs)",
+     "photographed": false,
+     "note": "Visible on fighters, no separate photo.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 2,
+     "text": "2 harpoon launchers",
+     "photographed": true,
+     "note": "Photo: ganger with harpoon launcher (harpoon head, chain and winch coil).",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 3,
+     "text": "2 heavy stubbers, 2 servoclaws",
+     "photographed": false,
+     "note": "Servoclaw is likely the large fist on one fighter; no confirmed heavy stubber photo.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 4,
+     "text": "6 combat shotguns, 4 autoguns, 2 sawn-off shotguns",
+     "photographed": false,
+     "note": "No separate photo.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 5,
+     "text": "6 drum-fed autopistols, 8 stub guns, 6 fighting knives",
+     "photographed": false,
+     "note": "Seen on fighters, uncertain which is which.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-gang",
+     "kitTitle": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+     "index": 6,
+     "text": "10 frag/krak grenade sets, blasting charges, 10 bases",
+     "photographed": false,
+     "note": "Parts.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/g-1",
+    "orlock/g-2",
+    "orlock/g-3",
+    "orlock/g-4",
+    "orlock/g-5",
+    "orlock/fw-cg-hb",
+    "orlock/fw-cg-auto"
+   ],
+   "wargear": [
+    "autogun",
+    "autopistol",
+    "blasting-charge",
+    "combat-shotgun",
+    "harpoon-launcher",
+    "heavy-stubber",
+    "sawn-off-shotgun",
+    "servo-claw",
+    "stub-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-champion-fw",
+   "gang": "orlock",
+   "name": "Orlock Champion (Forge World)",
+   "type": "Champion (can be used as Leader)",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-champion-and-gangers",
+     "kitTitle": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+     "index": 0,
+     "text": "Orlock Champion with chainsaw and stub gun",
+     "photographed": true,
+     "note": "Photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/fw-cg-champ"
+   ],
+   "wargear": [
+    "chainsaw",
+    "stub-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-arms-master",
+   "gang": "orlock",
+   "name": "Arms Master",
+   "type": "Champion (Specialist)",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 0,
+     "text": "Arms Master: full servo harness with arc hammer (either of the two can take this build)",
+     "photographed": true,
+     "note": "Photo: Arms Master with arc hammer. The group photo happens to show one of each build.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 1,
+     "text": "Arms Master: combat shotgun (the other option for either Arms Master)",
+     "photographed": false,
+     "note": "Visible in the group photo, no separate photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/am-master"
+   ],
+   "wargear": [
+    "arc-hammer",
+    "combat-shotgun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-wrecker",
+   "gang": "orlock",
+   "name": "Wrecker",
+   "type": "Prospect",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 4,
+     "text": "Wrecker airborne on groove stem: pistols, knives, demolition charges",
+     "photographed": true,
+     "note": "Photo: Wrecker on stem.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 5,
+     "text": "Wrecker with jump-booster pack, pistol and demolition charge, on foot",
+     "photographed": true,
+     "note": "Photo: Wrecker with backpack and pistol.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 6,
+     "text": "Wreckers 3 and 4",
+     "photographed": false,
+     "note": "Visible in the group photo, no separate photos.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/am-wrecker",
+    "orlock/am-b"
+   ],
+   "wargear": [
+    "demolition-charge"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-ogryn-minder",
+   "gang": "orlock",
+   "name": "Ogryn Minder",
+   "type": "Brute (Ogryn Minder)",
+   "category": "brute",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-ogryn-minders",
+     "kitTitle": "Orlock Ogryn Minders (released 14 Nov 2026)",
+     "index": 0,
+     "text": "Minder 1: knuckledusters, ripper gun slung on the back",
+     "photographed": true,
+     "note": "Photo: arms-crossed Minder, knuckledusters on the fists, ripper gun slung.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-ogryn-minders",
+     "kitTitle": "Orlock Ogryn Minders (released 14 Nov 2026)",
+     "index": 1,
+     "text": "Minder 2: ripper gun or cigar in right arm; maul or spud-jacker in left hand",
+     "photographed": true,
+     "note": "Photo: raised ripper gun. Left-hand weapon is likely a maul (studded head); that last point is not confirmed by an official caption.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-ogryn-minders",
+     "kitTitle": "Orlock Ogryn Minders (released 14 Nov 2026)",
+     "index": 2,
+     "text": "Options: loincloths, shoulder pads, faces, scalps, belt accessories",
+     "photographed": false,
+     "note": "Parts, no separate photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/om-a",
+    "orlock/om-b"
+   ],
+   "wargear": [
+    "knuckledusters",
+    "maul",
+    "ripper-gun",
+    "spud-jacker"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Warhammer Community: New Orlocks revealed for Necromunda (28 Sep 2026)",
+      "url": "https://www.warhammer-community.com/en-gb/articles/tuafs5pk/new-orlocks-revealed-for-necromunda/"
+     },
+     {
+      "title": "Tabletop Battles: Underhive Journal, Orlocks review (31 Oct 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-underhive-journal-orlocks"
+     }
+    ]
+   },
+   "n26Only": true,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-cyber-mastiff",
+   "gang": "orlock",
+   "name": "Cyber-mastiff",
+   "type": "Exotic Beast (Cyber-mastiff)",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 2,
+     "text": "Cyber-mastiff, open-mouthed snarler pose",
+     "photographed": true,
+     "note": "Photo: this pose.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-arms-masters-wreckers",
+     "kitTitle": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+     "index": 3,
+     "text": "Cyber-mastiff, chain-spine runner pose (a different sculpt pose, not a copy of the first)",
+     "photographed": false,
+     "note": "Visible in the group photo, no separate photo.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-road-sergeants-cyber-mastiffs",
+     "kitTitle": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+     "index": 3,
+     "text": "2x Guard mastiff / Cyber-Mastiff, on a Road Captain's base or on their own bases",
+     "photographed": false,
+     "note": "No separate photo; a mastiff is visible with the Road Captain and in the group shot.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/am-mastiff"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orlock-outrider-quad",
+   "gang": "orlock",
+   "name": "Outrider Quad",
+   "type": "Vehicle (Outrider Quad) with driver",
+   "category": "vehicle",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orlock-outrider-quads",
+     "kitTitle": "Orlock Outrider Quads (7 May 2022)",
+     "index": 0,
+     "text": "Quad 1 with driver",
+     "photographed": true,
+     "note": "Photo: front three-quarter view.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-outrider-quads",
+     "kitTitle": "Orlock Outrider Quads (7 May 2022)",
+     "index": 1,
+     "text": "Quad 2 with driver",
+     "photographed": true,
+     "note": "Photo: side view.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-outrider-quads",
+     "kitTitle": "Orlock Outrider Quads (7 May 2022)",
+     "index": 2,
+     "text": "Heavy weapons: harpoon launcher or heavy bolter, 4 supplied",
+     "photographed": false,
+     "note": "A heavy gun is visible on both quads, type uncertain.",
+     "filterable": true
+    },
+    {
+     "kit": "orlock-outrider-quads",
+     "kitTitle": "Orlock Outrider Quads (7 May 2022)",
+     "index": 3,
+     "text": "Heads, arms, stowage",
+     "photographed": false,
+     "note": "Parts.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/oq-1",
+    "orlock/oq-2"
+   ],
+   "wargear": [
+    "harpoon-launcher",
+    "heavy-bolter"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "2026 edition",
+     "text": "In the 2026 edition the Outrider Quad is described as an option that makes a fighter Mounted, not a separate vehicle. This entry keeps the 2017–2023 classification (Vehicle) used by the rules data.",
+     "sources": [
+      {
+       "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+       "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+      }
+     ]
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "slate-merdena",
+   "gang": "orlock",
+   "name": "Slate Merdena & Macula",
+   "type": "Named character (Road Boss, leader)",
+   "category": "hired-gun",
+   "tiedTo": "orlock",
+   "tieNote": "Orlock Hired Gun",
+   "buildOptions": [
+    {
+     "kit": "slate-merdena-macula-orlock-hired-gun",
+     "kitTitle": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+     "index": 0,
+     "text": "Slate Merdena, Road Boss: plasma pistol in left hand, large hammer",
+     "photographed": true,
+     "note": "Photo.",
+     "filterable": true
+    },
+    {
+     "kit": "slate-merdena-macula-orlock-hired-gun",
+     "kitTitle": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+     "index": 1,
+     "text": "Macula, Cyber Mastiff",
+     "photographed": true,
+     "note": "Photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/fw-slate",
+    "orlock/fw-macula",
+    "orlock/fw-sl-pack"
+   ],
+   "wargear": [
+    "plasma-pistol"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "vespa-minx-merdena",
+   "gang": "orlock",
+   "name": "Vespa 'Minx' Merdena",
+   "type": "Named character (Bounty Hunter), mounted",
+   "category": "bounty-hunter",
+   "tiedTo": "orlock",
+   "tieNote": "Orlock Bounty Hunter",
+   "buildOptions": [
+    {
+     "kit": "vespa-minx-merdena-orlock-bounty-hunter",
+     "kitTitle": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World, 25 Jun 2022)",
+     "index": 0,
+     "text": "Vespa with belt-fed rocket launcher 'Mischief'",
+     "photographed": true,
+     "note": "Photo (combined model).",
+     "filterable": true
+    },
+    {
+     "kit": "vespa-minx-merdena-orlock-bounty-hunter",
+     "kitTitle": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World, 25 Jun 2022)",
+     "index": 1,
+     "text": "Customised outrider quad",
+     "photographed": true,
+     "note": "Same model.",
+     "filterable": true
+    },
+    {
+     "kit": "vespa-minx-merdena-orlock-bounty-hunter",
+     "kitTitle": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World, 25 Jun 2022)",
+     "index": 2,
+     "text": "Big Pete Plainsman, driver",
+     "photographed": false,
+     "note": "Part of the combined model, no separate photo.",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "orlock/fw-vespa"
+   ],
+   "wargear": [
+    "rocket-launcher"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "Mounted",
+     "text": "The kit text puts Vespa on a quad. In the 2026 edition quads are a Mounted option rather than vehicles (see Outrider Quad), so the type reads 'mounted'.",
+     "sources": [
+      {
+       "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+       "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+      }
+     ]
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "orlock"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-gang-fighter",
+   "gang": "van-saar",
+   "name": "Van Saar Gang fighter",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 0,
+     "text": "2x body 1: lasgun and power knife, or suppression laser",
+     "photographed": false,
+     "note": "No separate photo matched; see Underhive Crew above",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 1,
+     "text": "2x body 2: plasma gun and shock stave, or rad cannon",
+     "photographed": false,
+     "note": "No separate photo matched",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 2,
+     "text": "2x body 3: lascarbine or lasgun",
+     "photographed": false,
+     "note": "No separate photo matched",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 3,
+     "text": "2x body 4: combi-weapon (lasgun/melta) and Hrystrar energy shield, or lasgun",
+     "photographed": true,
+     "note": "Shield build photographed on the Underhive Crew fighters (same sculpt)",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 4,
+     "text": "2x body 5: two plasma pistols, or two laspistols",
+     "photographed": false,
+     "note": "No separate photo matched",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-gang",
+     "kitTitle": "Van Saar Gang (2018 plastic kit, released 5 May 2018)",
+     "index": 5,
+     "text": "20 heads (12 bare, 8 helmeted), 10 pairs of shoulder pads, grenades and pouches",
+     "photographed": true,
+     "note": "Photo: a sprue from the kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/uc-g3",
+    "van-saar/uc-p1",
+    "van-saar/uc-g1",
+    "van-saar/uc-g2",
+    "van-saar/uc-p2",
+    "van-saar/uc-p3",
+    "van-saar/uc-p4"
+   ],
+   "wargear": [
+    "combi-weapon",
+    "energy-shield",
+    "las-carbine",
+    "lasgun",
+    "laspistol",
+    "plasma-gun",
+    "plasma-pistol",
+    "power-knife",
+    "rad-cannon",
+    "shock-stave",
+    "suppression-laser"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+      "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-prime",
+   "gang": "van-saar",
+   "name": "Van Saar Prime",
+   "type": "Leader",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-underhive-crew",
+     "kitTitle": "Van Saar Underhive Crew (released 15 Aug 2026)",
+     "index": 5,
+     "text": "Optional Van Saar Prime (one of the 10 fighters)",
+     "photographed": false,
+     "note": "Promo card shows a leader-style fighter with a big gun; that it is the Prime build is unconfirmed",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/uc-prime"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-archeotek",
+   "gang": "van-saar",
+   "name": "Archeotek",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-archeoteks-grav-cutters",
+     "kitTitle": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+     "index": 0,
+     "text": "Archeotek with a rad beamer",
+     "photographed": true,
+     "note": "Photo: Archeotek with a shoulder-mounted beamer, hose and claw. By elimination with the spider-rig model",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-archeoteks-grav-cutters",
+     "kitTitle": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+     "index": 1,
+     "text": "Archeotek with a spider-rig",
+     "photographed": true,
+     "note": "Photo: Archeotek with four servo-arms",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-underhive-crew",
+     "kitTitle": "Van Saar Underhive Crew (released 15 Aug 2026)",
+     "index": 6,
+     "text": "2x Archeotek: one with a spider-rig (extra servo-arms)",
+     "photographed": true,
+     "note": "Photo: Archeotek with four servo-arms and spine",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-underhive-crew",
+     "kitTitle": "Van Saar Underhive Crew (released 15 Aug 2026)",
+     "index": 7,
+     "text": "2x Archeotek: one with a rad beamer",
+     "photographed": true,
+     "note": "Same sculpt photographed on the Archeoteks & Grav-cutters box",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/ag-rad",
+    "van-saar/ag-spider",
+    "van-saar/ag-panel"
+   ],
+   "wargear": [
+    "rad-beamer"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-neotek",
+   "gang": "van-saar",
+   "name": "Neotek",
+   "type": "Prospect",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-archeoteks-grav-cutters",
+     "kitTitle": "Van Saar Archeoteks & Grav-cutters (released 19 Dec 2020)",
+     "index": 2,
+     "text": "4x Neotek on grav-cutter, each with laspistol and energy shield, four heads",
+     "photographed": true,
+     "note": "Photos: two single shots, a group shot and a panel; all four heads are not separately shown",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-underhive-crew",
+     "kitTitle": "Van Saar Underhive Crew (released 15 Aug 2026)",
+     "index": 8,
+     "text": "4x Neotek on Grav-Cutter, each with laspistol and energy shield, 4 heads",
+     "photographed": true,
+     "note": "Photos: two single shots plus a four-view panel; all four heads are not shown separately",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/ag-neo1",
+    "van-saar/ag-neo2"
+   ],
+   "wargear": [
+    "energy-shield",
+    "laspistol"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-augurtek",
+   "gang": "van-saar",
+   "name": "Augurtek",
+   "type": "Specialist",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 0,
+     "text": "2x Augurtek with lasgun, or Gunntek with long las rifle and refraction cloak",
+     "photographed": false,
+     "note": "Gunntek build photographed (long las, cloak); the Augurtek-with-lasgun alternative is not",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 1,
+     "text": "2x Bioteknist with lasgun, or Augurtek with las carbine, augurspex and vox array",
+     "photographed": true,
+     "note": "Photos: Bioteknist with lasgun; Augurtek with twin vox antennae",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/th-aug"
+   ],
+   "wargear": [
+    "augurspex",
+    "las-carbine",
+    "lasgun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-gunntek",
+   "gang": "van-saar",
+   "name": "Gunntek",
+   "type": "Specialist",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 0,
+     "text": "2x Augurtek with lasgun, or Gunntek with long las rifle and refraction cloak",
+     "photographed": false,
+     "note": "Gunntek build photographed (long las, cloak); the Augurtek-with-lasgun alternative is not",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 2,
+     "text": "2x Bioteknist with servo-medicae and laspistol, or Gunntek with lasgun",
+     "photographed": true,
+     "note": "Photo: hooded Bioteknist with a raised syringe/tool on a hose (detail crop and group shot); the pistol-type gun is not confirmed. The Gunntek-with-lasgun alternative is not photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/th-gun",
+    "van-saar/th-p2"
+   ],
+   "wargear": [
+    "lasgun",
+    "long-las-rifle",
+    "refraction-cloak"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-bioteknist",
+   "gang": "van-saar",
+   "name": "Bioteknist",
+   "type": "Specialist",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 1,
+     "text": "2x Bioteknist with lasgun, or Augurtek with las carbine, augurspex and vox array",
+     "photographed": true,
+     "note": "Photos: Bioteknist with lasgun; Augurtek with twin vox antennae",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 2,
+     "text": "2x Bioteknist with servo-medicae and laspistol, or Gunntek with lasgun",
+     "photographed": true,
+     "note": "Photo: hooded Bioteknist with a raised syringe/tool on a hose (detail crop and group shot); the pistol-type gun is not confirmed. The Gunntek-with-lasgun alternative is not photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/th-bio",
+    "van-saar/th-p2"
+   ],
+   "wargear": [
+    "lasgun",
+    "laspistol",
+    "servo-medicae"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-teknomat",
+   "gang": "van-saar",
+   "name": "Teknomat",
+   "type": "Specialist",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-tek-hunters",
+     "kitTitle": "Van Saar Tek-hunters (released 31 Aug 2024)",
+     "index": 3,
+     "text": "2x Teknomat, each with a rad gun or a flamer/man-catcher combi-weapon",
+     "photographed": true,
+     "note": "Photo: Teknomat with twin-muzzle gun and an arm rod above, probably the combi-weapon (not confirmed)",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/th-tm"
+   ],
+   "wargear": [
+    "combi-weapon",
+    "flamer",
+    "man-catcher",
+    "rad-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-champion-fw",
+   "gang": "van-saar",
+   "name": "Van Saar Champion (Forge World)",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-champions-in-mesh-and-flak-armour",
+     "kitTitle": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+     "index": 0,
+     "text": "Champion with a lasgun",
+     "photographed": true,
+     "note": "Photo: cloaked fighter with a long lasgun",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-champions-in-mesh-and-flak-armour",
+     "kitTitle": "Forge World Van Saar Champions in Mesh and Flak Armour (26 Nov 2021, resin)",
+     "index": 1,
+     "text": "Champion with a las sub-carbine and servo-claw",
+     "photographed": true,
+     "note": "Photo: the other fighter; the servo-claw is not clearly visible, so the pairing is by elimination",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/fw-ch-a",
+    "van-saar/fw-ch-b"
+   ],
+   "wargear": [
+    "las-sub-carbine",
+    "lasgun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-augmek-champion",
+   "gang": "van-saar",
+   "name": "Augmek Champion in carapace armour",
+   "type": "Champion (Augmek)",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+     "kitTitle": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+     "index": 0,
+     "text": "1x Augmek Champion in carapace armour with a portable lascannon",
+     "photographed": true,
+     "note": "Photo: armoured Champion; lascannon not separately identified",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/fw-cy-aug",
+    "van-saar/fw-cy-group"
+   ],
+   "wargear": [
+    "portable-lascannon"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-cyberachnid",
+   "gang": "van-saar",
+   "name": "Cyberachnid",
+   "type": "Exotic Beast (Cyberachnid)",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-champion-in-carapace-armour-with-cyberachnids",
+     "kitTitle": "Forge World Van Saar Champion in Carapace Armour with Cyberachnids (26 Nov 2021, resin)",
+     "index": 1,
+     "text": "3x Cyberachnid",
+     "photographed": true,
+     "note": "Photos: three Cyberachnids shown separately",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/fw-cy-1",
+    "van-saar/fw-cy-2",
+    "van-saar/fw-cy-3"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "Kit wording",
+     "text": "The kit text calls the Cyberachnid a Pet. The 2017–2023 rules data lists it as an Exotic Beast.",
+     "sources": []
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-ash-wastes-arachni-rig",
+   "gang": "van-saar",
+   "name": "Ash Wastes Arachni-rig",
+   "type": "Brute",
+   "category": "brute",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-ash-wastes-arachni-rig",
+     "kitTitle": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+     "index": 0,
+     "text": "2x Ash Wastes Arachni-rig with twinned heavy las carbines and servo-arms",
+     "photographed": true,
+     "note": "Photos: both rigs together, and each rig on its own",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-ash-wastes-arachni-rig",
+     "kitTitle": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+     "index": 1,
+     "text": "Arm guns: plasma gun or flamer, and rad gun or harpoon launcher",
+     "photographed": false,
+     "note": "Close-ups show gun arms but do not name the weapon",
+     "filterable": true
+    },
+    {
+     "kit": "van-saar-ash-wastes-arachni-rig",
+     "kitTitle": "Van Saar Ash Wastes Arachni-rig (released 4 Nov 2023)",
+     "index": 2,
+     "text": "Open canopy with pilot, 2 pilot heads",
+     "photographed": true,
+     "note": "Photo: panel shows the pilot's face in an open canopy; both heads are not separately shown",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/ar-a",
+    "van-saar/ar-b",
+    "van-saar/ar-panel"
+   ],
+   "wargear": [
+    "flamer",
+    "harpoon-launcher",
+    "heavy-las-carbine",
+    "plasma-gun",
+    "rad-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "2026 edition",
+     "text": "In the 2026 edition the Ash Wastes Arachni-rig is a Vehicle (Walker). The 2017–2023 rules data classes it as a Brute, and that is what this entry shows.",
+     "sources": [
+      {
+       "title": "Tabletop Battles: Gangs of the Underhive & Outlands review (24 Aug 2026)",
+       "url": "https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands"
+      }
+     ]
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "van-saar-arachni-rig-fw",
+   "gang": "van-saar",
+   "name": "Arachni-rig (Forge World)",
+   "type": "Brute (Arachni-rig)",
+   "category": "brute",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "van-saar-arachni-rig",
+     "kitTitle": "Forge World Van Saar Arachni-rig (26 Nov 2021, resin)",
+     "index": 0,
+     "text": "1x Arachni-rig, light or heavy carapace, four servo-arms, optional rad gun and plasma gun",
+     "photographed": true,
+     "note": "Photos: painted model and a four-view panel; the armour weight is not stated in the photos",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "van-saar/fw-ar-a",
+    "van-saar/fw-ar-b"
+   ],
+   "wargear": [
+    "plasma-gun",
+    "rad-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "van-saar"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-gang-fighter",
+   "gang": "delaque",
+   "name": "Delaque Gang fighter",
+   "type": "Ganger sculpt (role not assigned)",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-gang",
+     "kitTitle": "Delaque Gang (released 8 Dec 2018)",
+     "index": 0,
+     "text": "10 gangers, one buildable as the leader with a shock stave",
+     "photographed": true,
+     "note": "ten cropped; skull-staff fighter is the shock stave build",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-gang",
+     "kitTitle": "Delaque Gang (released 8 Dec 2018)",
+     "index": 1,
+     "text": "Weapons per forum posters (not GW text): 3 autopistols, 1-2 laspistols, 2 stub guns, flechette pistol, hand flamer, grav gun, shotgun, holstered autogun, holstered long rifle, shock stave, web gauntlet, throwing and stiletto knives",
+     "photographed": false,
+     "note": "no separate photo; posters disagree on laspistol count",
+     "filterable": false
+    },
+    {
+     "kit": "delaque-gang",
+     "kitTitle": "Delaque Gang (released 8 Dec 2018)",
+     "index": 2,
+     "text": "Alternative heads and accessories",
+     "photographed": false,
+     "note": "seen on fighters, no parts photo",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 1,
+     "text": "10x Delaque Gang fighters",
+     "photographed": true,
+     "note": "all ten cropped under the Delaque Gang",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/g1",
+    "delaque/g2",
+    "delaque/g3",
+    "delaque/g4",
+    "delaque/g5",
+    "delaque/g6",
+    "delaque/g7",
+    "delaque/g9",
+    "delaque/g10"
+   ],
+   "wargear": [
+    "shock-stave"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-master-of-shadows",
+   "gang": "delaque",
+   "name": "Master of Shadow",
+   "type": "Leader",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 2,
+     "text": "Optional Master of Shadows build",
+     "photographed": true,
+     "note": "likely the skull-staff fighter",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-gang",
+     "kitTitle": "Delaque Gang (released 8 Dec 2018)",
+     "index": 0,
+     "text": "10 gangers, one buildable as the leader with a shock stave",
+     "photographed": true,
+     "note": "ten cropped; skull-staff fighter is the shock stave build",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/g8",
+    "delaque/uc-master"
+   ],
+   "wargear": [
+    "shock-stave"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-nacht-ghul",
+   "gang": "delaque",
+   "name": "Nacht-Ghul",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+     "kitTitle": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+     "index": 0,
+     "text": "2x Nacht-Ghul (Champion): shivver blade or serpent's fangs",
+     "photographed": true,
+     "note": "both photographed; matched to the Warhammer Community pair photo",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 3,
+     "text": "2x Nacht-Ghul",
+     "photographed": true,
+     "note": "see Nacht-Ghul kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/ng1",
+    "delaque/ng2"
+   ],
+   "wargear": [
+    "serpent-s-fangs",
+    "shivver-blade"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-psy-gheist",
+   "gang": "delaque",
+   "name": "Psy-Gheist",
+   "type": "Prospect",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+     "kitTitle": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+     "index": 1,
+     "text": "Psy-Gheist (Prospect), hooded, claw arm",
+     "photographed": true,
+     "note": "photographed; the non-harness Psy-Gheist of the two",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+     "kitTitle": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+     "index": 2,
+     "text": "Psy-Gheist (Prospect) in the psychomancer's harness",
+     "photographed": true,
+     "note": "photographed; the only harness model in the seven-miniature kit",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 4,
+     "text": "2x Psy-Gheist",
+     "photographed": true,
+     "note": "see Nacht-Ghul kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/psy1",
+    "delaque/psy2",
+    "delaque/uc-details"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-psychoteric-wyrm",
+   "gang": "delaque",
+   "name": "Psychoteric Wyrm",
+   "type": "Exotic Beast",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+     "kitTitle": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+     "index": 3,
+     "text": "2x Psychoteric Wyrm (Exotic Beast)",
+     "photographed": true,
+     "note": "both photographed",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 5,
+     "text": "2x Psychoteric Wyrm",
+     "photographed": true,
+     "note": "see Nacht-Ghul kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/wyrm1",
+    "delaque/wyrm2"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-piscean-spektor",
+   "gang": "delaque",
+   "name": "Piscean Spektor",
+   "type": "Brute",
+   "category": "brute",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+     "kitTitle": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+     "index": 4,
+     "text": "Piscean Spektor (Brute)",
+     "photographed": true,
+     "note": "photographed",
+     "filterable": true
+    },
+    {
+     "kit": "delaque-underhive-crew",
+     "kitTitle": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+     "index": 6,
+     "text": "1x Piscean Spektor",
+     "photographed": true,
+     "note": "see Nacht-Ghul kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/spektor"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-cephalopod-spektor",
+   "gang": "delaque",
+   "name": "Cephalopod Spektor",
+   "type": "Exotic Beast",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+     "kitTitle": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+     "index": 1,
+     "text": "3x Cephalopod Spektor (Exotic Beast), three poses",
+     "photographed": true,
+     "note": "all three photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+     "text": "three Cephalopod Spektors (Delaque-exclusive Exotic Beasts)"
+    }
+   ],
+   "images": [
+    "delaque/mlw-sp1",
+    "delaque/mlw-sp2",
+    "delaque/mlw-sp3"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-spyker",
+   "gang": "delaque",
+   "name": "Delaque Spyker",
+   "type": "Hanger-on",
+   "category": "hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-spyker",
+     "kitTitle": "Delaque Spyker (Forge World, pre-order 19 Aug 2022, released 26 Aug 2022)",
+     "index": 0,
+     "text": "Delaque Spyker (Hanger-on)",
+     "photographed": true,
+     "note": "photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "delaque-spyker",
+     "text": "a psychic Hanger-on floating in a medicae harness"
+    }
+   ],
+   "images": [
+    "delaque/spyker"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-rogue-doc",
+   "gang": "delaque",
+   "name": "Rogue Doc",
+   "type": "Hanger-on",
+   "category": "hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-rogue-doc-gang-lookout",
+     "kitTitle": "Delaque Rogue Doc & Gang Lookout (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+     "index": 0,
+     "text": "Rogue Doc (Hanger-on)",
+     "photographed": true,
+     "note": "probably the figure in the white apron, with a bone saw and rebreather, in the pair photo",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/rogue-pair"
+   ],
+   "wargear": [],
+   "general": true,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "delaque-gang-lookout",
+   "gang": "delaque",
+   "name": "Gang Lookout",
+   "type": "Hanger-on",
+   "category": "hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "delaque-rogue-doc-gang-lookout",
+     "kitTitle": "Delaque Rogue Doc & Gang Lookout (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+     "index": 1,
+     "text": "Gang Lookout (Hanger-on)",
+     "photographed": true,
+     "note": "probably the figure in the black coat, with goggles and a red tool; that is also the single photo",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/rogue-single",
+    "delaque/rogue-pair"
+   ],
+   "wargear": [],
+   "general": true,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "servant-of-the-silent-ones",
+   "gang": "delaque",
+   "name": "Servant of the Silent Ones",
+   "type": "House Agent",
+   "category": "house-agent",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "servant-of-the-silent-ones",
+     "kitTitle": "Servant of the Silent Ones (Forge World, revealed 11 Nov 2024, Miniset release 15 Feb 2025)",
+     "index": 0,
+     "text": "Servant of the Silent Ones (House Agent)",
+     "photographed": true,
+     "note": "photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "servant-of-the-silent-ones",
+     "text": "a construct made by the Delaque Star Chamber, a House Agent"
+    }
+   ],
+   "images": [
+    "delaque/servant"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "yageloth",
+   "gang": "delaque",
+   "name": "Yageloth, the Master of Whispers",
+   "type": "Named character (Bounty Hunter)",
+   "category": "bounty-hunter",
+   "tiedTo": "delaque",
+   "tieNote": "named Delaque Bounty Hunter",
+   "buildOptions": [
+    {
+     "kit": "yageloth-the-master-of-whispers",
+     "kitTitle": "Yageloth, the Master of Whispers (Forge World, pre-order 17 Aug 2024, released 31 Aug 2024)",
+     "index": 0,
+     "text": "Yageloth, the Master of Whispers (named Bounty Hunter)",
+     "photographed": true,
+     "note": "photographed, four views",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "yageloth-the-master-of-whispers",
+     "text": "hooded psyker with a psychoteric blade on a wrist gauntlet"
+    }
+   ],
+   "images": [
+    "delaque/yageloth"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "mind-locked-wyrd",
+   "gang": "delaque",
+   "name": "Mind-locked Wyrd",
+   "type": "Alliance fighter (Psi-Syndica)",
+   "category": "hired-gun",
+   "tiedTo": null,
+   "tieNote": "Hired Gun for Psi-Syndica allies",
+   "buildOptions": [
+    {
+     "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+     "kitTitle": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+     "index": 0,
+     "text": "Mind-locked Wyrd (Hired Gun)",
+     "photographed": true,
+     "note": "photographed",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "delaque/mlw-wyrd",
+    "delaque/mlw-group"
+   ],
+   "wargear": [],
+   "general": true,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "2026 edition",
+     "text": "The 2026 'Most Wanted' list files this under Alliances & Delegations. The 2017–2023 rules data and the kit text spell it with an i; this app uses that spelling and finds both.",
+     "sources": [
+      {
+       "title": "Warhammer Community: Classic characters are getting Necromunda rules (30 Jul 2026), 'Necromunda's Most Wanted' list",
+       "url": "https://www.warhammer-community.com/en-gb/articles/xxoq2ns3/classic-characters-are-getting-free-necromunda-rules/"
+      }
+     ]
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "delaque"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-prospector",
+   "gang": "squat",
+   "name": "Prospector",
+   "type": "Ganger",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 0,
+     "text": "8 fighters (Charter Master and Drill Master options among them)",
+     "photographed": true,
+     "note": "All 8 photographed in the official group shot (fighters 1 to 8 below). The kit text does not assign roles",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 1,
+     "text": "2 power hammers",
+     "photographed": true,
+     "note": "Photographed: fighter 7 holds a two-handed power hammer (the second hammer is the same part)",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 2,
+     "text": "2 heavy stubbers, 2 autoguns, 2 boltguns (two-handed guns)",
+     "photographed": false,
+     "note": "Four fighters hold two-handed guns, but the photos do not say which is which. One twin-barrelled gun (fighter 8) is probably a heavy stubber, not confirmed",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 3,
+     "text": "4 bolt pistols, 2 auto pistols, 2 stub guns",
+     "photographed": false,
+     "note": "Pistols visible on fighters 2, 3 and 6; types not identifiable from the photos",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 4,
+     "text": "2 stone burners",
+     "photographed": false,
+     "note": "Not identified in any photo",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 5,
+     "text": "10 heads in 5 designs, 10 headlamp helmets, 2 fully enclosed helmets; 4 body designs",
+     "photographed": false,
+     "note": "Visible on the fighters; the frame photo shows the parts but they are not individually labelled",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/g-1",
+    "squat/g-2",
+    "squat/g-3",
+    "squat/g-4",
+    "squat/g-5",
+    "squat/g-6",
+    "squat/g-7",
+    "squat/g-8"
+   ],
+   "wargear": [
+    "autogun",
+    "autopistol",
+    "bolt-pistol",
+    "boltgun",
+    "heavy-stubber",
+    "power-hammer",
+    "stone-burner",
+    "stub-gun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-charter-master",
+   "gang": "squat",
+   "name": "Charter Master",
+   "type": "Leader",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 3,
+     "text": "2 Charter Masters",
+     "photographed": true,
+     "note": "Both photographed (Charter Master 1 and 2)",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 4,
+     "text": "Two-handed chainaxe (Charter Master option; either/or with the inferno pistol). Every Charter Master also has a bolt spitter",
+     "photographed": true,
+     "note": "Photographed on Charter Master 2",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 5,
+     "text": "Ironhead inferno pistol (Charter Master option; either/or with the chainaxe)",
+     "photographed": false,
+     "note": "Charter Master 1 has a raised pistol and a shoulder arm; the pistol type is not confirmed",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-gang",
+     "kitTitle": "Ironhead Squat Prospectors Gang (25 Jun 2022)",
+     "index": 0,
+     "text": "8 fighters (Charter Master and Drill Master options among them)",
+     "photographed": true,
+     "note": "All 8 photographed in the official group shot (fighters 1 to 8 below). The kit text does not assign roles",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/cm-charterb",
+    "squat/cm-chartera",
+    "squat/g-7"
+   ],
+   "wargear": [
+    "bolt-spitter",
+    "chainaxe",
+    "inferno-pistol",
+    "ironhead-inferno-pistol"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "game-design"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-drill-master",
+   "gang": "squat",
+   "name": "Drill Master",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 6,
+     "text": "2 Drill Masters (choice of 3 heads)",
+     "photographed": true,
+     "note": "Both photographed (Drill Master 1 and 2)",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 7,
+     "text": "Ironhead power fist and an axe (Drill Master option; either/or with the grenade launcher)",
+     "photographed": true,
+     "note": "Photographed on Drill Master 1",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 8,
+     "text": "Ironhead grenade launcher (Drill Master option; either/or with the power fist and axe)",
+     "photographed": false,
+     "note": "Drill Master 2 holds a large ribbed gun; the type is not confirmed",
+     "filterable": true
+    },
+    {
+     "kit": "champion-with-mining-laser",
+     "kitTitle": "Ironhead Squat Prospectors Champion with Mining Laser (Forge World, 17 Feb 2024)",
+     "index": 0,
+     "text": "Drill Master with mining laser and circular stone saw (1 model)",
+     "photographed": true,
+     "note": "Photographed painted and unpainted",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/cm-drilla",
+    "squat/cm-drillb",
+    "squat/ch-painted",
+    "squat/ch-grey"
+   ],
+   "wargear": [
+    "axe",
+    "circular-stone-saw",
+    "grenade-launcher",
+    "ironhead-grenade-launcher",
+    "ironhead-power-fist",
+    "mining-laser",
+    "power-fist"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-exo-master",
+   "gang": "squat",
+   "name": "Exo Master",
+   "type": "Champion",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 0,
+     "text": "2 Exo Masters (choice of 2 heads)",
+     "photographed": true,
+     "note": "Both photographed (Exo Master 1 and 2)",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 1,
+     "text": "Heavy drill and Ironhead combat shotgun (Exo Master option; either/or with the heavy melta)",
+     "photographed": true,
+     "note": "Photographed on Exo Master 2",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 2,
+     "text": "Heavy melta (Exo Master option; either/or with the heavy drill and combat shotgun)",
+     "photographed": false,
+     "note": "Not seen on either photographed Exo Master",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/cm-exob",
+    "squat/cm-exoa"
+   ],
+   "wargear": [
+    "combat-shotgun",
+    "heavy-drill",
+    "heavy-melta",
+    "ironhead-combat-shotgun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+      "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-exo-kyn",
+   "gang": "squat",
+   "name": "Exo-kyn",
+   "type": "Prospect",
+   "category": "gang",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 0,
+     "text": "4 Exo-kyn",
+     "photographed": true,
+     "note": "All 4 photographed (Exo-kyn 1 to 4)",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 2,
+     "text": "Two-handed hammer",
+     "photographed": true,
+     "note": "Photographed on Exo-kyn 1",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 3,
+     "text": "Rock saw (circular saw arm)",
+     "photographed": true,
+     "note": "Photographed on Exo-kyn 4",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 4,
+     "text": "Storm-welder, hydraulic drill, Ironhead power fist",
+     "photographed": false,
+     "note": "Exo-kyn 2 and 3 carry a multi-pronged claw and an armoured hand; which kit option each is cannot be told from the photo",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 5,
+     "text": "Open-face and mask-insert heads",
+     "photographed": false,
+     "note": "Visible on the models; not individually labelled",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/ek-1",
+    "squat/ek-4",
+    "squat/ek-2",
+    "squat/ek-3"
+   ],
+   "wargear": [
+    "hydraulic-drill",
+    "ironhead-power-fist",
+    "rock-saw",
+    "storm-welder",
+    "two-handed-hammer"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+      "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-techmite-autoveyor",
+   "gang": "squat",
+   "name": "Techmite Autoveyor",
+   "type": "Exotic Beast (Techmite)",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-charter-masters-and-drill-masters",
+     "kitTitle": "Ironhead Squat Charter Masters and Drill Masters (20 Dec 2025)",
+     "index": 9,
+     "text": "2 Techmite Autoveyors (bolt spitters)",
+     "photographed": true,
+     "note": "Both photographed",
+     "filterable": true
+    },
+    {
+     "kit": "claim-jumper",
+     "kitTitle": "Ironhead Squat Prospectors Claim Jumper (Forge World, 11 Aug 2023)",
+     "index": 1,
+     "text": "Techmite Autoveyer",
+     "photographed": true,
+     "note": "Photographed beside the Claim Jumper",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/cm-autoa",
+    "squat/cm-autob"
+   ],
+   "wargear": [
+    "bolt-spitter"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+      "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-techmite-exovator",
+   "gang": "squat",
+   "name": "Techmite Exovator",
+   "type": "Exotic Beast (Techmite)",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-prospectors-exo-kyn",
+     "kitTitle": "Ironhead Squat Prospectors Exo-kyn (11 Jan 2025)",
+     "index": 1,
+     "text": "2 Techmite Exovator 078b",
+     "photographed": true,
+     "note": "Both photographed",
+     "filterable": true
+    },
+    {
+     "kit": "orrin-grimjarl",
+     "kitTitle": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+     "index": 1,
+     "text": "Techmite Exovator",
+     "photographed": true,
+     "note": "Photographed beside Orrin",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/ek-v1",
+    "squat/ek-v2"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-techmite-oculi",
+   "gang": "squat",
+   "name": "Techmite Oculi",
+   "type": "Exotic Beast (Techmite)",
+   "category": "beast",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-svenotar-scout-trikes",
+     "kitTitle": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+     "index": 1,
+     "text": "Techmite Oculi (2)",
+     "photographed": false,
+     "note": "No usable photo found",
+     "filterable": true
+    },
+    {
+     "kit": "urson-grimjarl",
+     "kitTitle": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+     "index": 1,
+     "text": "Techmite Oculi",
+     "photographed": true,
+     "note": "Photographed hovering beside Urson",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/ur-pair"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+      "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-svenotar-scout-trike",
+   "gang": "squat",
+   "name": "Svenotar Scout Trike",
+   "type": "Mount",
+   "category": "mount",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ironhead-squat-svenotar-scout-trikes",
+     "kitTitle": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+     "index": 0,
+     "text": "Svenotar Scout Trike (2 in the box)",
+     "photographed": false,
+     "note": "Not photographed; art only. The image below is the box key art, an illustration, not a photo of the kit. A second crop of the same illustration is not used",
+     "filterable": true
+    },
+    {
+     "kit": "ironhead-squat-svenotar-scout-trikes",
+     "kitTitle": "Ironhead Squat Svenotar Scout Trikes (11 Jan 2025)",
+     "index": 2,
+     "text": "Twin-linked meltaguns, autoguns or boltguns; alternative rider arms, heads and torsos",
+     "photographed": false,
+     "note": "Weapon options are in the kit text; none can be shown from a photograph",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/tr-a"
+   ],
+   "wargear": [
+    "autogun",
+    "boltgun",
+    "meltagun"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "external",
+    "sources": [
+     {
+      "title": "Tabletop Battles: Necromunday, Halls of the Ancients review (28 Dec 2024)",
+      "url": "https://www.tabletopbattles.com/necromunday-halls-of-the-ancients-review"
+     }
+    ]
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-vartijan-exo-driller",
+   "gang": "squat",
+   "name": "Vartijan Exo-Driller",
+   "type": "Brute",
+   "category": "brute",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "vartijan-exo-driller",
+     "kitTitle": "Ironhead Squat Prospectors Vartijan Exo-Driller (Forge World, 22 Jul 2022)",
+     "index": 0,
+     "text": "Vartijan Exo-Driller (1 model)",
+     "photographed": true,
+     "note": "Photographed painted and unpainted",
+     "filterable": true
+    },
+    {
+     "kit": "vartijan-exo-driller",
+     "kitTitle": "Ironhead Squat Prospectors Vartijan Exo-Driller (Forge World, 22 Jul 2022)",
+     "index": 1,
+     "text": "Heavy bolter or heavy flamer arm (either arm)",
+     "photographed": false,
+     "note": "Which ranged weapon is built on the pictured model is not clear",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/ed-painted",
+    "squat/ed-grey"
+   ],
+   "wargear": [
+    "heavy-bolter",
+    "heavy-flamer"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-skalvian-explorator",
+   "gang": "squat",
+   "name": "Skalvian Explorator",
+   "type": "Vehicle",
+   "category": "vehicle",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "skalvian-explorator",
+     "kitTitle": "Ironhead Squat Prospectors Skalvian Explorator (Forge World, 9 Dec 2023)",
+     "index": 0,
+     "text": "Skalvian Explorator (1 vehicle)",
+     "photographed": true,
+     "note": "Photographed from two angles",
+     "filterable": true
+    },
+    {
+     "kit": "skalvian-explorator",
+     "kitTitle": "Ironhead Squat Prospectors Skalvian Explorator (Forge World, 9 Dec 2023)",
+     "index": 1,
+     "text": "Turret heavy stubber and claw with integrated flamer",
+     "photographed": false,
+     "note": "Weapons not clearly visible in the available photos",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/sk-painted",
+    "squat/sk-front"
+   ],
+   "wargear": [
+    "flamer",
+    "heavy-stubber"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "squat-claim-jumper",
+   "gang": "squat",
+   "name": "Claim Jumper",
+   "type": "Hanger-on",
+   "category": "hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "claim-jumper",
+     "kitTitle": "Ironhead Squat Prospectors Claim Jumper (Forge World, 11 Aug 2023)",
+     "index": 0,
+     "text": "Claim Jumper (power fist, power pick, Ironhead autopistol, gem extractor rig)",
+     "photographed": true,
+     "note": "Photographed; pick and rig visible",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/cj-painted",
+    "squat/cj-panel"
+   ],
+   "wargear": [
+    "gem-extractor",
+    "ironhead-autopistol",
+    "power-fist",
+    "power-pick"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "ragnir-gunnstein",
+   "gang": "squat",
+   "name": "Ragnir Gunnstein",
+   "type": "Named character (Hanger-on, Ammo-jack)",
+   "category": "hanger-on",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "ragnir-gunnstein",
+     "kitTitle": "Ragnir Gunnstein, Squat Ammo-jack (Forge World, 26 Jul 2019)",
+     "index": 0,
+     "text": "Ragnir Gunnstein",
+     "photographed": true,
+     "note": "Photographed painted and unpainted",
+     "filterable": true
+    },
+    {
+     "kit": "ragnir-gunnstein",
+     "kitTitle": "Ragnir Gunnstein, Squat Ammo-jack (Forge World, 26 Jul 2019)",
+     "index": 1,
+     "text": "3 ammo crates",
+     "photographed": true,
+     "note": "All three visible in the photos",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "ragnir-gunnstein",
+     "text": "Any gang can hire him"
+    }
+   ],
+   "images": [
+    "squat/rg-painted",
+    "squat/rg-grey"
+   ],
+   "wargear": [],
+   "general": true,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "grendl-grendlsen",
+   "gang": "squat",
+   "name": "Grendl Grendlsen",
+   "type": "Named character (Bounty Hunter)",
+   "category": "bounty-hunter",
+   "tiedTo": null,
+   "tieNote": "Squat Bounty Hunter",
+   "buildOptions": [
+    {
+     "kit": "grendl-grendlsen",
+     "kitTitle": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+     "index": 0,
+     "text": "Grendl Grendlsen (bolter and power hammer)",
+     "photographed": true,
+     "note": "Photographed painted and unpainted; both weapons visible",
+     "filterable": true
+    },
+    {
+     "kit": "grendl-grendlsen",
+     "kitTitle": "Grendl Grendlsen, Squat Bounty Hunter (Forge World, 4 May 2018)",
+     "index": 1,
+     "text": "25mm Necromunda base (4 resin components)",
+     "photographed": true,
+     "note": "The painted and unpainted shots show the model on the base",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "grendl-grendlsen",
+     "text": "Rules for using him with any gang are included in the kit."
+    }
+   ],
+   "images": [
+    "squat/gg-painted",
+    "squat/gg-grey",
+    "squat/gg-panel"
+   ],
+   "wargear": [
+    "boltgun",
+    "power-hammer"
+   ],
+   "general": true,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "urson-grimjarl",
+   "gang": "squat",
+   "name": "Urson Grimjarl",
+   "type": "Named character (Bounty Hunter)",
+   "category": "bounty-hunter",
+   "tiedTo": null,
+   "tieNote": "Bounty Hunter",
+   "buildOptions": [
+    {
+     "kit": "urson-grimjarl",
+     "kitTitle": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+     "index": 0,
+     "text": "Urson Grimjarl with Jardlan 'longshot' hunting rifle",
+     "photographed": true,
+     "note": "Photographed",
+     "filterable": true
+    },
+    {
+     "kit": "urson-grimjarl",
+     "kitTitle": "Urson Grimjarl, Jardlan Nomad Hunter (Forge World, 18 Nov 2023)",
+     "index": 1,
+     "text": "Techmite Oculi",
+     "photographed": true,
+     "note": "Photographed hovering beside Urson",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "urson-grimjarl",
+     "text": "His weapon is a Jardlan 'longshot' hunting rifle."
+    }
+   ],
+   "images": [
+    "squat/ur-pair",
+    "squat/ur-panel"
+   ],
+   "wargear": [
+    "jardlan-longshot-hunting-rifle"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [
+    {
+     "label": "Weapon wording",
+     "text": "The kit listing calls Urson's weapon a custom sniper rifle. The rules data names it the Jardlan 'longshot' hunting rifle, which is the name used here and in the weapon filter.",
+     "sources": []
+    }
+   ],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "orrin-grimjarl",
+   "gang": "squat",
+   "name": "Orrin Grimjarl",
+   "type": "Named character (House Agent)",
+   "category": "house-agent",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "orrin-grimjarl",
+     "kitTitle": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+     "index": 0,
+     "text": "Orrin Grimjarl",
+     "photographed": true,
+     "note": "Photographed painted and unpainted",
+     "filterable": true
+    },
+    {
+     "kit": "orrin-grimjarl",
+     "kitTitle": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+     "index": 1,
+     "text": "Techmite Exovator",
+     "photographed": true,
+     "note": "Photographed beside Orrin",
+     "filterable": true
+    },
+    {
+     "kit": "orrin-grimjarl",
+     "kitTitle": "Orrin Grimjarl, Last Charter Lord of Jardlan (Forge World, 18 Nov 2023)",
+     "index": 2,
+     "text": "Fractal pulse beamer",
+     "photographed": false,
+     "note": "Not identified in the photos",
+     "filterable": true
+    }
+   ],
+   "quotes": [
+    {
+     "kit": "orrin-grimjarl",
+     "text": "His weapon is the fractal pulse beamer"
+    }
+   ],
+   "images": [
+    "squat/or-painted",
+    "squat/or-grey"
+   ],
+   "wargear": [
+    "fractal-pulse-beamer"
+   ],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  },
+  {
+   "id": "hagthor-and-aster",
+   "gang": "squat",
+   "name": "Hagthor Jarlun and Aster Felsturn",
+   "type": "Abyssal Ferryman team (Squat and human)",
+   "category": "named",
+   "tiedTo": null,
+   "tieNote": null,
+   "buildOptions": [
+    {
+     "kit": "hagthor-jarlun-and-aster-felsturn",
+     "kitTitle": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+     "index": 0,
+     "text": "Hagthor Jarlun (Ironhead Squat)",
+     "photographed": true,
+     "note": "Photographed in the pair shot and in a detail panel",
+     "filterable": true
+    },
+    {
+     "kit": "hagthor-jarlun-and-aster-felsturn",
+     "kitTitle": "Hagthor Jarlun and Aster Felsturn, Abyssal Ferryman (Forge World, 3 May 2025)",
+     "index": 1,
+     "text": "Aster Felsturn (human, not a Squat)",
+     "photographed": true,
+     "note": "Photographed in the pair shot and in a detail panel. Included because she is in the same kit",
+     "filterable": true
+    }
+   ],
+   "quotes": [],
+   "images": [
+    "squat/hj-pair",
+    "squat/hj-hagthor",
+    "squat/hj-aster"
+   ],
+   "wargear": [],
+   "general": false,
+   "typeSource": {
+    "kind": "gallery"
+   },
+   "n26Only": false,
+   "editionNotes": [],
+   "summary": null,
+   "role": null,
+   "profile": null,
+   "wargearList": null,
+   "skills": null,
+   "specialRules": null,
+   "cost": null,
+   "background": null,
+   "sources": [
+    {
+     "type": "verified-gallery",
+     "gang": "squat"
+    }
+   ],
+   "status": "gallery-only"
+  }
+ ]
+}

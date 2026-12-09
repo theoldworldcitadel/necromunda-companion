@@ -1,0 +1,36 @@
+{
+ "schemaVersion": "1.0",
+ "title": "Necromunda Companion data",
+ "gangs": [
+  {
+   "id": "orlock",
+   "file": "gangs/orlock.json",
+   "status": "verified-gallery"
+  },
+  {
+   "id": "van-saar",
+   "file": "gangs/van-saar.json",
+   "status": "verified-gallery"
+  },
+  {
+   "id": "delaque",
+   "file": "gangs/delaque.json",
+   "status": "verified-gallery"
+  },
+  {
+   "id": "squat",
+   "file": "gangs/squat.json",
+   "status": "verified-gallery"
+  }
+ ],
+ "units": "units.json",
+ "wargear": "wargear.json",
+ "dramatisPersonae": "dramatis-personae.json",
+ "pending": [
+  "Gangs not yet supplied (Game DESIGN)",
+  "Fighter profiles, skills, special rules, costs",
+  "Wargear profiles and traits",
+  "Dramatis Personae",
+  "Background text"
+ ]
+}

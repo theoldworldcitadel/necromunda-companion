@@ -1,0 +1,2029 @@
+{
+ "schemaVersion": "1.0",
+ "id": "delaque",
+ "name": "House Delaque",
+ "source": {
+  "type": "verified-gallery",
+  "title": "Necromunda: House Delaque miniatures",
+  "path": "/workspace/delaque-gallery",
+  "review": "/workspace/delaque-gallery-review"
+ },
+ "overview": null,
+ "sections": [
+  {
+   "id": "gallery-1-gang-boxes",
+   "title": "Gang boxes"
+  },
+  {
+   "id": "gallery-2-plastic-expansions",
+   "title": "Plastic expansions"
+  },
+  {
+   "id": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Forge World Delaque kits (availability from search listings, not a live check)"
+  }
+ ],
+ "kits": [
+  {
+   "id": "delaque-underhive-crew",
+   "gang": "delaque",
+   "section": "gallery-1-gang-boxes",
+   "title": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+   "boxName": "Delaque Underhive Crew",
+   "category": "gang-kit",
+   "facts": "17 plastic miniatures: 10 Delaque Gang fighters (one buildable as optional Master of Shadows), 2 Nacht-Ghuls, 2 Psy-Gheists, 2 Psychoteric Wyrms, 1 Piscean Spektor, plus Weapons & Upgrades frames. 340 components, 15x25mm, 1x32mm, 1x40mm bases, 3 groove stems. Fighters are shown under the Delaque Gang; the specialists under the Nacht-Ghul kit. Box shot is the official product photo from Element Games. Pre-order date is from the Warhammer Community Saturday pre-orders article of 1 Aug 2026.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Box shot",
+     "note": "official product photo from Element Games"
+    },
+    {
+     "photographed": true,
+     "text": "10x Delaque Gang fighters",
+     "note": "all ten cropped under the Delaque Gang"
+    },
+    {
+     "photographed": true,
+     "text": "Optional Master of Shadows build",
+     "note": "likely the skull-staff fighter"
+    },
+    {
+     "photographed": true,
+     "text": "2x Nacht-Ghul",
+     "note": "see Nacht-Ghul kit"
+    },
+    {
+     "photographed": true,
+     "text": "2x Psy-Gheist",
+     "note": "see Nacht-Ghul kit"
+    },
+    {
+     "photographed": true,
+     "text": "2x Psychoteric Wyrm",
+     "note": "see Nacht-Ghul kit"
+    },
+    {
+     "photographed": true,
+     "text": "1x Piscean Spektor",
+     "note": "see Nacht-Ghul kit"
+    },
+    {
+     "photographed": true,
+     "text": "Weapons & Upgrades frames (2 flamers, 4 lasguns, 2 long rifles, 2 web pistols, 2 plasma pistols, 2 plasma guns, 2 web guns, 2 meltaguns, 2 throwing knives, 2 heavy flamers, 2 grav guns, 10 heads, 4 scopes)",
+     "note": "parts photo, see Weapons & Upgrades"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "elementgames.co.uk",
+     "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+    }
+   ],
+   "images": [
+    "delaque/uc-box",
+    "delaque/uc-group",
+    "delaque/uc-master",
+    "delaque/uc-details"
+   ]
+  },
+  {
+   "id": "delaque-gang",
+   "gang": "delaque",
+   "section": "gallery-1-gang-boxes",
+   "title": "Delaque Gang (released 8 Dec 2018)",
+   "boxName": "Delaque Gang",
+   "category": "gang-kit",
+   "facts": "10 plastic gangers, ten 25mm bases. Kit text gives no leader, champion or juve roles. The ten photos are crops of the Underhive Crew group photo, which names its fighters as the Delaque Gang fighters; they are small. Weapon identifications are read from the picture unless stated. This is the plastic 2018 kit, not the metal Delaque Gang (1995/2003) listed on the cover.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "10 gangers, one buildable as the leader with a shock stave",
+     "note": "ten cropped; skull-staff fighter is the shock stave build"
+    },
+    {
+     "photographed": false,
+     "text": "Weapons per forum posters (not GW text): 3 autopistols, 1-2 laspistols, 2 stub guns, flechette pistol, hand flamer, grav gun, shotgun, holstered autogun, holstered long rifle, shock stave, web gauntlet, throwing and stiletto knives",
+     "note": "no separate photo; posters disagree on laspistol count"
+    },
+    {
+     "photographed": false,
+     "text": "Alternative heads and accessories",
+     "note": "seen on fighters, no parts photo"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+    }
+   ],
+   "images": [
+    "delaque/gang-box",
+    "delaque/g8",
+    "delaque/g1",
+    "delaque/g2",
+    "delaque/g3",
+    "delaque/g4",
+    "delaque/g5",
+    "delaque/g6",
+    "delaque/g7",
+    "delaque/g9",
+    "delaque/g10"
+   ]
+  },
+  {
+   "id": "necromunda-hive-war",
+   "gang": "delaque",
+   "section": "gallery-1-gang-boxes",
+   "title": "Necromunda: Hive War starter set (pre-order 8 May 2021, released 15 May 2021)",
+   "boxName": "Necromunda: Hive War",
+   "category": "starter",
+   "facts": "Starter set: 10 Escher and 10 Delaque plastic gang members on 25mm bases, modular terrain, mat, dice, tokens, cards, templates, 104-page rulebook. The Delaque half is existing Delaque Gang miniatures; no new sculpts. It is the only starter box known to contain Delaque (the 2026 Core Set is Escher versus Goliath). Box photo is the official box art as sold by Noble Knight. Pre-order date is from the Warhammer Community article of 3 May 2021, which said the set was arriving for pre-order on Saturday 8 May. Stock is unclear.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Box shot",
+     "note": "official box art from the Noble Knight product page"
+    },
+    {
+     "photographed": false,
+     "text": "10x Delaque gang members (same plastic gangers as the Delaque Gang)",
+     "note": "no separate Hive War fighter photos"
+    },
+    {
+     "photographed": false,
+     "text": "10x Escher gang members",
+     "note": "not Delaque, out of scope"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "nobleknight.com",
+     "url": "https://www.nobleknight.com/P/2147886574/Necromunda---Hive-War"
+    }
+   ],
+   "images": [
+    "delaque/hive-war"
+   ]
+  },
+  {
+   "id": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "gang": "delaque",
+   "section": "gallery-2-plastic-expansions",
+   "title": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+   "boxName": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor",
+   "category": "gang-kit",
+   "facts": "98 components, seven miniatures: 2 Nacht-Ghuls (Champions), 2 Psy-Gheists (Prospects), 2 Psychoteric Wyrms (Exotic Beasts), 1 Piscean Spektor (Brute). Same models as in the Underhive Crew; photos are crops of that group photo (small). The Underhive Crew box shot is shown under Gang boxes. Warhammer Community's 19 Jul 2021 preview shows the two Nacht-Ghuls side by side and says one Psy-Gheist wears a psychomancer's harness. Pre-order 31 Jul 2021, from contemporary pre-order round-ups (Bell of Lost Souls and Sprues & Brews).",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2x Nacht-Ghul (Champion): shivver blade or serpent's fangs",
+     "note": "both photographed; matched to the Warhammer Community pair photo"
+    },
+    {
+     "photographed": true,
+     "text": "Psy-Gheist (Prospect), hooded, claw arm",
+     "note": "photographed; the non-harness Psy-Gheist of the two"
+    },
+    {
+     "photographed": true,
+     "text": "Psy-Gheist (Prospect) in the psychomancer's harness",
+     "note": "photographed; the only harness model in the seven-miniature kit"
+    },
+    {
+     "photographed": true,
+     "text": "2x Psychoteric Wyrm (Exotic Beast)",
+     "note": "both photographed"
+    },
+    {
+     "photographed": true,
+     "text": "Piscean Spektor (Brute)",
+     "note": "photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+    }
+   ],
+   "images": [
+    "delaque/ng1",
+    "delaque/ng2",
+    "delaque/psy1",
+    "delaque/psy2",
+    "delaque/wyrm1",
+    "delaque/wyrm2",
+    "delaque/spektor"
+   ]
+  },
+  {
+   "id": "delaque-weapons-upgrades",
+   "gang": "delaque",
+   "section": "gallery-2-plastic-expansions",
+   "title": "Delaque Weapons & Upgrades (released 29 Jan 2022)",
+   "boxName": "Delaque Weapons & Upgrades",
+   "category": "upgrades",
+   "facts": "86-piece plastic upgrade kit, no miniatures. The official frame photo shows two identical frames; individual weapons are not labelled by Games Workshop and were not matched one by one.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2 flamers, 4 lasguns, 2 long rifles",
+     "note": "in frame photo, not matched to single guns"
+    },
+    {
+     "photographed": true,
+     "text": "2 web pistols, 2 plasma pistols, 2 plasma guns, 2 web guns",
+     "note": "in frame photo, not matched"
+    },
+    {
+     "photographed": true,
+     "text": "2 meltaguns, 2 heavy flamers, 2 grav guns, 2 throwing knives",
+     "note": "in frame photo, not matched"
+    },
+    {
+     "photographed": true,
+     "text": "10 alternative heads (5 variants x2), 4 scopes",
+     "note": "visible at bottom of frame photo"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-weapons-2022"
+    }
+   ],
+   "images": [
+    "delaque/wu-parts"
+   ]
+  },
+  {
+   "id": "delaque-spyker",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Spyker (Forge World, pre-order 19 Aug 2022, released 26 Aug 2022)",
+   "boxName": "Delaque Spyker",
+   "category": "hanger-on",
+   "facts": "Resin, 14 components, 40mm base: a psychic Hanger-on floating in a medicae harness. Fighter card included. Pre-order date is from the Bell of Lost Souls article of 19 Aug 2022; Spikey Bits of 20 Aug 2022 also listed it as on pre-order, arriving 26 Aug.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Delaque Spyker (Hanger-on)",
+     "note": "photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-spyker-2022"
+    }
+   ],
+   "images": [
+    "delaque/spyker"
+   ]
+  },
+  {
+   "id": "servant-of-the-silent-ones",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Servant of the Silent Ones (Forge World, revealed 11 Nov 2024, Miniset release 15 Feb 2025)",
+   "boxName": "Servant of the Silent Ones",
+   "category": "house-agent",
+   "facts": "Resin, 10 components, 40mm base: a construct made by the Delaque Star Chamber, a House Agent. Photo is a promotional image. The 15 Feb 2025 release date is Miniset-sourced only.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Servant of the Silent Ones (House Agent)",
+     "note": "photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-servant-of-the-silent-ones-delaque-house-agent-2025"
+    }
+   ],
+   "images": [
+    "delaque/servant"
+   ]
+  },
+  {
+   "id": "delaque-rogue-doc-gang-lookout",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Rogue Doc & Gang Lookout (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+   "boxName": "Delaque Rogue Doc & Gang Lookout",
+   "category": "hanger-on",
+   "facts": "Resin, 11 parts, two 25mm bases, two fighter cards: one Rogue Doc and one Gang Lookout (both Hangers-on). Revealed 27 Nov 2023; Miniset lists 30 Mar 2024. No official source names which figure is which; captions say probably, from the poses.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Rogue Doc (Hanger-on)",
+     "note": "probably the figure in the white apron, with a bone saw and rebreather, in the pair photo"
+    },
+    {
+     "photographed": true,
+     "text": "Gang Lookout (Hanger-on)",
+     "note": "probably the figure in the black coat, with goggles and a red tool; that is also the single photo"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-rogue-doc-and-gang-lookout-2023"
+    }
+   ],
+   "images": [
+    "delaque/rogue-pair",
+    "delaque/rogue-single"
+   ]
+  },
+  {
+   "id": "yageloth-the-master-of-whispers",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Yageloth, the Master of Whispers (Forge World, pre-order 17 Aug 2024, released 31 Aug 2024)",
+   "boxName": "Yageloth, the Master of Whispers",
+   "category": "bounty-hunter",
+   "facts": "Resin, 5 components, 25mm base, fighter card: named Delaque Bounty Hunter, hooded psyker with a psychoteric blade on a wrist gauntlet. Revealed 22 Jan 2024. Pre-order date is from Frontline Gaming and Spikey Bits coverage of the 17 Aug 2024 wave; Miniset gives the 31 Aug 2024 release.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Yageloth, the Master of Whispers (named Bounty Hunter)",
+     "note": "photographed, four views"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/yageloth-the-master-of-whispers-2024"
+    }
+   ],
+   "images": [
+    "delaque/yageloth"
+   ]
+  },
+  {
+   "id": "mind-locked-wyrd-and-cephalopod-spektors",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+   "boxName": "Mind-locked Wyrd and Cephalopod Spektors",
+   "category": "gang-kit",
+   "facts": "Resin, 24 components, four 25mm bases, fighter cards: one Mind-locked Wyrd (Hired Gun for Psi-Syndica allies) and three Cephalopod Spektors (Delaque-exclusive Exotic Beasts). Single photos are crops of the group photo. Pre-order date is from retailer coverage of the 21 Oct 2023 Saturday wave; Miniset gives the 4 Nov 2023 release.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Mind-locked Wyrd (Hired Gun)",
+     "note": "photographed"
+    },
+    {
+     "photographed": true,
+     "text": "3x Cephalopod Spektor (Exotic Beast), three poses",
+     "note": "all three photographed"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+    }
+   ],
+   "images": [
+    "delaque/mlw-group",
+    "delaque/mlw-wyrd",
+    "delaque/mlw-sp1",
+    "delaque/mlw-sp2",
+    "delaque/mlw-sp3"
+   ]
+  },
+  {
+   "id": "delaque-ash-wastes-upgrades",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Ash Wastes Upgrades (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+   "boxName": "Delaque Ash Wastes Upgrades",
+   "category": "upgrades",
+   "facts": "Resin upgrade set, 30 components: 10 masked heads, 10 backpacks (5 designs x2), 10 flasks in belt pouches. No miniatures. Revealed 27 Nov 2023; Miniset lists 30 Mar 2024. Still-sold status not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "10 heads, 10 backpacks, 10 flasks",
+     "note": "parts photo from Warhammer Community, matches the 30 parts"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599099"
+    }
+   ],
+   "images": [
+    "delaque/ash-wastes"
+   ]
+  },
+  {
+   "id": "delaque-heads-upgrade-set",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Heads Upgrade Set (Forge World, pre-order 14 Jun 2019; Miniset lists 9 Apr 2021)",
+   "boxName": "Delaque Heads Upgrade Set",
+   "category": "upgrades",
+   "facts": "Resin upgrade kit of 15 heads (hoods, optics, rebreather masks) for the plastic Delaque Gang. Pre-order 14 Jun 2019 with Weapons Sets 1 and 2, as reported by War of Sigmar, Bell of Lost Souls, Spikey Bits and Faeit 212. Miniset lists 9 Apr 2021; the reason for that later date is unclear, and it is used here only as Miniset's listing date. Photo is an official-style unpainted layout of all 15 heads, from darkminiatures.com, because Noble Knight and Element Games do not list this set.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "15 resin heads: hoods, optics and rebreather masks",
+     "note": "all 15 visible in the layout photo"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warofsigmar.com",
+     "url": "https://warofsigmar.com/bloggings/3913"
+    }
+   ],
+   "images": [
+    "delaque/fw-heads"
+   ]
+  },
+  {
+   "id": "delaque-weapons-set-1",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Weapons Set 1 (Forge World, pre-order 14 Jun 2019, Miniset release 20 Jun 2019)",
+   "boxName": "Delaque Weapons Set 1",
+   "category": "upgrades",
+   "facts": "Resin, 28 components for 16 weapons. Pre-order 14 Jun 2019 (Bell of Lost Souls, War of Sigmar, Spikey Bits). Miniset gives 20 Jun 2019 as the release date. Noble Knight lists it out of print. Photo is the official blister back from Noble Knight. Contents, which agree across the 2019 launch copy and Miniset: a plasma pistol, a web pistol, a flamer, a meltagun, 2 plasma guns, a web gun, a heavy flamer, a digi laser, a web gauntlet, a long rifle, 2 hand flamers, a laspistol, a grav gun, a knife and 5 gun scopes.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "16 weapons and 5 scopes, as listed in the 2019 launch copy and on Miniset",
+     "note": "official blister photo from Noble Knight"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "nobleknight.com",
+     "url": "https://www.nobleknight.com/P/2147947429/Delaque-Weapons-Set-1"
+    }
+   ],
+   "images": [
+    "delaque/fw-w1"
+   ]
+  },
+  {
+   "id": "delaque-weapons-set-2",
+   "gang": "delaque",
+   "section": "gallery-3-forge-world-delaque-kits-availability-from-search",
+   "title": "Delaque Weapons Set 2 (Forge World, pre-order 14 Jun 2019, Miniset release 20 Jun 2019)",
+   "boxName": "Delaque Weapons Set 2",
+   "category": "upgrades",
+   "facts": "Resin, 28 components for 15 weapons. Pre-order 14 Jun 2019; Miniset gives 20 Jun 2019 as the release date. Noble Knight lists it out of print. Photo is the official blister back from Noble Knight. Two published contents lists disagree, and both total 15 weapons, so neither is treated as settled.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Launch copy (14 Jun 2019) and Noble Knight: 15 weapons including 2 shotguns, no autogun",
+     "note": "cited from Bell of Lost Souls, War of Sigmar, Spikey Bits and the current Noble Knight listing; blister card says Shotguns"
+    },
+    {
+     "photographed": true,
+     "text": "Miniset later copy: the same 15, but a shotgun and an autogun instead of 2 shotguns",
+     "note": "cited from Miniset's kit text; not treated as a correction of the launch copy"
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "nobleknight.com",
+     "url": "https://www.nobleknight.com/P/2147947430/Delaque-Weapons-Set-2"
+    }
+   ],
+   "images": [
+    "delaque/fw-w2"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": "delaque/uc-box",
+   "gang": "delaque",
+   "kit": "delaque-underhive-crew",
+   "file": "img/delaque/uc-box.webp",
+   "thumb": "img/delaque/uc-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Delaque Underhive Crew box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     }
+    ],
+    "provenance": [
+     "Box shot is the official product photo from Element Games."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/uc-group",
+   "gang": "delaque",
+   "kit": "delaque-underhive-crew",
+   "file": "img/delaque/uc-group.webp",
+   "thumb": "img/delaque/uc-group.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Underhive Crew, all 17 miniatures assembled",
+   "role": "Whole kit",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     }
+    ],
+    "provenance": [
+     "Box shot is the official product photo from Element Games."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/uc-group.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/uc-master",
+   "gang": "delaque",
+   "kit": "delaque-underhive-crew",
+   "file": "img/delaque/uc-master.webp",
+   "thumb": "img/delaque/uc-master.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Close-ups of the skull-staff fighter, plus art",
+   "role": "Official kit close-ups",
+   "loadout": "Skull-topped staff with green serpent, holstered gun, knives on belt",
+   "note": "",
+   "uncertain": false,
+   "kind": "promo",
+   "credit": {
+    "kit": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     }
+    ],
+    "provenance": [
+     "Box shot is the official product photo from Element Games."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/uc-master.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/uc-details",
+   "gang": "delaque",
+   "kit": "delaque-underhive-crew",
+   "file": "img/delaque/uc-details.webp",
+   "thumb": "img/delaque/uc-details.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Close-ups of a Psy-Gheist, a Wyrm and a leaping Psy-Gheist, with serpent art",
+   "role": "Official kit close-ups",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "promo",
+   "credit": {
+    "kit": "Delaque Underhive Crew (pre-order 1 Aug 2026, released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     }
+    ],
+    "provenance": [
+     "Box shot is the official product photo from Element Games."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-delaque-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/uc-details.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/gang-box",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/gang-box.webp",
+   "thumb": "img/delaque/gang-box.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Delaque Gang box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/gang-box.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g8",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g8.webp",
+   "thumb": "img/delaque/g8.thumb.webp",
+   "width": 255,
+   "height": 455,
+   "label": "Delaque leader build with shock stave",
+   "role": "Ganger sculpt, leader build (Master of Shadows, likely)",
+   "loadout": "Skull-topped shock stave, holstered gun, knives on belt",
+   "note": "Likely leader: matched to box close-up",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": [
+    "shock-stave"
+   ]
+  },
+  {
+   "id": "delaque/g1",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g1.webp",
+   "thumb": "img/delaque/g1.thumb.webp",
+   "width": 215,
+   "height": 385,
+   "label": "Delaque fighter, raised long gun",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Long gun raised in right hand, pistol in left",
+   "note": "Weapon types not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g2",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g2.webp",
+   "thumb": "img/delaque/g2.thumb.webp",
+   "width": 270,
+   "height": 350,
+   "label": "Delaque fighter, a gun in each hand",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Red-and-black gun held low in each hand",
+   "note": "Weapon types not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g3",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g3.webp",
+   "thumb": "img/delaque/g3.thumb.webp",
+   "width": 250,
+   "height": 345,
+   "label": "Delaque fighter, gun held forward",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Red-and-black gun in both hands",
+   "note": "Weapon type not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g4",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g4.webp",
+   "thumb": "img/delaque/g4.thumb.webp",
+   "width": 210,
+   "height": 450,
+   "label": "Delaque fighter, both guns raised",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Red-and-black gun in each raised hand, knives on belt",
+   "note": "Weapon types not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g5",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g5.webp",
+   "thumb": "img/delaque/g5.thumb.webp",
+   "width": 225,
+   "height": 400,
+   "label": "Delaque fighter, long gun on back",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Scoped long gun slung on back",
+   "note": "Possibly holstered long rifle: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g6",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g6.webp",
+   "thumb": "img/delaque/g6.thumb.webp",
+   "width": 290,
+   "height": 460,
+   "label": "Delaque fighter, scoped gun on back, device at chest",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Scoped gun on back, small device at chest",
+   "note": "Weapon and device not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g7",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g7.webp",
+   "thumb": "img/delaque/g7.thumb.webp",
+   "width": 255,
+   "height": 380,
+   "label": "Delaque fighter with tank backpack",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Backpack with green-lit tanks, pistol raised",
+   "note": "Pistol type not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g9",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g9.webp",
+   "thumb": "img/delaque/g9.thumb.webp",
+   "width": 315,
+   "height": 465,
+   "label": "Delaque fighter, knife in each hand",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Stiletto-style knife in each raised hand",
+   "note": "Likely stiletto knives; not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/g10",
+   "gang": "delaque",
+   "kit": "delaque-gang",
+   "file": "img/delaque/g10.webp",
+   "thumb": "img/delaque/g10.thumb.webp",
+   "width": 245,
+   "height": 390,
+   "label": "Delaque fighter, rifle at shoulder",
+   "role": "Ganger sculpt (role not assigned)",
+   "loadout": "Long gun at the shoulder",
+   "note": "Weapon type not matched: uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Gang (released 8 Dec 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Delaque-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/hive-war",
+   "gang": "delaque",
+   "kit": "necromunda-hive-war",
+   "file": "img/delaque/hive-war.webp",
+   "thumb": "img/delaque/hive-war.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Necromunda: Hive War box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Necromunda: Hive War starter set (pre-order 8 May 2021, released 15 May 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147886574/Necromunda---Hive-War"
+     }
+    ],
+    "provenance": [
+     "Box photo is the official box art as sold by Noble Knight."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147886574/Necromunda---Hive-War"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/hive-war.large.webp",
+    "width": 1500,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/ng1",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/ng1.webp",
+   "thumb": "img/delaque/ng1.thumb.webp",
+   "width": 190,
+   "height": 290,
+   "label": "Nacht-Ghul with shivver blade",
+   "role": "Champion (Nacht-Ghul)",
+   "loadout": "Straight blade in hand",
+   "note": "Warhammer Community also calls this a shivver sword; the kit text says shivver blade",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/ng2",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/ng2.webp",
+   "thumb": "img/delaque/ng2.thumb.webp",
+   "width": 205,
+   "height": 290,
+   "label": "Nacht-Ghul with serpent's fangs",
+   "role": "Champion (Nacht-Ghul)",
+   "loadout": "Paired long claw blades",
+   "note": "Matched to the Warhammer Community pair photo; the Serpent's Fangs card has the Paired trait",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/psy1",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/psy1.webp",
+   "thumb": "img/delaque/psy1.thumb.webp",
+   "width": 195,
+   "height": 300,
+   "label": "Psy-Gheist, hooded and masked",
+   "role": "Prospect (Psy-Gheist)",
+   "loadout": "Mechanical claw arm",
+   "note": "The non-harness Psy-Gheist of the two in the kit",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/psy2",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/psy2.webp",
+   "thumb": "img/delaque/psy2.thumb.webp",
+   "width": 370,
+   "height": 390,
+   "label": "Psy-Gheist in the psychomancer's harness, leaping",
+   "role": "Prospect (Psy-Gheist)",
+   "loadout": "Held in a mechanical walking harness",
+   "note": "The only harness model in the seven-miniature kit",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/wyrm1",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/wyrm1.webp",
+   "thumb": "img/delaque/wyrm1.thumb.webp",
+   "width": 170,
+   "height": 170,
+   "label": "Psychoteric Wyrm, rearing",
+   "role": "Exotic Beast (Psychoteric Wyrm)",
+   "loadout": "Armoured serpent on rubble base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/wyrm2",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/wyrm2.webp",
+   "thumb": "img/delaque/wyrm2.thumb.webp",
+   "width": 200,
+   "height": 200,
+   "label": "Psychoteric Wyrm, coiled",
+   "role": "Exotic Beast (Psychoteric Wyrm)",
+   "loadout": "Armoured serpent on rubble base",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/spektor",
+   "gang": "delaque",
+   "kit": "delaque-nacht-ghul-psy-gheists-and-piscean-spektor",
+   "file": "img/delaque/spektor.webp",
+   "thumb": "img/delaque/spektor.thumb.webp",
+   "width": 450,
+   "height": 640,
+   "label": "Piscean Spektor",
+   "role": "Brute (Piscean Spektor)",
+   "loadout": "Flying on a clear stem",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Nacht-Ghul, Psy-Gheists and Piscean Spektor (pre-order 31 Jul 2021, released 7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/delaque-nacht-ghul-and-psy-gheists-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/wu-parts",
+   "gang": "delaque",
+   "kit": "delaque-weapons-upgrades",
+   "file": "img/delaque/wu-parts.webp",
+   "thumb": "img/delaque/wu-parts.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Delaque Weapons & Upgrades frames",
+   "role": "Parts photo",
+   "loadout": "Two identical frames of guns, arms, heads and scopes",
+   "note": "Individual weapons not matched: uncertain",
+   "uncertain": true,
+   "kind": "parts",
+   "credit": {
+    "kit": "Delaque Weapons & Upgrades (released 29 Jan 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-weapons-2022"
+     }
+    ],
+    "provenance": [
+     "The official frame photo shows two identical frames; individual weapons are not labelled by Games Workshop and were not matched one by one."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-weapons-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/spyker",
+   "gang": "delaque",
+   "kit": "delaque-spyker",
+   "file": "img/delaque/spyker.webp",
+   "thumb": "img/delaque/spyker.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Delaque Spyker",
+   "role": "Hanger-on (Spyker)",
+   "loadout": "Floating psyker in a cybernetic harness",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Spyker (Forge World, pre-order 19 Aug 2022, released 26 Aug 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-spyker-2022"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-spyker-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/servant",
+   "gang": "delaque",
+   "kit": "servant-of-the-silent-ones",
+   "file": "img/delaque/servant.webp",
+   "thumb": "img/delaque/servant.thumb.webp",
+   "width": 1000,
+   "height": 500,
+   "label": "Servant of the Silent Ones",
+   "role": "House Agent",
+   "loadout": "Worm-like construct with ring-shaped jaws",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Servant of the Silent Ones (Forge World, revealed 11 Nov 2024, Miniset release 15 Feb 2025)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-servant-of-the-silent-ones-delaque-house-agent-2025"
+     }
+    ],
+    "provenance": [
+     "Photo is a promotional image."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-servant-of-the-silent-ones-delaque-house-agent-2025"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/rogue-pair",
+   "gang": "delaque",
+   "kit": "delaque-rogue-doc-gang-lookout",
+   "file": "img/delaque/rogue-pair.webp",
+   "thumb": "img/delaque/rogue-pair.thumb.webp",
+   "width": 1000,
+   "height": 780,
+   "label": "Rogue Doc and Gang Lookout, both figures",
+   "role": "Hangers-on",
+   "loadout": "Left, white apron and bone saw: probably the Rogue Doc. Right, black coat, goggles and red tool: probably the Gang Lookout",
+   "note": "Which is which is not stated by any official source; this is from the poses",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Rogue Doc & Gang Lookout (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-rogue-doc-and-gang-lookout-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-rogue-doc-and-gang-lookout-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/rogue-single",
+   "gang": "delaque",
+   "kit": "delaque-rogue-doc-gang-lookout",
+   "file": "img/delaque/rogue-single.webp",
+   "thumb": "img/delaque/rogue-single.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Probably the Gang Lookout",
+   "role": "Hanger-on (probably Gang Lookout)",
+   "loadout": "Black coat, goggles, red tool in hand",
+   "note": "Same figure as the right-hand model in the pair photo; probably the Lookout, not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Delaque Rogue Doc & Gang Lookout (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-rogue-doc-and-gang-lookout-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-delaque-rogue-doc-and-gang-lookout-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/rogue-single.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/yageloth",
+   "gang": "delaque",
+   "kit": "yageloth-the-master-of-whispers",
+   "file": "img/delaque/yageloth.webp",
+   "thumb": "img/delaque/yageloth.thumb.webp",
+   "width": 969,
+   "height": 1000,
+   "label": "Yageloth, the Master of Whispers",
+   "role": "Named Delaque Bounty Hunter",
+   "loadout": "Hooded cloak, respirator, blade on wrist gauntlet",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Yageloth, the Master of Whispers (Forge World, pre-order 17 Aug 2024, released 31 Aug 2024)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/yageloth-the-master-of-whispers-2024"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/yageloth-the-master-of-whispers-2024"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/yageloth.large.webp",
+    "width": 1453,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/mlw-group",
+   "gang": "delaque",
+   "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+   "file": "img/delaque/mlw-group.webp",
+   "thumb": "img/delaque/mlw-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Mind-locked Wyrd and the three Cephalopod Spektors",
+   "role": "Whole kit",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/mlw-wyrd",
+   "gang": "delaque",
+   "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+   "file": "img/delaque/mlw-wyrd.webp",
+   "thumb": "img/delaque/mlw-wyrd.thumb.webp",
+   "width": 410,
+   "height": 430,
+   "label": "Mind-locked Wyrd",
+   "role": "Hired Gun (Mind-locked Wyrd)",
+   "loadout": "Skull-tipped staff, long coat",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/mlw-sp1",
+   "gang": "delaque",
+   "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+   "file": "img/delaque/mlw-sp1.webp",
+   "thumb": "img/delaque/mlw-sp1.thumb.webp",
+   "width": 260,
+   "height": 290,
+   "label": "Cephalopod Spektor with pincer claw",
+   "role": "Exotic Beast (Cephalopod Spektor)",
+   "loadout": "Pincer claw on a tendril",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/mlw-sp2",
+   "gang": "delaque",
+   "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+   "file": "img/delaque/mlw-sp2.webp",
+   "thumb": "img/delaque/mlw-sp2.thumb.webp",
+   "width": 250,
+   "height": 310,
+   "label": "Cephalopod Spektor holding a pole",
+   "role": "Exotic Beast (Cephalopod Spektor)",
+   "loadout": "Tendril wrapped round a pole",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/mlw-sp3",
+   "gang": "delaque",
+   "kit": "mind-locked-wyrd-and-cephalopod-spektors",
+   "file": "img/delaque/mlw-sp3.webp",
+   "thumb": "img/delaque/mlw-sp3.thumb.webp",
+   "width": 380,
+   "height": 340,
+   "label": "Cephalopod Spektor with spread claws",
+   "role": "Exotic Beast (Cephalopod Spektor)",
+   "loadout": "Both arms extended, claws open",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Mind-locked Wyrd and Cephalopod Spektors (Forge World, pre-order 21 Oct 2023, released 4 Nov 2023)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/mind-locked-wyrd-and-cephalopod-spektors-2023"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": true,
+   "wargear": []
+  },
+  {
+   "id": "delaque/ash-wastes",
+   "gang": "delaque",
+   "kit": "delaque-ash-wastes-upgrades",
+   "file": "img/delaque/ash-wastes.webp",
+   "thumb": "img/delaque/ash-wastes.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Delaque Ash Wastes Upgrades parts",
+   "role": "Parts photo",
+   "loadout": "Heads, backpacks and flasks",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Delaque Ash Wastes Upgrades (Forge World, revealed 27 Nov 2023, released 30 Mar 2024)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599099"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599099"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/fw-heads",
+   "gang": "delaque",
+   "kit": "delaque-heads-upgrade-set",
+   "file": "img/delaque/fw-heads.webp",
+   "thumb": "img/delaque/fw-heads.thumb.webp",
+   "width": 500,
+   "height": 500,
+   "label": "Delaque Heads Upgrade Set, all 15 heads",
+   "role": "Parts photo",
+   "loadout": "15 unpainted resin heads",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Delaque Heads Upgrade Set (Forge World, pre-order 14 Jun 2019; Miniset lists 9 Apr 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warofsigmar.com",
+      "url": "https://warofsigmar.com/bloggings/3913"
+     }
+    ],
+    "provenance": [
+     "Photo is an official-style unpainted layout of all 15 heads, from darkminiatures.com, because Noble Knight and Element Games do not list this set."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warofsigmar.com",
+      "url": "https://warofsigmar.com/bloggings/3913"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/fw-w1",
+   "gang": "delaque",
+   "kit": "delaque-weapons-set-1",
+   "file": "img/delaque/fw-w1.webp",
+   "thumb": "img/delaque/fw-w1.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Delaque Weapons Set 1 blister",
+   "role": "Parts photo",
+   "loadout": "Official blister back with the resin sprues",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Delaque Weapons Set 1 (Forge World, pre-order 14 Jun 2019, Miniset release 20 Jun 2019)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947429/Delaque-Weapons-Set-1"
+     }
+    ],
+    "provenance": [
+     "Photo is the official blister back from Noble Knight."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947429/Delaque-Weapons-Set-1"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/fw-w1.large.webp",
+    "width": 1500,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "delaque/fw-w2",
+   "gang": "delaque",
+   "kit": "delaque-weapons-set-2",
+   "file": "img/delaque/fw-w2.webp",
+   "thumb": "img/delaque/fw-w2.thumb.webp",
+   "width": 1000,
+   "height": 1000,
+   "label": "Delaque Weapons Set 2 blister",
+   "role": "Parts photo",
+   "loadout": "Official blister back; the card is labelled Shotguns",
+   "note": "",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Delaque Weapons Set 2 (Forge World, pre-order 14 Jun 2019, Miniset release 20 Jun 2019)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947430/Delaque-Weapons-Set-2"
+     }
+    ],
+    "provenance": [
+     "Photo is the official blister back from Noble Knight."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "nobleknight.com",
+      "url": "https://www.nobleknight.com/P/2147947430/Delaque-Weapons-Set-2"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/delaque/fw-w2.large.webp",
+    "width": 1500,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": [
+    "shotgun"
+   ]
+  }
+ ],
+ "notes": [],
+ "heroImage": "delaque/uc-group"
+}

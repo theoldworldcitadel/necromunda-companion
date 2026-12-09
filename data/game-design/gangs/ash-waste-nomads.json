@@ -1,0 +1,26 @@
+{
+ "schemaVersion": "1.0",
+ "id": "ash-waste-nomads",
+ "name": "Ash Waste Nomads",
+ "overview": "“Few things in the wastes terrify travellers more than the prospect of encountering one of the Ash Waste Nomads tribes. To the people of Necromunda they are as alien and unsettling as any known xenos species.” (official book text as transcribed by the Necro-vox community reference)\n\n2017-2023 rules: Book of the Outlands.\n\n2026 (Necromunda Skirmish): Covered by the 2026 gang book 'Gangs of the Outlands' (listed there as 'Ash Waste Nomad Gangs').",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): Ash Waste Nomads gang list",
+   "page": null,
+   "url": "https://web.archive.org/web/20240125042759/https://necrovox.org/docs/gangs/gang-lists/ash-wastes-nomads/"
+  },
+  {
+   "type": "book",
+   "title": "Book of the Outlands",
+   "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+   "url": null
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: Saturday Pre-orders – Gang warfare erupts in the underhive (official)",
+   "page": "Article read on 6 Dec 2026. Earlier photo research dates the pre-order to 1 Aug 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+  }
+ ]
+}

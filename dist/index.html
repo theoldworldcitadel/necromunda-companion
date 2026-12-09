@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Necromunda Companion</title>
+<meta name="description" content="Unofficial Necromunda companion: gang miniatures with photos, fighters, wargear options, hired guns and bounty hunters. Works offline.">
+<meta name="theme-color" content="#0B0C0D">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<style>@font-face{font-family:'Oswald';src:url(fonts/oswald.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Plex Cond';src:url(fonts/plexc-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Plex Cond';src:url(fonts/plexc-600.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url(fonts/jbmono.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --bg:#0B0C0D;--bg2:#101315;--panel:#15191B;--panel2:#1B2023;--line:#30373B;--line2:#434C51;--ctl:#737D82;
+  --ink:#ECE6D8;--muted:#BDB5A4;--faint:#9C9586;--brass:#E3B25A;--brass2:#F4CF85;--brassd:#8A6A2E;
+  --red:#F06A57;--redd:#5A1D16;--amber:#F2C14E;--ok:#9AD488;
+  --head:'Oswald','Barlow Condensed','Arial Narrow',sans-serif;--body:'Plex Cond','IBM Plex Sans Condensed','Roboto Condensed',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  --r:2px;--cut:10px;--tabh:64px;--toph:58px;--maxw:1280px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--toph) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);min-height:100vh;
+  background-image:radial-gradient(1200px 600px at 70% -10%,rgba(227,178,90,.07),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(240,106,87,.05),transparent 60%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px);background-attachment:fixed}
+img{max-width:100%;display:block}
+a{color:var(--brass2);text-underline-offset:3px}
+a:hover{color:#fff}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h1[tabindex="-1"]:focus{outline:none}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-60px;z-index:100;background:var(--amber);color:#111;padding:10px 14px;font-weight:700;text-decoration:none}
+.skip:focus{top:8px}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:30;height:var(--toph);display:flex;align-items:center;gap:12px;padding:0 14px;padding-top:env(safe-area-inset-top);
+  background:linear-gradient(#121517,#0D0F10);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(227,178,90,.25),0 8px 24px rgba(0,0,0,.5)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;min-width:0}
+.glyph{width:30px;height:30px;color:var(--brass);flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1;min-width:0}
+.brand-1{font:600 19px/1 var(--head);letter-spacing:.14em;text-transform:uppercase}
+.brand-2{font:500 13px/1.2 var(--mono);letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.topsearch{margin-left:auto;display:none;align-items:center;background:var(--bg2);border:1px solid var(--ctl);height:40px;width:min(440px,40vw)}
+.topsearch input{flex:1;min-width:0;background:transparent;border:0;height:100%;padding:0 12px;outline:none}
+.topsearch:focus-within{outline:3px solid var(--amber);outline-offset:1px}
+.iconbtn{display:inline-grid;place-items:center;width:44px;height:44px;background:transparent;border:0;color:var(--ink);cursor:pointer;flex:none}
+.iconbtn svg{width:22px;height:22px}
+.only-phone{margin-left:auto}
+
+/* ---------- shell ---------- */
+.shell{display:block;max-width:var(--maxw);margin:0 auto}
+.side{display:none}
+main{display:block;padding:16px 14px calc(var(--tabh) + 28px + env(safe-area-inset-bottom));min-width:0;outline:none}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#0E1112;border-top:1px solid var(--line);box-shadow:0 -1px 0 rgba(227,178,90,.2);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:var(--tabh);color:var(--muted);text-decoration:none;font:500 13px/1 var(--head);letter-spacing:.1em;text-transform:uppercase}
+.tabbar svg{width:22px;height:22px}
+.tabbar a[aria-current="page"]{color:var(--brass2);box-shadow:inset 0 3px 0 var(--brass)}
+@media (min-width:960px){
+  .topsearch{display:flex}.only-phone{display:none}
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);gap:0}
+  .side{display:block;position:sticky;top:var(--toph);align-self:start;height:calc(100vh - var(--toph));overflow:auto;border-right:1px solid var(--line);padding:18px 0}
+  .side ul{list-style:none;margin:0;padding:0}
+  .side a{display:block;padding:9px 20px;color:var(--muted);text-decoration:none;font:500 15px/1.3 var(--head);letter-spacing:.08em;text-transform:uppercase;border-left:3px solid transparent}
+  .side a.sub{padding-left:34px;font:500 14px/1.3 var(--body);letter-spacing:0;text-transform:none}
+  .side a:hover{color:var(--ink);background:rgba(255,255,255,.03)}
+  .side a[aria-current="page"]{color:var(--brass2);border-left-color:var(--brass);background:linear-gradient(90deg,rgba(227,178,90,.12),transparent)}
+  .side .navhead{padding:16px 20px 6px;font:500 13px/1 var(--mono);letter-spacing:.24em;color:var(--faint);text-transform:uppercase}
+  .tabbar{display:none}
+  main{padding:26px 32px 60px}
+}
+
+/* ---------- type ---------- */
+h1,h2,h3{font-family:var(--head);font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,6vw,44px)}
+h2{font-size:clamp(20px,4.4vw,26px);margin:30px 0 12px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:12px;height:12px;background:var(--brass);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);flex:none}
+h3{font-size:18px;letter-spacing:.05em}
+.kicker{font:500 13px/1.2 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.lede{color:var(--muted);max-width:68ch;margin:10px 0 0}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}
+.mono{font-family:var(--mono)}
+.crumbs{font:500 13px/1.4 var(--mono);letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs a{color:var(--muted)}
+.crumbs span[aria-hidden]{color:var(--faint)}
+
+/* ---------- panels ---------- */
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);position:relative;
+  clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)))}
+.panel.pad{padding:16px}
+.rivets{position:relative}
+.rivets::after{content:"";position:absolute;inset:6px;pointer-events:none;background:
+  radial-gradient(circle,var(--line2) 1.5px,transparent 2px) 0 0/100% 100% no-repeat}
+.grid{display:grid;gap:12px}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.cards.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:700px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* hero */
+.hero{padding:22px 18px;margin-bottom:6px;background:
+  linear-gradient(115deg,rgba(11,12,13,.96) 30%,rgba(11,12,13,.7)),repeating-linear-gradient(-45deg,rgba(227,178,90,.05) 0 2px,transparent 2px 14px),var(--panel)}
+.hero h1{max-width:18ch}
+.bigsearch{display:flex;margin-top:16px;border:1px solid var(--brass);background:var(--bg);max-width:640px}
+.bigsearch input{flex:1;min-width:0;border:0;background:transparent;height:52px;padding:0 14px;font-size:18px;outline:none}
+.bigsearch:focus-within{outline:3px solid var(--amber);outline-offset:1px}
+.bigsearch button{border:0;background:var(--brass);color:#141414;font:600 16px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;padding:0 18px;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0 0}
+@media (min-width:700px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{background:var(--bg2);padding:12px 14px}
+.stat b{display:block;font:600 28px/1 var(--head);color:var(--brass2)}
+.stat span{font:500 13px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* gang tiles */
+.gangtile{display:block;text-decoration:none;color:var(--ink);overflow:hidden}
+.gangtile .ph{aspect-ratio:4/3;background:#000;overflow:hidden;position:relative}
+.gangtile img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05);transition:transform .3s}
+.gangtile:hover img{transform:scale(1.04)}
+.gangtile .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.85))}
+.gangtile .cap{padding:10px 12px 12px}
+.gangtile h3{font-size:17px}
+.gangtile .meta{font:500 13px/1.4 var(--mono);color:var(--muted);margin-top:4px}
+.gangtile.pending{display:flex;flex-direction:column;justify-content:center;min-height:100%}
+
+/* unit / photo cards */
+.card{display:flex;gap:12px;padding:10px;text-decoration:none;color:var(--ink);align-items:flex-start;min-width:0}
+.card:hover{background:linear-gradient(180deg,#22282B,#191D20)}
+.card .th{width:84px;height:84px;flex:none;background:#000;overflow:hidden;border:1px solid var(--line)}
+.card .th img{width:100%;height:100%;object-fit:cover}
+.card .th.none{display:grid;place-items:center;color:var(--muted);font:500 13px/1.2 var(--mono);text-align:center;padding:4px}
+.card .bd{min-width:0;flex:1}
+.card h3{font-size:17px;overflow-wrap:anywhere}
+.card .sub{font:500 13px/1.35 var(--body);color:var(--muted);margin-top:3px}
+.card .tags{margin-top:6px}
+.tag{display:inline-block;font:500 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;margin:0 4px 4px 0;border:1px solid var(--line2);color:var(--muted);background:var(--bg2);white-space:nowrap}
+.tag.brass{border-color:var(--brassd);color:var(--brass2)}
+.tag.warn{border-color:#7A5A1A;color:var(--amber)}
+.tag.red{border-color:#7a2b22;color:var(--red)}
+a.tag{text-decoration:none}
+a.tag:hover{color:#fff;border-color:var(--brass)}
+
+/* photo figure + credit */
+.photos{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}
+.pf{margin:0;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.pf a.img{display:block;background:#000;aspect-ratio:1/1;overflow:hidden}
+.pf a.img img{width:100%;height:100%;object-fit:contain;background:#000}
+.pf figcaption{padding:8px 10px 10px;font-size:14px;line-height:1.35;min-width:0}
+.pf .lbl{font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.pf .role{color:var(--muted);font-size:13px;margin-top:2px}
+.credit{font:500 13px/1.4 var(--mono);color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+.credit a{color:var(--brass2)}
+
+/* pending (hazard) */
+.pending{position:relative;background:var(--bg2);border:1px solid #6b5420;padding:12px 14px 12px 26px;margin:0}
+.pending::before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:repeating-linear-gradient(-45deg,var(--amber) 0 7px,#111 7px 14px)}
+.pending .pt{font:600 13px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.pending strong{display:block;font:600 16px/1.3 var(--head);letter-spacing:.06em;text-transform:uppercase;margin:6px 0 2px}
+.pending p{margin:0;color:var(--muted);font-size:14px}
+.pendgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+
+/* notice */
+.notice{border-left:4px solid var(--brass);background:var(--bg2);padding:12px 14px;margin:14px 0;color:var(--muted)}
+.notice strong{color:var(--ink)}
+
+/* filters */
+.filters{display:grid;gap:10px;grid-template-columns:1fr;padding:12px;margin:12px 0}
+@media (min-width:700px){.filters{grid-template-columns:2fr 1fr 1fr 1fr}}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font:500 13px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select{height:44px;background:var(--bg);border:1px solid var(--ctl);padding:0 10px;min-width:0;width:100%;border-radius:0}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--brass) 50%),linear-gradient(135deg,var(--brass) 50%,transparent 50%);background-position:calc(100% - 16px) 19px,calc(100% - 11px) 19px;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}
+.check{display:flex;align-items:center;gap:8px;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--brass)}
+.resbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;margin:4px 0 12px;font:500 13px/1.3 var(--mono);color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;background:var(--panel2);border:1px solid var(--ctl);color:var(--ink);font:600 14px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--brass);color:#fff}
+.btn.primary{background:var(--brass);color:#141414;border-color:var(--brass)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chip{min-height:44px;padding:0 12px;border:1px solid var(--ctl);background:var(--bg2);color:var(--muted);font:600 13px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.chip[aria-pressed="true"],.chip[aria-current="page"]{background:var(--brass);border-color:var(--brass);color:#141414}
+
+/* tabs */
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
+.tabs a{flex:none;padding:12px 14px;min-height:44px;color:var(--muted);text-decoration:none;font:600 14px/1.2 var(--head);letter-spacing:.1em;text-transform:uppercase;border-bottom:3px solid transparent}
+.tabs a[aria-current="page"]{color:var(--brass2);border-bottom-color:var(--brass)}
+
+/* detail */
+.dhead{display:grid;gap:16px}
+@media (min-width:900px){.dhead{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}}
+.mainph{background:#000;border:1px solid var(--line)}
+.mainph img{aspect-ratio:var(--ar,auto);width:min(100%,calc(70vh * var(--mw,1)));max-width:100%;height:auto;max-height:70vh;object-fit:contain;margin:0 auto}
+.mainph figcaption{padding:10px 12px;background:var(--panel);border-top:1px solid var(--line)}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:8px 2px;margin:0;list-style:none;scrollbar-width:thin}.strip li{flex:none}
+.strip a{display:block;flex:none;width:76px;height:76px;border:1px solid var(--line);background:#000}
+.strip a[aria-current="true"]{border-color:var(--brass);box-shadow:0 0 0 2px var(--brass)}
+.strip img{width:100%;height:100%;object-fit:cover}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0;font-size:15px}
+.kv dt{font:500 13px/1.9 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.opts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.opts li{background:var(--panel);border:1px solid var(--line);padding:10px 12px 10px 14px;border-left:3px solid var(--brassd)}
+.opts li.ph{border-left-color:var(--ok)}
+.opts .ot{font-weight:600}
+.opts .om{font:500 13px/1.4 var(--mono);color:var(--muted);margin-top:4px}
+.opts .on{font-size:14px;color:var(--muted);margin-top:4px}
+.ok{color:var(--ok)}
+.warn{color:var(--amber)}
+blockquote{margin:0;padding:10px 14px;border-left:3px solid var(--brass);background:var(--bg2);font-style:italic}
+blockquote footer{font:normal 500 13px/1.4 var(--mono);color:var(--muted);margin-top:4px}
+details.facts{margin:8px 0}
+details.facts summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 14px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--brass2)}
+.kit{padding:14px;margin:0 0 14px}
+.kit h3{font-size:19px;overflow-wrap:anywhere}
+.kit .src{font:500 13px/1.5 var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.viewer{display:grid;gap:16px}
+@media (min-width:900px){.viewer{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.viewer .stage{background:#000;border:1px solid var(--line);display:grid;place-items:center;min-height:240px}
+.viewer .stage img{max-height:78vh;width:auto;max-width:100%;height:auto;object-fit:contain}
+.pager{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+.update{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--tabh) + 14px);z-index:40;background:var(--panel2);border:1px solid var(--brass);padding:10px 12px;display:flex;gap:10px;align-items:center;max-width:calc(100vw - 20px)}
+.update[hidden]{display:none}
+.update button{min-height:40px;background:var(--brass);color:#141414;border:0;padding:0 12px;font-weight:700;cursor:pointer}
+footer.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font:500 13px/1.6 var(--mono);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.tag{white-space:normal;overflow-wrap:anywhere;line-height:1.25}
+.viewer .stage,.mainph{align-self:start}
+@media (max-width:899px){.mainph img{max-height:48vh;width:min(100%,calc(48vh * var(--mw,1)))}.viewer .stage img{max-height:60vh}}
+.dhead{grid-template-columns:minmax(0,1fr)}.dhead>*,.viewer>*{min-width:0}@media (min-width:900px){.dhead{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.ugrid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "body" "photo"}
+.uhead{grid-area:head;min-width:0}.uphoto{grid-area:photo;min-width:0}.ubody{grid-area:body;min-width:0}
+.ubody>h2:first-child{margin-top:8px}
+@media (min-width:900px){.ugrid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-areas:"head photo" "body photo";grid-template-rows:auto 1fr;column-gap:24px}.uphoto{position:sticky;top:calc(var(--toph) + 16px);align-self:start}}
+.stats-t{border-collapse:collapse;font:600 15px/1.2 var(--mono);min-width:100%}
+.stats-t th{font:500 13px/1 var(--mono);letter-spacing:.12em;color:var(--brass2);text-transform:uppercase;padding:8px 10px;border:1px solid var(--line);background:var(--bg2)}
+.stats-t td{padding:10px;border:1px solid var(--line);text-align:center;background:var(--panel)}
+
+/* ---------- merged-data additions ---------- */
+.edline{font:500 13px/1.5 var(--mono);letter-spacing:.04em;color:var(--muted);margin:0 0 14px;padding:6px 10px;border:1px solid var(--line);background:var(--bg2)}
+.edline strong{color:var(--brass2);font-weight:600}
+.edb{font:500 13px/1 var(--mono);letter-spacing:.08em;color:var(--muted);border:1px solid var(--line2);padding:3px 6px;text-transform:none;white-space:nowrap}
+.count{font:500 13px/1 var(--mono);color:var(--muted);letter-spacing:.04em}
+h3.grp{font-size:15px;letter-spacing:.14em;color:var(--brass);margin:22px 0 8px}
+.tag.ok{border-color:#3e6a35;color:var(--ok)}
+.tag.lk{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px}
+.chips.tight{gap:4px}
+.gangtile .nophoto{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px;color:var(--muted);font:500 13px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:repeating-linear-gradient(-45deg,#0d0f10 0 8px,#121517 8px 16px)}
+.nophotobox{border-left:4px solid var(--ctl);margin:12px 0}.nophotobox strong{display:block;font:600 15px/1.3 var(--head);letter-spacing:.08em;text-transform:uppercase}.nophotobox p{margin:4px 0 0;color:var(--muted)}
+.filters{grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}.filters .field.wide{grid-column:1/-1}.filters.one{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:1100px){.filters{grid-template-columns:2fr repeat(4,minmax(0,1fr))}.filters .field.wide{grid-column:auto}}
+.more{display:flex;justify-content:center;margin:18px 0}
+/* stat line: 12 characteristics stay legible on a phone (two rows of six) */
+.statline{display:grid;grid-template-columns:repeat(auto-fit,minmax(50px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:8px 0}
+.statline .sc{background:var(--panel);padding:8px 2px 9px;text-align:center;min-width:0}
+.statline .sc.wide{grid-column:1/-1;text-align:left;padding:8px 12px}
+.statline .sl{display:block;font:500 13px/1 var(--mono);letter-spacing:.1em;color:var(--brass2);text-transform:uppercase;margin-bottom:6px}
+.statline .sv{display:block;font:600 19px/1.1 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.statline .sc.wide .sv{font:600 15px/1.35 var(--body)}
+.uhead .summ{font-size:16px;color:var(--ink);max-width:62ch}
+.costv{font:600 18px/1 var(--mono);color:var(--brass2)}
+.ubody>h2.first{margin-top:8px}
+.flagbox,.edition-note,.stillbox{position:relative;margin:12px 0;padding:10px 14px;background:var(--bg2);border:1px solid #7A5A1A}
+.flagbox .pt,.edition-note .pt,.stillbox .pt{font:600 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+.flagbox ul{margin:6px 0 0;padding-left:18px;color:var(--ink);font-size:14px}.flagbox li{margin:2px 0}
+.edition-note{border-color:var(--line2);border-left:4px solid var(--brass)}.edition-note .pt{color:var(--brass2)}.edition-note p{margin:6px 0 0;font-size:14px;color:var(--muted)}.edition-note .src{font:500 13px/1.5 var(--mono)}
+.stillbox{border-style:dashed}.stillbox p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.pnote{font-size:14px;margin:6px 0}
+.rules{display:grid;gap:6px}
+.rule{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--brassd);padding:8px 12px}
+.rule strong,.rule summary{font:600 15px/1.3 var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.rule summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.rule p{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
+.wtools{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);margin:8px 0 10px}@media (min-width:700px){.wtools{grid-template-columns:repeat(2,minmax(0,320px))}}
+.wsec{margin:6px 0;border:1px solid var(--line);background:var(--panel)}
+.wsec>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:0 12px;font:600 14px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--brass2)}
+ul.wl{list-style:none;margin:0;padding:0}
+ul.wl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:7px 12px;border-top:1px solid var(--line)}
+ul.wl li[hidden]{display:none}
+ul.wl li.sub{padding-left:28px;color:var(--muted)}
+ul.wl .wn{min-width:0;overflow-wrap:anywhere}.wl .wc{font:600 13px/1.4 var(--mono);color:var(--brass2);white-space:nowrap}
+ul.wl .wr{grid-column:1/-1;font:500 13px/1.4 var(--mono);color:var(--muted)}
+.wtext{max-width:70ch}.restr{color:var(--amber)}
+details.srcs{margin:8px 0}details.srcs summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 14px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--brass2)}
+.wmini{margin:0 0 12px}
+/* tabs: fade cue on phones */
+.tabwrap{position:relative}
+.tabwrap::after{content:"›";position:absolute;right:0;top:0;bottom:1px;width:34px;display:grid;place-items:center;font:600 24px/1 var(--head);color:var(--brass2);background:linear-gradient(90deg,transparent,var(--bg) 70%);pointer-events:none}
+@media (min-width:760px){.tabwrap::after{display:none}}
+@media (max-width:759px){.tabwrap .tabs{padding-right:36px;scroll-padding-right:36px}}
+.tabs a{white-space:nowrap}
+/* pager + photo viewer */
+.viewer .stage .zoombtn{display:grid;place-items:center;width:100%;min-height:240px;background:#000;border:0;padding:0;cursor:zoom-in}
+.viewer .stage figcaption.hint{font:500 13px/1.4 var(--mono);color:var(--muted);padding:6px 10px;background:var(--panel);border-top:1px solid var(--line)}
+.pager{align-items:center;justify-content:space-between;gap:8px}
+.pager .btn{min-width:110px}.pager .btn.off{opacity:.35;cursor:default;border-style:dashed}.pager .pos{font:500 13px/1 var(--mono);color:var(--muted)}
+@media (max-width:899px){.pager{position:sticky;bottom:calc(var(--tabh) + env(safe-area-inset-bottom));z-index:20;background:rgba(11,12,13,.96);padding:8px 0;margin:10px 0 0;border-top:1px solid var(--line)}}
+@media (pointer:coarse){.kbd-hint{display:none}}
+.lightbox{position:fixed;inset:0;z-index:80;background:#000;display:flex;flex-direction:column}
+.lb-bar{display:flex;align-items:center;gap:10px;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top))}.lb-title{flex:1;min-width:0;font:500 13px/1.3 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.lb-x{width:48px;height:48px;background:var(--panel2);border:1px solid var(--ctl);color:var(--ink);font-size:20px;cursor:pointer}
+.lb-stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:none;background:#000}
+.lb-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform-origin:center;user-select:none;-webkit-user-drag:none;background:#fff}
+.lb-stage.zoomed{cursor:grab}
+.lb-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}.lb-hint{font:500 11px/1.3 var(--mono);color:var(--muted);text-align:center;flex:1}
+body.lb-open{overflow:hidden}
+@media (max-width:520px){.lb-hint{display:none}}
+.brokenimg{display:grid;place-items:center;min-height:84px;width:100%;height:100%;background:#0d0f10;color:var(--muted);font:500 13px/1.3 var(--mono);text-align:center;padding:6px;border:1px dashed var(--line2)}
+.viewer .stage.imgplate{background:#e9e6df}
+.lowres{display:inline-block}
+/* floating controls */
+.totop{position:fixed;right:12px;bottom:calc(var(--tabh) + 14px + env(safe-area-inset-bottom));z-index:35;min-height:44px;min-width:56px;padding:0 12px;background:var(--panel2);border:1px solid var(--brass);color:var(--brass2);font:600 14px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.totop[hidden]{display:none}
+@media (min-width:960px){.totop{bottom:20px}}
+.update{left:0;right:0;transform:none;bottom:var(--tabh);max-width:none;border-width:1px 0 0;padding:8px 12px;font-size:14px;z-index:45;padding-bottom:calc(8px + env(safe-area-inset-bottom));box-sizing:border-box}
+.update .later{background:transparent;color:var(--ink);border:1px solid var(--ctl);min-height:44px}.update button{min-height:44px}
+@media (min-width:960px){.update{left:240px;bottom:0}}
+body.has-update main{padding-bottom:calc(var(--tabh) + 100px)}
+.noscript{padding:14px;background:#2a1a00;color:#ffd98a;border-bottom:2px solid var(--amber);font:600 15px/1.4 var(--body)}
+.pending{margin:10px 0}
+/* tap targets (phones and touch screens) */
+@media (pointer:coarse),(max-width:760px){
+  .crumbs a,.credit a,.pf .src a,.opts a,.kit .src a,a.tag,.brand,.check label,.edition-note a,.foot a,.edline a{display:inline-flex;align-items:center;min-height:44px}
+  .opts .ot a,.opts .on a{display:inline-flex}
+  .crumbs{gap:0 10px}
+  .check label{padding:0 4px}
+  .credit{display:flex;flex-wrap:wrap;gap:0 8px;align-items:center}
+  p a,.lede a,.muted a,dd a{display:inline-block;padding:10px 0;margin:-10px 0}
+  .tag.lk{min-height:44px}
+  .check input{width:24px;height:24px}
+  .photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .pf figcaption{padding:6px 8px 8px;font-size:13px}.pf .role{display:none}
+}
+/* misc */
+h2 .count,h2 .edb{font-weight:500}
+main h2{flex-wrap:wrap}
+.tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.card{content-visibility:auto;contain-intrinsic-size:auto 108px}
+.uphoto{min-height:200px}
+
+.crumbs{align-items:center}
+
+.statline.st12{grid-template-columns:repeat(6,minmax(0,1fr))}@media (min-width:640px){.statline.st12{grid-template-columns:repeat(12,minmax(0,1fr))}}
+
+.statline.st8{grid-template-columns:repeat(4,minmax(0,1fr))}@media (min-width:640px){.statline.st8{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media (max-width:699px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .field.wide{grid-column:1/-1}.filters.one{grid-template-columns:minmax(0,1fr)}.filters .field:has(.check){grid-column:1/-1}}
+.noprof{font-style:italic}
+body.on-search .topsearch{display:none!important}
+.stattext{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:var(--panel);border:1px solid var(--line);margin:8px 0}
+.stattext .st{display:flex;align-items:baseline;gap:10px;background:var(--panel);padding:8px 10px;min-width:0;outline:1px solid var(--line);outline-offset:-.5px}
+@media (max-width:899px){.stattext .st:last-child:nth-child(odd){grid-column:1/-1}}
+.stattext dt{font:500 13px/1.2 var(--mono);letter-spacing:.1em;color:var(--brass2);text-transform:uppercase;flex:0 0 34px}
+.stattext dd{margin:0;font:600 15px/1.3 var(--body);color:var(--ink);overflow-wrap:anywhere}
+@media (min-width:900px){.stattext{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:899px){.pager{position:static}}
+/* Should-fix 1: on phones the floating 'Top' button sits in a reserved strip at the right edge, so it never covers card text. */
+@media (max-width:959px){.totop{top:calc(env(safe-area-inset-top) + (var(--toph) - 44px)/2);bottom:auto;right:62px;min-width:56px;padding:0 8px}}
+/* Should-fix 6: key/value links and kit title links are at least 44 px tall. */
+.kv a,.kit-title a,h2.kit a,h3.kit a{display:inline-flex;align-items:center;min-height:44px}
+/* Playtester N-7 (N4 leftovers): on fine pointers (desktop mouse) inline source/credit/edition links get a 24 px tap height (WCAG 2.2 AA minimum). */
+@media (pointer:fine) and (min-width:761px){
+  .crumbs a,.credit a,.pf .src a,.opts a,.kit .src a,a.tag,.edition-note a,.foot a,.edline a,.src a,.ot a{display:inline-flex;align-items:center;min-height:24px}
+  p a,.lede a,.muted a,dd a{display:inline-block;padding:4px 0;margin:-4px 0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar" role="banner">
+  <a class="brand" href="#/">
+    <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 11v26M18 17h12M15 25h18M19 33h10" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg>
+    <span class="brand-text"><span class="brand-1">Necromunda</span> <span class="brand-2">Companion</span><span class="sr"> home</span></span>
+  </a>
+  <form class="topsearch" role="search" aria-label="Site search" action="#/search" data-act="topsearch">
+    <label for="q-top" class="sr">Search fighters, wargear, kits and photos</label>
+    <input id="q-top" type="search" name="q" placeholder="Search fighters, wargear, kits…" autocomplete="off" enterkeyhint="search">
+    <button type="submit" class="iconbtn" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 6 6" stroke="currentColor" stroke-width="2.4"/></svg></button>
+  </form>
+  <a class="iconbtn only-phone" href="#/search" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 6 6" stroke="currentColor" stroke-width="2.4"/></svg></a>
+</header>
+<div class="shell">
+  <nav class="side" aria-label="Sections">
+    <ul id="sidenav"></ul>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<nav class="tabbar" aria-label="Main">
+  <ul id="tabnav"></ul>
+</nav>
+<div id="live" class="sr" aria-live="polite" aria-atomic="true"></div>
+<div id="update" class="update" role="status" aria-live="polite" hidden><span>A new version is ready.</span> <button type="button" data-act="reload">Update now</button> <button type="button" class="later" data-act="later">Later</button></div>
+<button type="button" id="totop" class="totop" data-act="totop" hidden aria-label="Back to top">↑ Top</button>
+<noscript><div class="noscript">This app needs JavaScript to show its data. Turn JavaScript on in your browser and reload.</div></noscript>
+<script>window.NCReady=function(){};(function(){
+function plain(){var s=document.createElement('script');s.src='data.js';s.async=false;
+s.onerror=function(){var m=document.getElementById('main');if(m)m.innerHTML='<h1>Data could not be loaded</h1><p>Reload the page. If this keeps happening, the offline copy may be incomplete.</p>';};
+document.head.appendChild(s);}
+if(location.protocol.indexOf('http')!==0||!window.DecompressionStream||!window.fetch){plain();return;}
+fetch('data.js.gz').then(function(r){if(!r.ok)throw 0;return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text();})
+.then(function(t){var s=document.createElement('script');s.text=t;document.head.appendChild(s);if(!window.NC)plain();})
+.catch(plain);})();</script>
+<script>/* Necromunda Companion: pure data helpers (no DOM). Shared by the app and by tests/unit.js under Node. */
+(function (root) {
+  'use strict';
+  // One set of labels, used everywhere. They follow the 2017-2023 books and Game DESIGN's data (docs/status.md).
+  const CATS = {
+    'gang': 'Gang fighters', 'beast': 'Exotic Beasts', 'brute': 'Brutes', 'vehicle': 'Vehicles', 'mount': 'Mounts', 'unclassified': 'Type pending',
+    'hired-gun': 'Hired Guns', 'bounty-hunter': 'Bounty Hunters', 'hanger-on': 'Hangers-on', 'house-agent': 'House Agents',
+    'named': 'Named characters', 'dramatis-personae': 'Dramatis Personae'
+  };
+  const CAT_ONE = {
+    'gang': 'Gang fighter', 'beast': 'Exotic Beast', 'brute': 'Brute', 'vehicle': 'Vehicle', 'mount': 'Mount', 'unclassified': 'Type pending',
+    'hired-gun': 'Hired Gun', 'bounty-hunter': 'Bounty Hunter', 'hanger-on': 'Hanger-on', 'house-agent': 'House Agent',
+    'named': 'Named character', 'dramatis-personae': 'Dramatis Persona'
+  };
+  const KINDS = { model: 'Miniature', group: 'Group shot', box: 'Box', parts: 'Parts / frames', art: 'Artwork', promo: 'Promo card' };
+  const KIT_CATS = { 'gang-kit': 'Gang kits', 'upgrades': 'Weapons & upgrades', 'starter': 'Starter sets', 'legacy': 'Legacy metal',
+    'hired-gun': 'Hired Gun kits', 'bounty-hunter': 'Bounty Hunter kits', 'hanger-on': 'Hanger-on kits', 'house-agent': 'House Agent kits', 'named-character': 'Named character kits' };
+  const PSEUDO = ['hired-guns', 'bounty-hunters'];
+
+  // Spelling: one display form, and search that finds every variant the sources use.
+  const SPELL = [[/Autoveyer/g, 'Autoveyor'], [/Hrystrar/g, 'Hystrar'], [/Psy-Syndica/g, 'Psi-Syndica'], [/Cyber[- ]Mastiff/g, 'Cyber-mastiff'], [/Master of Shadows/g, 'Master of Shadow'], [/see weapons\.json\/wargear\.json notes\.?/g, 'see the wargear notes.'], [/\b(\w+)\.json\b/g, 'the $1 list'], [/skill_rules/g, 'the skill rules'], [/(^|[.;]\s+|\s)Limit: (?=\d)/g, '$1Gang limit: '], [/off-worldcreatures/g, 'off-world creatures'], [/expertisein/g, 'expertise in'], [/tradeinxenos/g, 'trade in xenos'], [/manywonderful/g, 'many wonderful'], [/alsonot/g, 'also not'], [/featurein/g, 'feature in'], [/House toset/g, 'House to set'], [/thefightingpits/g, 'the fighting pits'], [/thevariousfelids/g, 'the various felids'], [/thebigcats/g, 'the big cats'], [/arerare/g, 'are rare'], [/meanfeat/g, 'mean feat'], [/sothey/g, 'so they'], [/HouseEscher/g, 'House Escher'], [/amating/g, 'a mating'], [/(?<!\.)\.\.(?!\.)/g, '.'], [/(\S) \.(?=\s|$)/g, '$1.'], [/\b(Escher|Van Saar|Orlock|Goliath|Delaque|Cawdor) Only\b/g, '$1 only'], [/(^|\s)_+(?=\S)/g, '$1'], [/\s_+(?=\s|$)/g, ''], [/(\S)_+(?=\s|$)/g, '$1']];
+  const sp = s => { s = String(s == null ? '' : s); for (const [a, b] of SPELL) s = s.replace(a, b); return s; };
+  const norm = s => String(s == null ? '' : s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/autoveyer/g, 'autoveyor').replace(/hrystrar/g, 'hystrar').replace(/psy[- ]?syndica/g, 'psi syndica').replace(/cyber[- ]?mastiff/g, 'cyber mastiff')
+    .replace(/master of shadows/g, 'master of shadow').replace(/felsurn/g, 'felsturn').replace(/[’'`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const tokens = q => norm(q).split(' ').filter(Boolean);
+
+  const tieOf = u => u.tiedTo || u.hireGang || null;
+  const isGeneral = u => !tieOf(u) && (!!u.general || PSEUDO.includes(u.gang));
+  // role used by the Role filter: first word(s) of Game DESIGN's/gallery type
+  const roleOf = u => { const r = (u.type || u.role || '').split(/[;(]/)[0].trim(); return r || ''; };
+
+  function model(NC) {
+    const gangs = {}, images = {}, kits = {}, units = {}, wargear = {};
+    NC.gangs.forEach(g => {
+      gangs[g.id] = g;
+      g.kits.forEach(k => { kits[g.id + '/' + k.id] = k; });
+      g.images.forEach(i => { images[i.id] = i; });
+    });
+    NC.units.forEach(u => { units[u.id] = u; });
+    NC.wargear.forEach(w => { wargear[w.id] = w; });
+    const dpIds = (NC.dramatis && NC.dramatis.ids) || [];
+    const used = {}; NC.units.forEach(u => u.wargear.forEach(w => { used[w] = (used[w] || 0) + 1; }));
+    const realGangs = NC.gangs.filter(g => !PSEUDO.includes(g.id));
+    return { gangs, images, kits, units, wargear, gangList: NC.gangs, realGangs, unitList: NC.units, wargearList: NC.wargear, dpIds, used,
+      dp: NC.dramatis || { ids: [] }, edition: NC.edition || {}, aliases: NC.searchAliases || {} };
+  }
+
+  const clip = (a, n) => { const seen = new Set(), out = []; for (const x of a) { if (x && !seen.has(x)) { seen.add(x); out.push(x); if (out.length >= n) break; } } return out; };
+  function buildIndex(M) {
+    const out = [];
+    M.unitList.forEach(u => {
+      const g = M.gangs[u.gang];
+      const text = [u.name, u.type, u.role, CAT_ONE[u.category], g && g.name, u.tieNote, u.wargear.map(w => M.wargear[w] ? M.wargear[w].name : w).join(' '),
+        u.buildOptions.map(b => b.text + ' ' + b.kitTitle).join(' '), u.quotes.map(q => q.text).join(' '),
+        clip((u.wargearList || []).map(w => w.name), 80).join(' '), (u.specialRules || []).map(r => r.name).join(' '), (u.skills || []).map(r => r.name).join(' '), ((M.aliases.units || {})[u.id] || []).join(' '), u.dp ? 'Dramatis Personae Dramatis Persona' : ''].join(' ');
+      out.push({ type: 'unit', id: u.id, gang: u.gang, title: sp(u.name), sub: [CAT_ONE[u.category], isGeneral(u) ? 'Any gang' : g && g.name].filter(Boolean).join(' · '),
+        href: '#/unit/' + u.id, thumb: u.images[0] ? (M.images[u.images[0]] || {}).thumb : null, t: norm(u.name), x: norm(text) });
+    });
+    M.gangList.forEach(g => {
+      out.push({ type: 'gang', id: g.id, gang: g.id, title: g.name, sub: 'Gang', href: '#/gang/' + g.id,
+        thumb: g.heroImage ? M.images[g.heroImage].thumb : null, t: norm(g.name), x: norm(g.name + ' ' + ((g.source || {}).title || '') + ' ' + ((M.aliases.gangs || {})[g.id] || []).join(' ')) });
+      g.kits.forEach(k => {
+        out.push({ type: 'kit', id: g.id + '/' + k.id, gang: g.id, title: sp(k.title), sub: 'Kit · ' + g.name, href: '#/gang/' + g.id + '/kit/' + k.id,
+          thumb: k.images[0] ? M.images[k.images[0]].thumb : null, t: norm(k.title), x: norm([k.title, k.boxName, k.facts, k.checklist.map(c => c.text).join(' ')].join(' ')) });
+      });
+      g.images.forEach(i => {
+        out.push({ type: 'photo', id: i.id, gang: g.id, title: sp(i.label), sub: [i.role, g.name].filter(Boolean).join(' · '), href: '#/photo/' + i.id,
+          thumb: i.thumb, t: norm(i.label), x: norm([i.label, i.role, i.loadout, i.note].join(' ')) });
+      });
+    });
+    M.wargearList.forEach(w => {
+      const n = M.used[w.id] || 0;
+      out.push({ type: 'wargear', id: w.id, gang: null, title: sp(w.name), sub: 'Wargear' + (w.cost != null ? ' · ' + w.cost + ' credits' : '') + ' · on ' + n + ' fighter' + (n === 1 ? '' : 's'), href: '#/wargear/' + w.id,
+        thumb: null, t: norm(w.name), x: norm([w.name].concat(w.aliases || []).join(' ')) });
+    });
+    return out;
+  }
+
+  const TYPE_RANK = { unit: 0, gang: 1, wargear: 2, kit: 3, photo: 4 };
+  // Words that name a kind of result: 'wargear' finds wargear, 'fighters' finds fighters, and so on.
+  const TYPE_WORDS = { wargear: 'wargear', weapon: 'wargear', weapons: 'wargear', fighter: 'unit', fighters: 'unit', unit: 'unit', units: 'unit', gang: 'gang', gangs: 'gang', kit: 'kit', kits: 'kit', photo: 'photo', photos: 'photo' };
+  function search(index, q, opts) {
+    opts = opts || {};
+    const ts = tokens(q);
+    if (!ts.length) return [];
+    const res = [];
+    for (const e of index) {
+      if (opts.type && e.type !== opts.type) continue;
+      if (opts.gang && e.gang !== opts.gang) continue;
+      let ok = true, score = 0;
+      for (const t of ts) {
+        const inTitle = e.t.indexOf(t);
+        const wordStart = inTitle === 0 || e.t[inTitle - 1] === ' ';
+        const wholeWord = inTitle >= 0 && wordStart && (inTitle + t.length === e.t.length || e.t[inTitle + t.length] === ' ');
+        if (inTitle >= 0) { score += wholeWord ? 10 : wordStart ? 6 : 3; continue; }
+        // A word that names a kind of result ('wargear', 'fighters') only counts when the query has another word too:
+        // on its own it would list every entry of that kind (N5).
+        if (TYPE_WORDS[t] === e.type && ts.length > 1) { score += 1; continue; }
+        if (e.x.indexOf(t) >= 0) { score += 1; continue; }
+        ok = false; break;
+      }
+      if (!ok) continue;
+      if (e.t === ts.join(' ')) score += 20;
+      else if ((' ' + e.t + ' ').includes(' ' + ts.join(' ') + ' ')) score += 4;
+      if (e.t === ts.join(' ')) score += 8; else if (ts.length && e.t.startsWith(ts[0] + ' ')) score += 4;
+      // A gang's own page ranks above entries that merely mention the gang.
+      if (e.type === 'gang' && e.t.replace(/^house /, '') === ts.join(' ')) score += 12;
+      res.push({ e, score });
+    }
+    res.sort((a, b) => b.score - a.score || TYPE_RANK[a.e.type] - TYPE_RANK[b.e.type] || a.e.title.localeCompare(b.e.title));
+    return res.map(r => r.e);
+  }
+
+  // Cached per-unit search text for the Fighters list.
+  const _ux = new WeakMap();
+  const unitText = u => { let x = _ux.get(u); if (x === undefined) { x = norm([u.name, u.type, u.role, CAT_ONE[u.category], u.tieNote, u.wargear.join(' '), u.buildOptions.map(b => b.text).join(' '),
+    clip((u.wargearList || []).map(w => w.name), 80).join(' '), (u.specialRules || []).map(r => r.name).join(' ')].join(' ')); _ux.set(u, x); } return x; };
+  function filterUnits(M, f) {
+    f = f || {};
+    const ts = tokens(f.q || '');
+    return M.unitList.filter(u => {
+      if (u.category === 'dramatis-personae' && f.cat !== 'dramatis-personae' && !f.dp) { /* DP-only entries are listed with everyone else too */ }
+      if (f.gang && u.gang !== f.gang && !(f.tied && tieOf(u) === f.gang)) return false;
+      if (f.cat && u.category !== f.cat) return false;
+      if (f.role && roleOf(u) !== f.role) return false;
+      if (f.wargear && !u.wargear.includes(f.wargear)) return false;
+      if (ts.length) { const x = unitText(u); if (!ts.every(t => x.includes(t))) return false; }
+      return true;
+    });
+  }
+
+  function filterPhotos(M, f) {
+    f = f || {};
+    const ts = tokens(f.q || '');
+    const all = [].concat.apply([], M.gangList.map(g => g.images));
+    return all.filter(i => {
+      if (f.gang && i.gang !== f.gang) return false;
+      if (f.kind && i.kind !== f.kind) return false;
+      if (f.wargear && !(i.wargear || []).includes(f.wargear)) return false;
+      if (f.certain && i.uncertain) return false;
+      if (ts.length) { const x = norm([i.label, i.role, i.loadout, i.note].join(' ')); if (!ts.every(t => x.includes(t))) return false; }
+      return true;
+    });
+  }
+
+  const unitsFor = (M, cat) => M.unitList.filter(u => u.category === cat);
+  const dpUnits = M => M.dpIds.map(id => M.units[id]).filter(Boolean);
+  function groupBy(list, key) {
+    const m = new Map();
+    list.forEach(x => { const k = typeof key === 'function' ? key(x) : x[key]; if (!m.has(k)) m.set(k, []); m.get(k).push(x); });
+    return m;
+  }
+  // Fields that Game DESIGN supplies; null/empty = pending.
+  const PENDING_FIELDS = [['summary', 'What they do'], ['profile', 'Profile'], ['wargearList', 'Full wargear list and costs'], ['skills', 'Skills'],
+    ['specialRules', 'Special rules'], ['cost', 'Recruitment cost'], ['background', 'Background']];
+  const isEmpty = v => v == null || (Array.isArray(v) && !v.length) || (typeof v === 'object' && !Array.isArray(v) && v.stats && !v.stats.length && !v.note);
+  const pendingOf = u => PENDING_FIELDS.filter(([k]) => isEmpty(u[k]));
+  // Wargear list rows: split the note into hiring group / list section / extra remarks (text only, nothing reworded).
+  function rowParts(w) {
+    const parts = (w.note || '').split(' · '); let hire = null;
+    if (/^cost when hired by /i.test(parts[0])) hire = parts.shift().replace(/^cost when hired by /i, '');
+    const section = parts.length ? parts.shift() : '';
+    return { hire, section, rest: parts, name: (w.name || '').replace(/^-\s+/, ''), sub: /^-\s+/.test(w.name || '') };
+  }
+  // Uncertainty flags: any note mentioning a flag or a mismatch Game DESIGN raised.
+  const FLAG_RX = /flagged uncertain|uncertain|differ|looks like a transcription|not fully matched|no matching armoury|no armoury profile|variable, petition/i;
+  const flagsOf = u => {
+    const out = []; const n = u.profile && u.profile.note; if (n) n.split(/(?<=\.)\s+/).forEach(s => { if (FLAG_RX.test(s)) out.push(s); });
+    if (u.cost && typeof u.cost === 'object' && u.cost.note && /uncertain|As printed/i.test(u.cost.note)) out.push('Cost: ' + u.cost.note);
+    return out;
+  };
+
+  const api = { CATS, CAT_ONE, KINDS, KIT_CATS, PSEUDO, norm, sp, tokens, model, buildIndex, search, filterUnits, filterPhotos, unitsFor, dpUnits, groupBy,
+    PENDING_FIELDS, pendingOf, tieOf, isGeneral, roleOf, rowParts, flagsOf };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.NCCore = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+/* Necromunda Companion: UI. Data is window.NC (built by tools/build.py from data/). */
+(function () {
+  'use strict';
+  if (!window.NC) { window.NCReady = function () { window.NCReady = null; start(); }; return; }
+  start();
+  function start() {
+  const C = window.NCCore, NC = window.NC, M = C.model(NC), ED = M.edition || {};
+  const INDEX = C.buildIndex(M);
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  // h(): HTML-escape, and show one spelling for the names the sources spell two ways (core.js SPELL).
+  const h = s => C.sp(String(s == null ? '' : s)).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const raw = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const main = $('#main');
+  const say = msg => { const l = $('#live'); l.textContent = ''; setTimeout(() => { l.textContent = msg; }, 30); };
+  const plural = (n, one, many) => n + ' ' + (n === 1 ? one : (many || one + 's'));
+  const gname = id => (M.gangs[id] ? M.gangs[id].name : id);
+  const HIRE_CATS = ['hired-gun', 'bounty-hunter', 'hanger-on', 'house-agent', 'dramatis-personae'];
+  const REAL = M.realGangs;
+  const ICON = {
+    home: '<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z" fill="none" stroke="currentColor" stroke-width="2.2"/>',
+    gangs: '<path d="M12 2 21 7v10l-9 5-9-5V7z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v10M8 10h8" stroke="currentColor" stroke-width="2.2"/>',
+    units: '<circle cx="12" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7" fill="none" stroke="currentColor" stroke-width="2.2"/>',
+    hire: '<path d="M4 20 20 4M14 4h6v6M4 14v6h6" fill="none" stroke="currentColor" stroke-width="2.2"/>',
+    wargear: '<circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6" stroke="currentColor" stroke-width="2.2"/>',
+    kit: '<path d="M3 7l9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
+    photos: '<rect x="3" y="5" width="18" height="14" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m3 16 5-5 4 4 3-3 6 6" fill="none" stroke="currentColor" stroke-width="2.2"/>'
+  };
+  const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICON[k]}</svg>`;
+  const safeDec = s => { try { return decodeURIComponent(s); } catch (e) { return null; } };
+
+  /* ---------- navigation ---------- */
+  const TABS = [['#/', 'Home', 'home', ['', 'about']], ['#/gangs', 'Gangs', 'gangs', ['gangs', 'gang']], ['#/units', 'Fighters', 'units', ['units', 'unit', 'wargear']],
+    ['#/hired-guns', 'For hire', 'hire', ['hired-guns', 'bounty-hunters', 'dramatis-personae']], ['#/photos', 'Photos', 'photos', ['photos', 'photo']]];
+  $('#tabnav').innerHTML = TABS.map(([href, label, ic]) => `<li><a href="${href}" data-sec="${ic}">${svg(ic)}<span>${label}</span></a></li>`).join('');
+  const SIDE = [['#/', 'Home'], ['#/search', 'Search'], ['', 'Gangs'], ['#/gangs', 'All gangs']]
+    .concat(REAL.map(g => ['#/gang/' + g.id, g.name, 'sub']))
+    .concat([['', 'Fighters'], ['#/units', 'Fighters & units'], ['#/units?cat=gang', 'Gang fighters', 'sub'], ['#/units?cat=beast', 'Exotic Beasts', 'sub'], ['#/units?cat=hanger-on', 'Hangers-on', 'sub'], ['#/wargear', 'Wargear'],
+      ['', 'For hire'], ['#/hired-guns', 'Hired Guns'], ['#/bounty-hunters', 'Bounty Hunters'], ['#/dramatis-personae', 'Dramatis Personae'],
+      ['', 'Archive'], ['#/photos', 'Photo archive'], ['#/about', 'Sources & edition']]);
+  $('#sidenav').innerHTML = SIDE.map(([href, label, cls]) => href ? `<li><a href="${href}"${cls ? ` class="${cls}"` : ''}>${h(label)}</a></li>` : `<li class="navhead" aria-hidden="true">${h(label)}</li>`).join('');
+
+  function parse() {
+    const rawh = location.hash.replace(/^#\/?/, '');
+    const [path, qs] = rawh.split('?');
+    const parts = path.split('/').filter(Boolean).map(safeDec);
+    const q = {}; try { new URLSearchParams(qs || '').forEach((v, k) => { q[k] = v; }); } catch (e) { /* ignore bad query */ }
+    return { parts, q, raw: '#/' + rawh, bad: parts.includes(null) };
+  }
+  function markNav(r) {
+    const sec = r.parts[0] || '';
+    $$('#tabnav a').forEach((a, i) => { if (TABS[i][3].includes(sec)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    const cur = location.hash || '#/';
+    let best = null;
+    $$('#sidenav a').forEach(a => { a.removeAttribute('aria-current'); const href = a.getAttribute('href'); if (cur === href || (href !== '#/' && cur.split('?')[0] === href)) best = best || a; });
+    if (!best) $$('#sidenav a').forEach(a => { const href = a.getAttribute('href'); if (!best && href !== '#/' && cur.startsWith(href.split('?')[0])) best = a; });
+    if (!best && (cur === '#/' || cur === '#' || cur === '')) best = $('#sidenav a[href="#/"]');
+    if (best) best.setAttribute('aria-current', 'page');
+  }
+
+  /* ---------- shared pieces ---------- */
+  const DEAD = /collecting-citadel-miniatures\.com|anrygame\.com/;
+  const ext = (url, label) => `<a href="${h(url)}" target="_blank" rel="noopener">${h(label || url)}</a>${DEAD.test(url) || /^http:\/\//.test(url) ? ' <span class="muted">(link may be out of date)</span>' : ''}`;
+  const srcPage = p => (p && !/\/workspace|saved copy|not read directly|dataset|editorial/i.test(p)) ? p : '';
+  function pending(title, text) {
+    return `<div class="pending" role="note"><span class="pt">Data pending</span><strong>${h(title)}</strong><p>${h(text || 'Not available yet.')}</p></div>`;
+  }
+  const a_ = l => `<a href="${h(l.url)}" target="_blank" rel="noopener">${h(l.site || l.url)}</a>`;
+  function credit(img, short) {
+    const c = img.credit || {}; const links = c.links || []; const ps = c.photoSource;
+    if (short) return `<div class="credit">${ps ? 'Photo source: ' + a_(ps.link) : links.length ? 'Source: see photo page' : 'Source not recorded'}</div>`;
+    return `<div class="credit">${ps ? 'Photo source: ' + a_(ps.link) : 'Source: ' + (links.map(a_).join(' · ') || 'not recorded')}<br>Kit: ${h(c.kit || '')}</div>`;
+  }
+  const imgTags = img => `${img.kind === 'promo' ? '<span class="tag warn">Promo card · build unconfirmed</span>' : ''}${img.lowres ? '<span class="tag">Low resolution</span>' : ''}${img.uncertain ? '<span class="tag warn">Identification uncertain</span>' : ''}`;
+  function photoFig(img) {
+    return `<figure class="pf"><a class="img" href="#/photo/${h(img.id)}" aria-label="Open photo: ${h(img.label)}"><img src="${h(img.thumb)}" alt="${h(img.label)}" loading="lazy" decoding="async" width="360" height="360"></a>
+      <figcaption><div class="lbl">${h(img.label)}</div>${img.role ? `<div class="role">${h(img.role)}</div>` : ''}${imgTags(img)}${credit(img, true)}</figcaption></figure>`;
+  }
+  const fmtCost = c => c == null ? '' : (typeof c === 'object' ? (c.credits != null ? c.credits + ' credits' : '') : c + ' credits');
+  const costShort = c => { const v = c == null ? null : (typeof c === 'object' ? c.credits : c); return v == null ? '' : v + ' cr'; };
+  const badgeOf = u => C.roleOf(u) || (u.type || '');
+  function where(u) {
+    const t = C.tieOf(u);
+    if (t && M.gangs[t]) return gname(t);
+    if (C.isGeneral(u)) return 'Any gang' + (!C.PSEUDO.includes(u.gang) && M.gangs[u.gang] && u.images.length ? ' · ' + M.gangs[u.gang].name.replace(/^House /, '') + ' kit' : '');
+    return gname(u.gang);
+  }
+  const same = (a, b) => C.norm(a) === C.norm(b);
+  // A summary that opens with 'Rules pending.' (the rules data's own label) is shown without it: the fighter's badge and box already say the rules are in the book but not in this app's data.
+  const summaryText = u => { let t = String(u.summary || '').replace(/^Rules pending\.\s*/, '');
+    if (u.reportedRules) t = t.split(/(?<=\.)\s+/).filter(x => !/^The Sprues & Brews review of the book says/.test(x)).join(' ');
+    return t; };
+  // SH7: rules-data role strings such as 'Named House Agent; law-abiding gangs; hire: delaque' are shown as readable labels.
+  const roleLabel = r => {
+    if (!r || !/;|\bhire:/.test(r)) return r;
+    return String(r).split(';').map(x => x.trim()).filter(Boolean).map(x => {
+      const m = /^hire:\s*(.+)$/i.exec(x);
+      if (m) { const gs = m[1].split(',').map(g => g.trim()).filter(Boolean).map(g => (M.gangs[g] || {}).name || g);
+        return 'hired by ' + (gs.length > 1 ? gs.slice(0, -1).join(', ') + ' and ' + gs[gs.length - 1] : gs[0]); }
+      return x;
+    }).join(' · ');
+  };
+  function unitCard(u) {
+    const im = u.images[0] && M.images[u.images[0]];
+    const badge = badgeOf(u);
+    const tags = [];
+    if (badge) tags.push(`<span class="tag">${h(badge)}</span>`);
+    const cs = costShort(u.cost); if (cs) tags.push(`<span class="tag brass">${h(cs)}</span>`);
+    if (u.tieNote && !same(u.tieNote, u.type) && !same(u.tieNote, badge) && tags.length < 3) tags.push(`<span class="tag brass">${h(u.tieNote)}</span>`);
+    if (u.n26Only) tags.push('<span class="tag warn">2026 only · rules pending</span>');
+    else if (u.rulesPending) tags.push(`<span class="tag warn">Rules in ${h(u.rulesPending)}; not in this app's data</span>`);
+    else if (C.flagsOf(u).length) tags.push('<span class="tag warn">Data flag</span>');
+    return `<a class="card panel" href="#/unit/${h(u.id)}">${im ? `<span class="th"><img src="${h(im.thumb)}" alt="" loading="lazy" decoding="async" width="84" height="84"></span>` : '<span class="th none">No photo yet</span>'}
+      <span class="bd"><h3>${h(u.name)}</h3><span class="sub">${h(C.CAT_ONE[u.category])} · ${h(where(u))}</span><span class="tags">${tags.join('')}</span></span></a>`;
+  }
+  const edLine = () => `<p class="edline"><strong>${h(ED.line || 'Rules data: Necromunda 2017 edition (N18), books to Oct 2023')}</strong> · 2026 rules not included · <a href="#/about">Details</a></p>`;
+  const foot = () => `<footer class="foot"><span id="offline-cue" class="tag">Checking offline status…</span> ${h(ED.short || 'Rules edition: Necromunda 2017–2023')}. Unofficial fan-made companion, not endorsed by Games Workshop. Photos are credited to their sources on every card. Build ${h(NC.build)}.</footer>`;
+  // Page titles are unique: a fighter whose name is shared with another fighter gets its gang, and wargear/photo pages say what they are.
+  const dupUnitNames = (() => { const c = new Map(); M.unitList.forEach(u => c.set(C.norm(u.name), (c.get(C.norm(u.name)) || 0) + 1)); return c; })();
+  const unitTitle = u => { const g = M.gangs[u.gang]; const clash = dupUnitNames.get(C.norm(u.name)) > 1 || M.wargearList.some(w => C.norm(w.name) === C.norm(u.name));
+    return clash && g ? `${u.name} (${g.name})` : u.name; };
+  const photoDupLabel = im => { const same = M.gangList.flatMap(g => g.images).filter(x => C.sp(x.label) === C.sp(im.label));
+    if (same.length < 2) return '';
+    const gangs = new Set(same.map(x => x.gang)); if (gangs.size > 1) return ' (' + gname(im.gang) + ')';
+    const k = im.kit && M.kits[im.gang + '/' + im.kit]; return k ? ' (' + k.title + ')' : ''; };
+  function render(html, title, focus, noEd) {
+    main.innerHTML = (noEd ? '' : edLine()) + html + foot();
+    document.title = C.sp((title ? title + ' · ' : '') + 'Necromunda Companion');
+    if (focus !== false) { const t = main.querySelector('h1'); if (t) { t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } }
+    offlineCue();
+  }
+  const paras = (t, keep) => { const a = String(t || '').split(/\n{2,}/).filter(Boolean); const f = x => x.map(p => `<p>${h(p)}</p>`).join(''); return keep && a.length > keep ? f(a.slice(0, keep)) + `<details class="facts"><summary>Edition and range notes</summary>${f(a.slice(keep))}</details>` : f(a); };
+  function srcList(list, label) {
+    list = (list || []).filter(x => x && x.type !== 'verified-gallery' && x.title);
+    if (!list.length) return '';
+    return `<details class="srcs"><summary>${h(label || 'Sources')} (${list.length})</summary><ul class="opts">${list.map(x => `<li><div class="ot">${x.url ? ext(x.url, x.title) : h(x.title)}</div><div class="om">${h([x.type, srcPage(x.page) ? 'p. ' + srcPage(x.page) : ''].filter(Boolean).join(' · '))}</div></li>`).join('')}</ul></details>`;
+  }
+  // Cost notes carry the source's footnote markers (* ** *** ****) run together on one line; show one footnote per line.
+  const costNoteLines = t => { const ls = String(t || '').split(/\s+(?=\*{1,4}\s)/).map(x => x.trim()).filter(Boolean).map((x, i) => i === 0 && !/^\*/.test(x) && /\s\*{2,}\s/.test(t) ? '* ' + x : x);
+    const mk = ls.filter(x => /^\*{1,}\s/.test(x)); if (mk.length < 2 || !/^\*/.test(ls[0])) return ls;
+    return ls.map((x, i) => x.replace(/^\*{1,}\s+/, `Note ${i + 1}: `)); };
+  // A bare 'Exclusive' has no gang in the source (printed 'E' with no footnote).
+  const backTop = () => { const b = $('#totop'); if (b) b.hidden = window.scrollY < 700; };
+
+  /* ---------- home / gangs ---------- */
+  const nPhotos = M.gangList.reduce((a, g) => a + g.images.length, 0);
+  const cnt = cat => M.unitList.filter(u => u.category === cat).length;
+  const dpList = C.dpUnits(M);
+  function home() {
+    const hg = M.unitList.filter(u => u.category === 'hired-gun').length, bh = cnt('bounty-hunter');
+    const withPhotos = REAL.filter(g => g.images.length).length;
+    render(`<section class="hero panel"><p class="kicker">Underhive field reference</p><h1>Necromunda Companion</h1>
+      <p class="lede">Every gang, fighter, hired gun and wargear profile in one place, with photos of the miniatures where they have been checked. Made to use at the table, offline.</p>
+      <form class="bigsearch" role="search" aria-label="Quick search" data-act="bigsearch"><label for="q-home" class="sr">Search</label><input id="q-home" type="search" name="q" placeholder="Try “harpoon launcher”, “Road Captain”, “web gauntlet”…" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button></form>
+      <div class="stats"><div class="stat"><b>${REAL.length}</b><span>Gangs</span></div><div class="stat"><b>${M.unitList.length}</b><span>Fighter entries</span></div><div class="stat"><b>${M.wargearList.length}</b><span>Wargear entries</span></div><div class="stat"><b>${nPhotos}</b><span>Credited photos</span></div></div></section>
+      <div class="notice"><strong>${h(ED.short || 'Rules edition: Necromunda 2017–2023')}.</strong> ${h(ED.detail || '')} ${h(ED.n26 || '')}</div>
+      <h2>Gangs</h2><p class="muted">${plural(withPhotos, 'gang')} ${withPhotos === 1 ? 'has' : 'have'} checked photos so far. The others show “No verified photos yet”, with their fighters and rules.</p>${gangGroups()}
+      <h2>For hire</h2><div class="grid cards">
+        <a class="card panel" href="#/hired-guns"><span class="bd"><h3>Hired Guns</h3><span class="sub">${plural(hg, 'entry', 'entries')}, grouped by the house each is tied to</span></span></a>
+        <a class="card panel" href="#/bounty-hunters"><span class="bd"><h3>Bounty Hunters</h3><span class="sub">${plural(bh, 'entry', 'entries')}, named and generic</span></span></a>
+        <a class="card panel" href="#/dramatis-personae"><span class="bd"><h3>Dramatis Personae</h3><span class="sub">${plural(dpList.length, 'named character')}</span></span></a>
+        <a class="card panel" href="#/wargear"><span class="bd"><h3>Wargear</h3><span class="sub">${plural(M.wargearList.length, 'entry', 'entries')} with traits and costs</span></span></a>
+        <a class="card panel" href="#/photos"><span class="bd"><h3>Photo archive</h3><span class="sub">${nPhotos} photos, each with its label and source</span></span></a></div>`, '', false);
+  }
+  function gangTile(g) {
+    const hero = g.heroImage && M.images[g.heroImage];
+    const nu = M.unitList.filter(u => u.gang === g.id).length;
+    return `<a class="gangtile panel" href="#/gang/${h(g.id)}"><div class="ph">${hero ? `<img src="${h(hero.thumb)}" alt="" loading="lazy" decoding="async" width="360" height="270">` : '<span class="nophoto">No verified photos yet</span>'}</div>
+      <div class="cap"><h3>${h(g.name)}</h3><div class="meta">${plural(nu, 'fighter entry', 'fighter entries')}${g.images.length ? ' · ' + plural(g.kits.length, 'kit') + ' · ' + plural(g.images.length, 'photo') : ''}</div></div></a>`;
+  }
+  function gangGroups(hl = 'h3') {
+    const houses = REAL.filter(g => /^House /.test(g.name)), others = REAL.filter(g => !/^House /.test(g.name));
+    return `<${hl} class="grp">House gangs</${hl}><div class="grid tiles">${houses.map(gangTile).join('')}</div><${hl} class="grp">Other gangs</${hl}><div class="grid tiles">${others.map(gangTile).join('')}</div>`;
+  }
+  function gangs() {
+    render(`<p class="kicker">Gangs</p><h1>Gangs</h1><p class="lede">${plural(REAL.length, 'gang')}. Each page lists the gang's fighters, the hired guns tied to it, and its kits and photos where verified photos exist.</p>${gangGroups('h2')}
+      <h2>Open to many gangs</h2><div class="grid cards"><a class="card panel" href="#/hired-guns"><span class="bd"><h3>Hired Guns</h3><span class="sub">Hangers-on, Brutes, Hive Scum and House Agents any suitable gang can hire</span></span></a>
+      <a class="card panel" href="#/bounty-hunters"><span class="bd"><h3>Bounty Hunters</h3><span class="sub">Generic and named bounty hunters</span></span></a></div>`, 'Gangs');
+  }
+  const ROLE_RANK = ['Leader', 'Champion', 'Ganger', 'Specialist', 'Juve', 'Prospect', 'Crew'];
+  const roleRank = u => { const i = ROLE_RANK.indexOf(C.roleOf(u)); return i < 0 ? 99 : i; };
+  const byRole = (a, b) => roleRank(a) - roleRank(b) || a.name.localeCompare(b.name);
+  const GTABS = [['fighters', 'Fighters'], ['hire', 'Hired guns & agents'], ['kits', 'Kits & photos'], ['sources', 'Notes & sources']];
+  function gangData(g) {
+    const us = M.unitList.filter(u => u.gang === g.id);
+    const own = us.filter(u => !HIRE_CATS.includes(u.category));
+    const hire = M.unitList.filter(u => HIRE_CATS.includes(u.category) && (u.gang === g.id || C.tieOf(u) === g.id) && !(C.PSEUDO.includes(u.gang) && C.tieOf(u) !== g.id));
+    return { us, own, hire };
+  }
+  function gangTabBody(g, tab) {
+    const { own, hire } = gangData(g);
+    if (tab === 'fighters') {
+      let b = `<h2>Overview</h2>${g.overview ? paras(g.overview, 2) : pending('House overview', 'No overview for ' + g.name + ' yet.')}`;
+      b += (g.appEditionNotes || []).map(n => `<div class="edition-note" role="note"><span class="pt">Edition note · ${h(n.label)}</span><p>${h(n.text)}</p>${n.sources && n.sources.length ? `<p class="src">${n.sources.map(x => x.url ? ext(x.url, x.title) : h(x.title)).join(' · ')}</p>` : ''}</div>`).join('');
+      if (!g.images.length) b += `<div class="nophotobox panel pad"><strong>No verified photos yet</strong><p>No photos of ${h(g.name)} miniatures have been checked and added.${own.length ? ' Fighters, profiles and rules below come from the rules data.' : ' No fighter entries are listed for this gang yet.'}</p></div>`;
+      const by = C.groupBy(own.slice().sort(byRole), 'category');
+      by.forEach((list, cat) => { b += `<h2>${h(C.CATS[cat])} <span class="count">${list.length}</span></h2><div class="grid cards">${list.map(unitCard).join('')}</div>`; });
+      if (!own.length) b += '<p class="muted">No fighter entries yet.</p>';
+      return b;
+    }
+    if (tab === 'hire') {
+      const secs = [['hired-gun', 'Hired guns'], ['bounty-hunter', 'Bounty hunters'], ['house-agent', 'House agents'], ['hanger-on', 'Hangers-on'], ['dramatis-personae', 'Dramatis Personae']];
+      let b = `<h2>Hired guns & agents for ${h(g.name)} <span class="count">${hire.length}</span></h2><p class="muted">Hired guns, bounty hunters, house agents, hangers-on and named characters tied to this house, or sold in its range. Others any gang can hire are under <a href="#/hired-guns">Hired Guns</a> and <a href="#/bounty-hunters">Bounty Hunters</a>.</p>`;
+      if (!hire.length) b += `<p class="panel pad">None tied to ${h(g.name)}.</p>`;
+      secs.forEach(([cat, label]) => { const l = hire.filter(u => u.category === cat); if (l.length) b += `<h3 class="grp">${label} (${l.length})</h3><div class="grid cards">${l.map(unitCard).join('')}</div>`; });
+      return b;
+    }
+    if (tab === 'kits') {
+      if (!g.kits.length) return `<h2>Kits & photos</h2><div class="nophotobox panel pad"><strong>No verified photos yet</strong><p>No kits or photos for ${h(g.name)} have been checked and added.</p></div>`;
+      const secs = C.groupBy(g.kits, 'section');
+      return g.sections.map(s => { const ks = secs.get(s.id) || []; return ks.length ? `<h2>${h(s.title)}</h2>${ks.map(k => kitBlock(g, k, true)).join('')}` : ''; }).join('');
+    }
+    return `<h2>Coverage notes</h2>${(g.notes || []).length ? g.notes.map(n => `<div class="panel pad kit"><h3>${h(n.title)}</h3><p>${h(n.text)}</p>${n.url ? `<div class="src">Source: ${ext(n.url)}</div>` : ''}</div>`).join('') : '<p class="muted">No extra notes.</p>'}
+      <h2>Where this data comes from</h2><dl class="kv"><dt>Rules data</dt><dd>${h(ED.label || '2017–2023 rules')}</dd><dt>Photos</dt><dd>${g.images.length ? g.images.length + ', of which ' + g.images.filter(i => i.uncertain).length + ' carry an identification caveat; each is credited to its source' : 'No verified photos yet'}</dd><dt>Kits</dt><dd>${g.kits.length}</dd></dl>
+      ${srcList(g.sources, 'Rules and background sources')}`;
+  }
+  function gang(id, tab, q) {
+    const g = M.gangs[id]; if (!g) return notFound();
+    if (C.PSEUDO.includes(id)) { location.replace(id === 'hired-guns' ? '#/hired-guns' : '#/bounty-hunters'); return; }
+    tab = GTABS.some(t => t[0] === tab) ? tab : 'fighters';
+    const { us, hire, own } = gangData(g);
+    const T = GTABS.map(([k, l]) => [k, k === 'fighters' ? `Fighters (${own.length})` : k === 'hire' ? `Hired guns & agents (${hire.length})` : k === 'kits' ? `Kits & photos (${g.kits.length})` : l]);
+    const tname = GTABS.find(t => t[0] === tab)[1];
+    // switching tabs on the page that is already shown: swap the panel only (no jump to top, hero stays)
+    const cur = $('[data-gang]', main);
+    if (cur && cur.dataset.gang === id) {
+      $('#gtab').innerHTML = gangTabBody(g, tab);
+      $$('.tabs a', main).forEach(a => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+      document.title = C.sp(`${tname} · ${g.name} · Necromunda Companion`); centerTab(); return;
+    }
+    const hero = g.heroImage && M.images[g.heroImage];
+    render(`<div data-gang="${h(id)}"><nav class="crumbs" aria-label="Breadcrumb"><a href="#/gangs">Gangs</a><span aria-hidden="true">/</span><span>${h(g.name)}</span></nav>
+      <div class="dhead"><div><p class="kicker">Gang</p><h1>${h(g.name)}</h1><p class="lede">${plural(own.length + hire.length, 'fighter entry', 'fighter entries')}${g.images.length ? ' · ' + plural(g.kits.length, 'kit') + ' · ' + plural(g.images.length, 'photo') : ' · No verified photos yet'}</p></div>
+      ${hero ? `<figure class="mainph" style="margin:0"><img src="${h(hero.file)}" alt="${h(hero.label)}" width="${hero.width}" height="${hero.height}" style="--ar:${hero.width}/${hero.height};--mw:${(hero.width / hero.height).toFixed(4)}"><figcaption><div class="lbl">${h(hero.label)}</div>${imgTags(hero)}${credit(hero, true)}</figcaption></figure>` : ''}</div>
+      <div class="tabwrap"><nav class="tabs" aria-label="${h(g.name)} sections">${T.map(([k, l]) => `<a href="#/gang/${h(id)}?tab=${k}" data-tab="${k}"${k === tab ? ' aria-current="page"' : ''}>${h(l)}</a>`).join('')}</nav></div><div id="gtab">${gangTabBody(g, tab)}</div></div>`, tname + ' · ' + g.name, !q.keepfocus);
+    document.title = C.sp(`${tname} · ${g.name} · Necromunda Companion`); centerTab();
+  }
+  function centerTab() { const a = $('.tabs a[aria-current]', main); if (a && a.scrollIntoView) { const t = a.parentElement; t.scrollLeft = Math.max(0, a.offsetLeft - (t.clientWidth - a.offsetWidth) / 2); } }
+  function kitBlock(g, k, link) {
+    const ims = k.images.map(i => M.images[i]).filter(Boolean);
+    return `<section class="kit panel" id="kit-${h(k.id)}" aria-labelledby="kh-${h(k.id)}"><p class="kicker">${h(C.KIT_CATS[k.category] || 'Kit')}</p>
+      <h3 class="kit-title" id="kh-${h(k.id)}">${link ? `<a href="#/gang/${h(g.id)}/kit/${h(k.id)}">${h(k.title)}</a>` : h(k.title)}</h3>
+      <details class="facts"${link ? '' : ' open'}><summary>Kit facts</summary><p>${h(k.facts)}</p></details>
+      ${ims.length ? `<div class="photos" style="margin:10px 0 12px">${ims.map(i => photoFig(i)).join('')}</div>` : ''}
+      ${k.checklist.length ? `<ul class="opts" aria-label="Contents and build options">${k.checklist.map(c => `<li class="${c.photographed ? 'ph' : ''}"><div class="ot">${h(c.text)}</div><div class="om">${c.photographed ? '<span class="ok">Photographed</span>' : 'Not photographed separately'}</div>${c.note ? `<div class="on">${h(c.note)}</div>` : ''}</li>`).join('')}</ul>` : ''}
+      ${k.links.length ? `<div class="src" style="margin-top:10px">Sources: ${k.links.map(l => `${ext(l.url, l.label)} (${h(l.site)})`).join(' · ')}</div>` : ''}</section>`;
+  }
+  function kitPage(gid, kid) {
+    const g = M.gangs[gid], k = g && M.kits[gid + '/' + kid]; if (!k) return notFound();
+    const us = M.unitList.filter(u => u.buildOptions.some(b => b.kit === kid) && u.gang === gid);
+    render(`<nav class="crumbs" aria-label="Breadcrumb"><a href="#/gangs">Gangs</a><span aria-hidden="true">/</span><a href="#/gang/${h(gid)}?tab=kits">${h(g.name)}</a><span aria-hidden="true">/</span><span>Kit</span></nav>
+      <p class="kicker">Kit</p><h1>${h(k.boxName && k.boxName !== 'see caption' ? k.boxName : k.title)}</h1><p class="lede">${h(k.title)}</p>
+      ${kitBlock(g, k, false).replace('<h3', '<h2 class="sr"').replace('</h3>', '</h2>')}
+      ${us.length ? `<h2>Fighters built from this kit</h2><div class="grid cards">${us.map(unitCard).join('')}</div>` : ''}`, k.title);
+  }
+
+  /* ---------- fighters list ---------- */
+  const PAGE = 60;
+  const limits = {};
+  const wgByName = new Map(M.wargearList.map(w => [C.norm(w.name), w]));
+  const roleCounts = (() => { const m = new Map(); M.unitList.forEach(u => { const r = C.roleOf(u); if (r) m.set(r, (m.get(r) || 0) + 1); }); return [...m].filter(([, n]) => n >= 2).sort((a, b) => { const ra = ROLE_RANK.indexOf(a[0]), rb = ROLE_RANK.indexOf(b[0]); return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb) || a[0].localeCompare(b[0]); }); })();
+  const cleanUnitFilter = q => {
+    const f = { q: q.q || '', gang: q.gang || '', cat: q.cat || '', role: q.role || '', wargear: q.wargear || '' };
+    const bad = [];
+    if (f.gang && !M.gangs[f.gang]) { bad.push('gang'); f.gang = ''; }
+    if (f.cat && !C.CATS[f.cat]) { bad.push('type'); f.cat = ''; }
+    if (f.role && !roleCounts.some(r => r[0] === f.role)) { bad.push('role'); f.role = ''; }
+    if (f.wargear && !M.wargear[f.wargear]) { bad.push('wargear'); f.wargear = ''; }
+    f.bad = bad; return f;
+  };
+  function unitsView(q) {
+    const f = cleanUnitFilter(q);
+    const cats = [...new Set(M.unitList.map(u => u.category))];
+    const wgName = f.wargear ? M.wargear[f.wargear].name : '';
+    render(`<p class="kicker">Fighters & units</p><h1>Fighters</h1><p class="lede">Every fighter entry: profile, wargear options, rules and photos. Filter by gang, kind, role or wargear.</p>
+      <form class="filters panel" data-act="ufilter" role="search" aria-label="Filter fighters">
+        <div class="field wide"><label for="f-q">Search</label><input id="f-q" name="q" type="search" value="${h(f.q)}" placeholder="Name, role or weapon" autocomplete="off"></div>
+        <div class="field"><label for="f-gang">Gang</label><select id="f-gang" name="gang"><option value="">All gangs</option>${M.gangList.map(g => `<option value="${h(g.id)}"${g.id === f.gang ? ' selected' : ''}>${h(C.PSEUDO.includes(g.id) ? g.name + ' (any gang)' : g.name)}${M.unitList.some(u => u.gang === g.id) ? '' : ' (no fighters listed yet)'}</option>`).join('')}</select></div>
+        <div class="field"><label for="f-cat">Kind</label><select id="f-cat" name="cat"><option value="">All kinds</option>${cats.map(c => `<option value="${h(c)}"${c === f.cat ? ' selected' : ''}>${h(C.CATS[c])}</option>`).join('')}</select></div>
+        <div class="field"><label for="f-role">Role</label><select id="f-role" name="role"><option value="">Any role</option>${roleCounts.map(([r, n]) => `<option value="${h(r)}"${r === f.role ? ' selected' : ''}>${h(r)} (${n})</option>`).join('')}</select></div>
+        <div class="field"><label for="f-wg">Wargear</label><input id="f-wg" type="search" list="wg-list" value="${raw(wgName)}" placeholder="Type a weapon…" autocomplete="off" data-wg><input type="hidden" name="wargear" value="${h(f.wargear)}"><datalist id="wg-list">${M.wargearList.slice().sort((a, b) => a.name.localeCompare(b.name)).map(w => `<option value="${raw(w.name)}"></option>`).join('')}</datalist></div>
+      </form>
+      <div class="resbar"><span id="u-count" role="status"></span><button type="button" class="btn" data-act="uclear">Clear filters</button></div>${f.bad.length ? `<p class="notice">Ignored an unknown ${h(f.bad.join(', '))} filter in the link.</p>` : ''}<div id="u-wg"></div>
+      <div id="u-res"></div>`, 'Fighters', !q.keepfocus);
+    if (f.bad.length) setQuery('#/units', f);
+    drawUnits(f, false);
+  }
+  const key = () => location.hash.split('?')[0];
+  function drawUnits(f, announce, more) {
+    const res = C.filterUnits(M, f);
+    const k = key(); if (more) limits[k] = (limits[k] || PAGE) + PAGE; else if (!more && announce) limits[k] = PAGE;
+    const lim = limits[k] || PAGE;
+    $('#u-count').textContent = plural(res.length, 'fighter entry', 'fighter entries') + (f.gang || f.cat || f.role || f.wargear || f.q ? ' match' : '');
+    $('#u-wg').innerHTML = f.wargear ? wargearMini(f.wargear) : '';
+    const shown = res.slice(0, lim);
+    const by = C.groupBy(shown, 'gang');
+    $('#u-res').innerHTML = res.length ? [...by].map(([g, list]) => `<h2>${h(gname(g))} <span class="count">${f.gang || by.size === 1 ? res.filter(u => u.gang === g).length : list.length}</span></h2><div class="grid cards">${list.map(unitCard).join('')}</div>`).join('') +
+      (res.length > lim ? `<div class="more"><button type="button" class="btn primary" data-act="umore">Show ${Math.min(PAGE, res.length - lim)} more (${res.length - lim} left)</button></div>` : '') : `<div class="empty panel">No fighter matches these filters.</div>`;
+    if (announce) say($('#u-count').textContent);
+  }
+  function readUnitForm() {
+    const fm = $('form[data-act=ufilter]'); const d = new FormData(fm);
+    return { q: d.get('q') || '', gang: d.get('gang') || '', cat: d.get('cat') || '', role: d.get('role') || '', wargear: d.get('wargear') || '' };
+  }
+  function setQuery(base, f) {
+    const p = new URLSearchParams(); Object.entries(f).forEach(([k, v]) => { if (v && k !== 'bad') p.set(k, v === true ? '1' : v); });
+    const s = p.toString(); history.replaceState({ nc: 1 }, '', base + (s ? '?' + s : '')); curKey = location.hash; markNav(parse());
+  }
+  function wargearMini(id) {
+    const w = M.wargear[id]; if (!w) return '';
+    return `<section class="panel pad wmini" aria-label="${h(w.name)}"><p class="kicker">Wargear filter</p><h2 style="margin:4px 0 6px">${h(w.name)}</h2><p class="muted">${[w.cost != null ? w.cost + ' credits' : '', w.rarity || ''].filter(Boolean).join(' · ') || 'No cost listed'} · <a href="#/wargear/${h(w.id)}">Profile and traits</a></p></section>`;
+  }
+
+  /* ---------- fighter page ---------- */
+  // N-a: profiles with text values ('variable (rolled randomly)', as on Chaos Spawn) use an even two-column label/value list instead of a grid with full-width rows.
+  const texty = stats => stats.filter(x => String(x.value).length > 8).length >= 2;
+  const statText = (stats, caption) => `<dl class="stattext" aria-label="${h(caption)}">${stats.map(x => `<div class="st"><dt>${h(x.label)}</dt><dd>${h(x.value)}</dd></div>`).join('')}</dl>`;
+  const statLine = (stats, caption) => texty(stats) ? statText(stats, caption) : `<div class="statline${(n => n === 12 ? ' st12' : n === 8 ? ' st8' : '')(stats.filter(x => String(x.value).length <= 8).length)}" role="group" aria-label="${h(caption)}">${stats.map(x => `<div class="sc${String(x.value).length > 8 ? ' wide' : ''}"><span class="sl">${h(x.label)}</span><span class="sv">${h(x.value)}</span></div>`).join('')}</div>`;
+  const namedList = (list, open) => `<div class="rules">${list.map(x => {
+    const t = x.text || ''; if (!t) return `<div class="rule"><strong>${h(x.name)}</strong></div>`;
+    if (t.length < 150) return `<div class="rule"><strong>${h(x.name)}</strong><p>${h(t)}</p></div>`;
+    return `<details class="rule"${open ? ' open' : ''}><summary>${h(x.name)}</summary><p>${h(t).replace(/ • /g, '</p><p>• ')}</p></details>`; }).join('')}</div>`;
+  function wargearRows(u, hire) {
+    const rows = u.wargearList.map(w => ({ w, r: C.rowParts(w) })).filter(x => !x.r.hire || x.r.hire === hire);
+    const secs = C.groupBy(rows, x => x.r.section || 'Other');
+    const big = rows.length > 40;
+    return [...secs].map(([s, l], i) => `<details class="wsec"${big && i > 0 ? '' : ' open'}><summary>${h(s)} <span class="count">${l.length}</span></summary><ul class="wl">${l.map(x => rowHTML(x.w, x.r)).join('')}</ul></details>`).join('');
+  }
+  function rowHTML(w, r) {
+    const wid = w.wargear && M.wargear[w.wargear] ? w.wargear : null;
+    return `<li class="${r.sub || /\(upgrade\/ammo for /.test(r.name) ? 'sub' : ''}" data-t="${raw(C.norm(r.name))}"><span class="wn">${wid ? `<a href="#/wargear/${h(wid)}">${h(r.name)}</a>` : h(r.name)}</span><span class="wc">${w.cost != null ? h(w.cost) + ' cr' : ''}</span>${r.rest.length ? `<span class="wr">${r.rest.map(h).join(' · ')}</span>` : ''}</li>`;
+  }
+  // A hangers-on's 'Equipment' rule states its arming; if every wargear row only repeats that text as carried kit, the list adds nothing and is not shown.
+  const armingRepeated = u => {
+    const rows = u.wargearList || []; if (!rows.length) return false;
+    const eq = (u.specialRules || []).filter(r => /^(Equipment|Starting equipment)$/.test(r.name)).map(r => C.norm(r.text)).join(' ');
+    if (!eq) return false;
+    return rows.every(r => /carried \(fixed equipment\)/.test(r.note || '') && C.norm(r.name.replace(/\s*\([^)]*\)/g, '')).split(/,? or |, /).every(part => eq.includes(part.trim())));
+  };
+  function wargearBlock(u) {
+    const hires = [...new Set(u.wargearList.map(C.rowParts).map(r => r.hire).filter(Boolean))];
+    const n = u.wargearList.length;
+    return `<h2>Wargear <span class="count">${n}</span> <span class="edb">2017–2023 rules</span></h2>
+      <div class="wtools">${hires.length ? `<div class="field"><label for="w-hire">Cost when hired by</label><select id="w-hire" data-act="whire">${hires.map(x => `<option>${h(x)}</option>`).join('')}</select></div>` : ''}${n > 12 ? `<div class="field"><label for="w-find">Find in this list</label><input id="w-find" type="search" data-act="wfind" placeholder="e.g. plasma" autocomplete="off"></div>` : ''}</div>
+      <div id="wlist" data-uid="${h(u.id)}">${wargearRows(u, hires[0] || null)}</div><p class="muted" id="w-none" hidden>Nothing in this list matches.</p>`;
+  }
+  function unit(id, q) {
+    const u = M.units[id]; if (!u) return notFound();
+    const ims = u.images.map(i => M.images[i]).filter(Boolean);
+    const sel = Math.min(Math.max(0, parseInt(q.img || '0', 10) || 0), Math.max(0, ims.length - 1));
+    const im = ims[sel];
+    const kitsUsed = [...new Set(u.buildOptions.map(b => b.kit).concat(u.kitsAdd || []))].map(k => M.kits[u.gang + '/' + k]).filter(Boolean);
+    const tie = C.tieOf(u);
+    const hub = { 'hired-gun': ['#/hired-guns', 'Hired Guns'], 'bounty-hunter': ['#/bounty-hunters', 'Bounty Hunters'], 'dramatis-personae': ['#/dramatis-personae', 'Dramatis Personae'] }[u.category] || ['#/units', 'Fighters'];
+    const crumbGang = C.isGeneral(u) && C.PSEUDO.includes(u.gang) ? '' : `<span aria-hidden="true">/</span><a href="#/gang/${h(tie || u.gang)}">${h(gname(tie || u.gang))}</a>`;
+    const flags = C.flagsOf(u);
+    const noteRest = ((u.profile && u.profile.note) || '').split(/(?<=\.)\s+/).filter(x => x && !/^2017.2023 edition rules\.?$/.test(x) && !flags.includes(x) && !(u.summary && C.norm(u.summary).includes(C.norm(x)))).join(' ');
+    const pend = C.pendingOf(u).filter(([k]) => k !== 'summary' || true);
+    const tsrc = u.typeSource;
+    const unitSources = (u.sources || []).concat(tsrc && tsrc.kind === 'external' ? tsrc.sources : []);
+    render(`<nav class="crumbs" aria-label="Breadcrumb"><a href="${hub[0]}">${hub[1]}</a>${crumbGang}</nav>
+      <div class="ugrid"><div class="uhead">
+        <p class="kicker">${h(C.CAT_ONE[u.category])}${u.dp ? ' · Dramatis Persona' : ''}</p><h1>${h(u.name)}</h1>
+        <dl class="kv"><dt>Gang</dt><dd>${tie && M.gangs[tie] ? `<a href="#/gang/${h(tie)}">${h(gname(tie))}</a>${u.tieNote && !same(u.tieNote, u.type) ? ` <span class="tag brass">${h(u.tieNote)}</span>` : ''}` : (C.isGeneral(u) ? 'Any gang' + (M.gangs[u.gang] && !C.PSEUDO.includes(u.gang) ? ` <span class="tag">${h(M.gangs[u.gang].name)} kit</span>` : '') : `<a href="#/gang/${h(u.gang)}">${h(gname(u.gang))}</a>`)}</dd>
+          ${u.type ? `<dt>Type</dt><dd>${h(u.type)}</dd>` : ''}${u.role && !same(u.role, u.type) && !/^pending\b/i.test(u.role) ? `<dt>Role</dt><dd>${h(roleLabel(u.role))}</dd>` : ''}
+          ${u.cost != null && fmtCost(u.cost) ? `<dt>Cost</dt><dd><b class="costv">${h(fmtCost(u.cost))}</b></dd>` : ''}
+          ${kitsUsed.length ? `<dt>Kits</dt><dd>${kitsUsed.map(k => `<a href="#/gang/${h(u.gang)}/kit/${h(k.id)}">${h(k.boxName && k.boxName !== 'see caption' ? k.boxName : k.title)}</a>`).join(', ')}</dd>` : ''}</dl>
+        ${u.summary ? `<p class="summ">${h(summaryText(u))}</p>` : ''}
+      </div>
+      <div class="uphoto">${im ? `<figure class="mainph" style="margin:0"><a href="#/photo/${h(im.id)}" aria-label="Open full photo: ${h(im.label)}"><img src="${h(im.file)}" alt="${h(im.label)}" width="${im.width}" height="${im.height}" style="--ar:${im.width}/${im.height};--mw:${(im.width / im.height).toFixed(4)}"></a>
+        <figcaption><div class="lbl">${h(im.label)}</div>${im.role ? `<div class="muted">${h(im.role)}</div>` : ''}${im.loadout ? `<div>${h(im.loadout)}</div>` : ''}${im.note ? `<div class="muted">${h(im.note)}</div>` : ''}${imgTags(im)}${credit(im)}</figcaption></figure>
+        ${ims.length > 1 ? `<ul class="strip" aria-label="Photos of ${h(u.name)}">${ims.map((x, i) => `<li><a href="#/unit/${h(u.id)}?img=${i}" aria-label="Photo ${i + 1} of ${ims.length}: ${h(x.label)}"${i === sel ? ' aria-current="true"' : ''}><img src="${h(x.thumb)}" alt="" width="76" height="76" loading="lazy"></a></li>`).join('')}</ul>` : ''}`
+        : `<div class="nophotobox panel pad"><strong>No verified photo yet</strong><p>No checked photo of this fighter has been added.</p></div>`}</div>
+      <div class="ubody">
+        ${u.profile && u.profile.stats && u.profile.stats.length ? `<h2 class="first">Profile <span class="edb">2017–2023 rules</span></h2>${statLine(u.profile.stats, u.name + ' profile')}` : ''}
+        ${flags.length ? `<div class="flagbox" role="note"><span class="pt">Data flag</span><ul>${flags.map(x => `<li>${h(x)}</li>`).join('')}</ul></div>` : ''}
+        ${noteRest ? `<p class="muted pnote">${h(noteRest)}</p>` : ''}
+        ${u.n26Only ? `<div class="pending" role="note"><span class="pt">2026 only · rules pending</span><strong>No 2017–2023 rules for this fighter type</strong><p>This fighter type exists in the 2026 edition. The 2017–2023 rules data has no entry for it, and 2026 numbers are not included.</p></div>` : ''}
+        ${u.rulesPending ? `<div class="pending" role="note"><span class="pt">Rules in ${h(u.rulesPending)}; not in this app's data</span><strong>No profile in this app's data yet</strong><p>This fighter type is from ${h(u.rulesPending)}, a 2017-edition book, not a 2026-only type. The rules are published in that book; this app's data does not include them yet.</p></div>` : ''}
+        ${u.reportedRules ? `<div class="edition-note" role="note"><span class="pt">${h(u.reportedRules.label)}</span><p>${h(u.reportedRules.text)}</p>${u.reportedRules.sources && u.reportedRules.sources.length ? `<p class="src">${u.reportedRules.sources.map(x => x.url ? ext(x.url, x.title) : h(x.title)).join(' · ')}</p>` : ''}</div>` : ''}
+        ${(u.editionNotes || []).map(n => `<div class="edition-note" role="note"><span class="pt">Edition note · ${h(n.label)}</span><p>${h(n.text)}</p>${n.sources && n.sources.length ? `<p class="src">${n.sources.map(s => s.url ? ext(s.url, s.title) : h(s.title)).join(' · ')}</p>` : ''}</div>`).join('')}
+      </div></div>
+      ${u.specialRules && u.specialRules.length ? `<h2>Special rules <span class="count">${u.specialRules.length}</span> <span class="edb">2017–2023 rules</span></h2>${namedList(u.specialRules)}` : ''}
+      ${u.skills && u.skills.length ? `<h2>Skills <span class="count">${u.skills.length}</span></h2>${namedList(u.skills)}` : ''}
+      ${u.wargearList && u.wargearList.length && !armingRepeated(u) ? wargearBlock(u) : ''}
+      ${u.background ? `<h2>Background</h2>${paras(u.background)}` : ''}
+      ${u.quotes.length ? `<h2>From the kit text</h2>${u.quotes.map(x => `<blockquote>${h(x.text)}<footer>${h((M.kits[u.gang + '/' + x.kit] || {}).title || '')}</footer></blockquote>`).join('')}` : ''}
+      ${u.buildOptions.length ? `<h2>Build options in the kit</h2><p class="muted">Kit contents as listed on the product. A green bar means a separate photo of that option exists.</p>
+      <ul class="opts">${u.buildOptions.map(b => `<li class="${b.photographed ? 'ph' : ''}"><div class="ot">${h(b.text)}</div><div class="om">${h(b.kitTitle)} · ${b.photographed ? '<span class="ok">Photographed</span>' : 'Not photographed separately'}${b.filterable === false ? ' · <span class="warn">not official text, not used for filters</span>' : ''}</div>${b.note ? `<div class="on">${h(b.note)}</div>` : ''}</li>`).join('')}</ul>` : ''}
+      ${u.wargear.length ? `<h2>Wargear tags <span class="count">${u.wargear.length}</span></h2><div class="chips tight">${u.wargear.map(w => `<a class="tag brass lk" href="#/wargear/${h(w)}">${h(M.wargear[w] ? M.wargear[w].name : w)}</a>`).join('')}</div>` : ''}
+      ${pend.length ? `<div class="stillbox" role="note"><span class="pt">Still to come</span><p>${pend.map(p => h(p[1].toLowerCase())).join(', ')}. ${h(u.n26Only ? 'These are not available for 2026-only fighter types.' : u.rulesPending ? `These are not in this app's data yet; the rules are published in ${u.rulesPending}.` : 'The rules data does not include these for this entry yet.')}</p></div>` : ''}
+      <h2>Sources</h2><dl class="kv"><dt>Type</dt><dd>${!u.type ? '—' : tsrc ? ({ gallery: 'From the kit text', 'game-design': 'From the 2017–2023 rules data', external: 'Cited below' }[tsrc.kind]) : 'From the kit text'}</dd><dt>Rules</dt><dd>${h(ED.label || '2017–2023 rules')}</dd></dl>${srcList(unitSources)}`, unitTitle(u), !q.keepfocus);
+  }
+
+  /* ---------- wargear ---------- */
+  const WPAGE = 60;
+  function wargearIndex(q) {
+    const f = { q: q.q || '', cat: WG_CATS.some(c => c[0] === q.cat) ? q.cat : '', cost: COST_BANDS.some(c => c[0] === q.cost) ? q.cost : '' };
+    render(`<p class="kicker">Reference</p><h1>Wargear</h1><p class="lede">${M.wargearList.length} entries (${M.wargearList.filter(w => (w.profile || []).length).length} with a weapon profile) from the ${h(ED.label || '2017–2023 rules')}: weapons, armour and gear, with traits, costs, availability and the fighters who can take each.</p>
+      <form class="filters panel one" data-act="wfilter" role="search" aria-label="Filter wargear"><div class="field wide"><label for="wg-q">Search wargear</label><input id="wg-q" name="q" type="search" value="${h(f.q)}" placeholder="Name or trait, e.g. plasma, Rending" autocomplete="off"></div><div class="field"><label for="wg-cat">Category</label><select id="wg-cat" name="cat" data-act="wsel"><option value="">All categories</option>${WG_CATS.map(c => `<option value="${c[0]}"${c[0] === f.cat ? ' selected' : ''}>${h(c[1])}</option>`).join('')}</select></div><div class="field"><label for="wg-cost">Cost</label><select id="wg-cost" name="cost" data-act="wsel"><option value="">${COST_BANDS[0][1]}</option>${COST_BANDS.slice(1).map(c => `<option value="${c[0]}"${c[0] === f.cost ? ' selected' : ''}>${h(c[1])}</option>`).join('')}</select></div></form>
+      <div class="resbar"><span id="wg-count" role="status"></span></div><div id="wg-res"></div>`, 'Wargear', !q.keepfocus);
+    drawWargear(f, false);
+  }
+  const wgText = new Map(M.wargearList.map(w => [w.id, C.norm([w.name].concat(w.aliases || [], (w.traits || []).map(t => t.name)).join(' '))]));
+  // Wargear index filters (N-d). Categories come from the equipment-list section names on the fighter pages.
+  const readWargearForm = () => { const fm = $('form[data-act=wfilter]'); if (!fm) return { q: '' }; const g = n => (fm.querySelector(`[name=${n}]`) || {}).value || ''; return { q: g('q'), cat: g('cat'), cost: g('cost') }; };
+  const WG_CATS = [['weapons', 'Weapons', /weapons?$|weapon attachments|augmetic|hand held/i], ['grenades', 'Grenades', /grenades/i], ['armour', 'Armour', /armour/i],
+    ['equipment', 'Equipment and gear', /equipment|accessor/i], ['vehicles', 'Vehicles and vehicle upgrades', /vehicle/i], ['beasts', 'Exotic beasts', /exotic beast/i]];
+  const wgCat = (() => { const m = new Map();
+    M.unitList.forEach(u => (u.wargearList || []).forEach(r => { if (!r.wargear) return; const sec = String(r.note || '').split(' · ')[0].trim();
+      const c = WG_CATS.find(x => x[2].test(sec)); if (c && !m.has(r.wargear)) m.set(r.wargear, c[0]); }));
+    return m; })();
+  const COST_BANDS = [['', 'Any cost'], ['0-19', 'Under 20 credits'], ['20-49', '20–49 credits'], ['50-99', '50–99 credits'], ['100+', '100 credits or more'], ['none', 'No cost listed']];
+  const inBand = (c, b) => b === 'none' ? c == null : c != null && (b === '0-19' ? c < 20 : b === '20-49' ? c >= 20 && c < 50 : b === '50-99' ? c >= 50 && c < 100 : b === '100+' ? c >= 100 : true);
+  function drawWargear(f, announce, more) {
+    const ts = C.tokens(f.q || '');
+    const res = M.wargearList.filter(w => ts.every(t => wgText.get(w.id).includes(t)) && (!f.cat || wgCat.get(w.id) === f.cat) && (!f.cost || inBand(w.cost, f.cost))).sort((a, b) => C.sp(a.name).localeCompare(C.sp(b.name)));
+    const k = key(); if (more) limits[k] = (limits[k] || WPAGE) + WPAGE; else if (announce) limits[k] = WPAGE;
+    const lim = limits[k] || WPAGE;
+    $('#wg-count').textContent = plural(res.length, 'wargear entry', 'wargear entries') + ((f.q || f.cat || f.cost) ? ' match' : '');
+    $('#wg-res').innerHTML = res.length ? `<h2 class="sr">Wargear results</h2><div class="grid cards">${res.slice(0, lim).map(w => `<a class="card panel" href="#/wargear/${h(w.id)}"><span class="bd"><h3>${h(w.name)}</h3><span class="sub">${[w.cost != null ? w.cost + ' credits' : '', w.rarity || ''].filter(Boolean).join(' · ') || 'No cost listed'}</span><span class="tags">${w.profile && w.profile.length ? '<span class="tag">Profile</span>' : ''}${(w.traits || []).some(t => /flagged uncertain/.test(t.name)) ? '<span class="tag warn">Data flag</span>' : ''}</span></span></a>`).join('')}</div>` +
+      (res.length > lim ? `<div class="more"><button type="button" class="btn primary" data-act="wmore">Show ${Math.min(WPAGE, res.length - lim)} more (${res.length - lim} left)</button></div>` : '') : '<div class="empty panel">No wargear matches.</div>';
+    if (announce) say($('#wg-count').textContent);
+  }
+  function wargearPage(id) {
+    const w = M.wargear[id];
+    if (!w) return notFound();
+    const tr = w.traits || [];
+    const text = tr.filter(t => t.name === 'Rules text'), restr = tr.filter(t => t.name === 'Restriction'), cnote = tr.filter(t => t.name === 'Cost note');
+    const notes = tr.filter(t => /^Data note/.test(t.name)), opts = tr.filter(t => /^Option: /.test(t.name));
+    const kw = tr.filter(t => !text.includes(t) && !restr.includes(t) && !cnote.includes(t) && !notes.includes(t) && !opts.includes(t));
+    const users = M.unitList.filter(u => u.wargear.includes(id));
+    const flagged = notes.filter(n => /flagged uncertain/i.test(n.name) || /uncertain|no armoury profile/i.test(n.text || ''));
+    render(`<nav class="crumbs" aria-label="Breadcrumb"><a href="#/wargear">Wargear</a></nav><p class="kicker">Wargear <span class="edb">2017–2023 rules</span></p><h1>${h(w.name)}</h1>
+      <dl class="kv">${w.cost != null ? `<dt>Cost</dt><dd><b class="costv">${h(w.cost)} credits</b></dd>` : ''}${w.rarity ? `<dt>Availability</dt><dd>${h(w.rarity)}</dd>` : ''}${(w.aliases || []).length ? `<dt>Also called</dt><dd>${w.aliases.map(h).join(', ')}</dd>` : ''}</dl>
+      ${(w.profile || []).map(p => `<h2>${h(p.name || 'Profile')}</h2>${statLine(p.stats || [], (p.name || w.name) + ' profile')}`).join('')}
+      ${flagged.length ? `<div class="flagbox" role="note"><span class="pt">Data flag</span><ul>${flagged.map(n => `<li>${h(n.text)}</li>`).join('')}</ul></div>` : ''}
+      ${text.map(t => `<div class="wtext">${paras(t.text)}</div>`).join('')}
+      ${restr.map(t => `<p class="restr"><strong>Restriction:</strong> ${h(t.text)}</p>`).join('')}${cnote.map(t => `<ul class="cnotes">${costNoteLines(t.text).map(x => `<li>${h(x)}</li>`).join('')}</ul>`).join('')}
+      ${kw.length ? `<h2>Traits</h2>${namedList(kw)}` : ''}
+      ${opts.length ? `<h2>Options</h2><ul class="wl">${opts.map(o => `<li><span class="wn">${h(o.name.replace(/^Option: /, ''))}</span><span class="wc">${o.text && /^\+?\d+$/.test(o.text.trim()) ? h(o.text.trim().replace(/^\+?/, '+')) + ' cr' : ''}</span>${o.text && !/^\+?\d+$/.test(o.text.trim()) ? `<span class="wr">${h(o.text)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+      ${notes.filter(n => !flagged.includes(n)).map(n => `<p class="muted">${h(n.text)}</p>`).join('')}
+      ${!(w.profile || []).length && !tr.length ? `<p class="muted noprof">Profile not yet listed for ${h(w.name)}.</p>` : ''}
+      <h2>Fighters who can take it <span class="count">${users.length}</span></h2>${users.length ? `<div class="chips tight">${users.slice(0, 40).map(u => `<a class="tag lk" href="#/unit/${h(u.id)}">${h(u.name)}</a>`).join('')}</div>${users.length > 40 ? `<p><a href="#/units?wargear=${h(id)}">See all ${users.length} in the fighters list</a></p>` : `<p><a href="#/units?wargear=${h(id)}">Open as a fighters filter</a></p>`}` : '<p class="muted">No fighter entry lists this item.</p>'}
+      ${srcList(w.sources)}`, `Wargear · ${w.name}`);
+  }
+
+  /* ---------- for hire ---------- */
+  const SEGS = [['#/hired-guns', 'Hired Guns', 'hired-gun'], ['#/bounty-hunters', 'Bounty Hunters', 'bounty-hunter'], ['#/dramatis-personae', 'Dramatis Personae', 'dp']];
+  function segNav(cur) { return `<nav class="chips" aria-label="For hire sections">${SEGS.map(([href, l], i) => `<a class="chip" href="${href}"${i === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`; }
+  function groupedHire(list) {
+    const groups = new Map();
+    const put = (k, u) => { if (!groups.has(k)) groups.set(k, []); groups.get(k).push(u); };
+    list.forEach(u => { const t = C.tieOf(u); put(t && M.gangs[t] ? 't:' + t : C.isGeneral(u) ? 'a' : 'g:' + u.gang, u); });
+    const order = k => k === 'a' ? 0 : k.startsWith('t:') ? 1 + REAL.findIndex(g => g.id === k.slice(2)) : 100 + REAL.findIndex(g => g.id === k.slice(2));
+    return [...groups].sort((a, b) => order(a[0]) - order(b[0])).map(([k, l]) => {
+      const head = k === 'a' ? 'Open to any gang' : k.startsWith('t:') ? 'Tied to ' + gname(k.slice(2)) : 'Listed with ' + gname(k.slice(2)) + ' (no tie stated)';
+      return `<h2>${h(head)} <span class="count">${l.length}</span></h2><div class="grid cards">${l.sort((a, b) => a.name.localeCompare(b.name)).map(unitCard).join('')}</div>`;
+    }).join('');
+  }
+  function hireView(cat, title, intro, extra) {
+    const list = C.unitsFor(M, cat);
+    render(`<p class="kicker">For hire</p><h1>${h(title)} <span class="count">${list.length}</span></h1><p class="lede">${h(intro)}</p>${segNav(cat === 'hired-gun' ? 0 : 1)}${extra || ''}
+      ${list.length ? groupedHire(list) : pending(title, 'No entries yet.')}`, title);
+  }
+  function dramatis() {
+    const e = dpList;
+    render(`<p class="kicker">For hire</p><h1>Dramatis Personae <span class="count">${e.length}</span></h1>
+      <p class="lede">Named characters with their own rules, taken from the rules data and from the Dramatis Personae list published by Games Workshop.</p>${segNav(2)}
+      ${NC.dramatis.source ? `<p class="muted">Games Workshop list: ${ext(NC.dramatis.source.url, NC.dramatis.source.title)}</p>` : ''}
+      ${(NC.dramatis.missing || []).length ? `<div class="edition-note" role="note"><span class="pt">Also on the Games Workshop list</span><p>${NC.dramatis.missing.length} more Dramatis Personae are named on that list but have no rules in the data in this app, so they have no entry here: ${h(NC.dramatis.missing.join(', '))}.</p></div>` : ''}
+      ${e.length ? groupedHire(e) : pending('Dramatis Personae', 'No entries yet. Games Workshop publishes a Dramatis Personae list (Necromunda\'s Most Wanted); this section fills as that data is added.')}`, 'Dramatis Personae');
+  }
+
+  /* ---------- photos ---------- */
+  const PHPAGE = 48;
+  function photosView(q) {
+    const f = { q: q.q || '', gang: M.gangs[q.gang] ? q.gang : '', kind: C.KINDS[q.kind] ? q.kind : '', certain: q.certain === '1' };
+    render(`<p class="kicker">Archive</p><h1>Photo archive</h1><p class="lede">Every checked photo, with its label, what it shows and where it came from. Gangs without photos are not listed here.</p>
+      <form class="filters panel" data-act="pfilter" role="search" aria-label="Filter photos">
+        <div class="field wide"><label for="p-q">Search captions</label><input id="p-q" name="q" type="search" value="${h(f.q)}" placeholder="e.g. hammer, Neotek" autocomplete="off"></div>
+        <div class="field"><label for="p-gang">Gang</label><select id="p-gang" name="gang"><option value="">All gangs</option>${M.gangList.filter(g => g.images.length).map(g => `<option value="${h(g.id)}"${g.id === f.gang ? ' selected' : ''}>${h(g.name)}</option>`).join('')}</select></div>
+        <div class="field"><label for="p-kind">Shows</label><select id="p-kind" name="kind"><option value="">Everything</option>${Object.entries(C.KINDS).map(([k, l]) => `<option value="${k}"${k === f.kind ? ' selected' : ''}>${h(l)}</option>`).join('')}</select></div>
+        <div class="field"><span class="check"><input id="p-cert" name="certain" type="checkbox" value="1"${f.certain ? ' checked' : ''}><label for="p-cert" style="letter-spacing:.06em">Hide uncertain IDs</label></span></div>
+      </form><div class="resbar"><span id="p-count" role="status"></span><button type="button" class="btn" data-act="pclear">Clear filters</button></div><div id="p-res"></div>`, 'Photo archive', !q.keepfocus);
+    drawPhotos(f, false);
+  }
+  function drawPhotos(f, announce, more) {
+    const res = C.filterPhotos(M, f);
+    const k = key(); if (more) limits[k] = (limits[k] || PHPAGE) + PHPAGE; else if (announce) limits[k] = PHPAGE;
+    const lim = limits[k] || PHPAGE;
+    $('#p-count').textContent = plural(res.length, 'photo');
+    $('#p-res').innerHTML = res.length ? `<div class="photos">${res.slice(0, lim).map(i => photoFig(i)).join('')}</div>` + (res.length > lim ? `<div class="more"><button type="button" class="btn primary" data-act="pmore">Show ${Math.min(PHPAGE, res.length - lim)} more (${res.length - lim} left)</button></div>` : '') : '<div class="empty panel">No photo matches.</div>';
+    if (announce) say($('#p-count').textContent);
+  }
+  function readPhotoForm() {
+    const d = new FormData($('form[data-act=pfilter]'));
+    return { q: d.get('q') || '', gang: d.get('gang') || '', kind: d.get('kind') || '', certain: d.get('certain') === '1' };
+  }
+  const allImages = [].concat.apply([], M.gangList.map(g => g.images));
+  function photo(id) {
+    const im = M.images[id]; if (!im) return notFound();
+    const k = M.kits[im.gang + '/' + im.kit];
+    const seq = M.gangs[im.gang].images.map(x => x.id); const i = seq.indexOf(im.id);
+    const prev = seq[i - 1], next = seq[i + 1];
+    const us = M.unitList.filter(u => u.images.includes(im.id));
+    const c = im.credit || {};
+    const big = im.large || { file: im.file, width: im.width, height: im.height };
+    render(`<nav class="crumbs" aria-label="Breadcrumb"><a href="#/photos">Photos</a><span aria-hidden="true">/</span><a href="#/gang/${h(im.gang)}?tab=kits">${h(gname(im.gang))}</a>${k ? `<span aria-hidden="true">/</span><a href="#/gang/${h(im.gang)}/kit/${h(k.id)}">${h(k.boxName && k.boxName !== 'see caption' ? k.boxName : k.title)}</a>` : ''}</nav>
+      <div class="viewer"><figure class="stage${im.lowres ? ' imgplate' : ''}" style="margin:0"><button type="button" class="zoombtn" data-act="lightbox" aria-label="Open full-screen viewer for ${h(im.label)}"><img src="${h(im.file)}" alt="${h(im.label)}" width="${im.width}" height="${im.height}"></button><figcaption class="hint">Tap the photo to zoom. <span class="kbd-hint">Arrow keys move between photos.</span></figcaption></figure>
+      <div><p class="kicker">${h(C.KINDS[im.kind] || 'Photo')} · ${i + 1} of ${seq.length} in ${h(gname(im.gang))}</p><h1 style="font-size:clamp(22px,4.5vw,32px)">${h(im.label)}</h1>
+        ${im.kind === 'promo' || im.lowres ? `<p class="chips tight">${im.kind === 'promo' ? '<span class="tag warn">Promo card · build unconfirmed</span>' : ''}${im.lowres ? '<span class="tag">Low resolution</span>' : ''}</p>` : ''}
+        <dl class="kv">${im.role ? `<dt>Shown as</dt><dd>${h(im.role)}</dd>` : ''}${im.loadout ? `<dt>Carries</dt><dd>${h(im.loadout)}</dd>` : ''}${im.note ? `<dt>Note</dt><dd>${h(im.note)}</dd>` : ''}
+          <dt>ID</dt><dd>${im.kind === 'promo' ? '<span class="warn">Promo card; build unconfirmed</span>' : im.uncertain ? '<span class="warn">Identification uncertain (see note)</span>' : '<span class="ok">As labelled on the product page</span>'}</dd><dt>Gang</dt><dd>${h(gname(im.gang))}</dd></dl>
+        <h2>Photo source</h2>${(c.provenance || []).map(p => `<p class="muted">${h(p)}</p>`).join('')}
+        ${c.photoSource ? `<ul class="opts"><li class="ph"><div class="ot">${ext(c.photoSource.link.url, c.photoSource.link.label)}</div><div class="om">${h(c.photoSource.link.site)} · source page for this photo</div></li></ul>
+        ${(c.links || []).length > 1 ? `<h3 class="grp">Also see (other pages for this kit)</h3><ul class="opts">${c.links.filter(l => l.url !== c.photoSource.link.url).map(l => `<li><div class="ot">${ext(l.url, l.label)}</div><div class="om">${h(l.site)}</div></li>`).join('')}</ul>` : ''}`
+        : `<p class="muted">${(c.links || []).length ? 'The page that supplied this exact photo is not recorded. It is one of the pages for this kit:' : ''}</p><ul class="opts">${(c.links || []).map(l => `<li><div class="ot">${ext(l.url, l.label)}</div><div class="om">${h(l.site)}</div></li>`).join('') || '<li>Source not recorded</li>'}</ul>`}
+        <p class="credit">Kit: ${h(c.kit || '')}</p>
+        ${us.length ? `<h2>Fighters shown</h2><div class="grid">${us.map(unitCard).join('')}</div>` : ''}
+      </div></div>
+      <nav class="pager" aria-label="Photo navigation">${prev ? `<a class="btn" href="#/photo/${h(prev)}" rel="prev">‹ Previous</a>` : '<span class="btn off" aria-disabled="true">‹ Previous</span>'}<span class="pos">${i + 1} / ${seq.length}</span>${next ? `<a class="btn" href="#/photo/${h(next)}" rel="next">Next ›</a>` : '<span class="btn off" aria-disabled="true">Next ›</span>'}</nav>`, `Photo · ${im.label}${photoDupLabel(im)}`);
+    main.dataset.large = JSON.stringify({ id: im.id, file: big.file, label: im.label });
+  }
+
+  /* ---------- lightbox: zoom, pan, swipe ---------- */
+  let lb = null;
+  function openLightbox(id) {
+    const im = M.images[id]; if (!im) return;
+    const seq = M.gangs[im.gang].images; let idx = seq.findIndex(x => x.id === id);
+    const opener = document.activeElement;
+    const el = document.createElement('div'); el.className = 'lightbox'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Photo viewer');
+    el.innerHTML = `<div class="lb-bar"><span class="lb-title"></span><button type="button" class="lb-x" aria-label="Close viewer">✕</button></div><div class="lb-stage"><img alt="" draggable="false"></div>
+      <div class="lb-nav"><button type="button" class="btn" data-lb="prev" aria-label="Prev">‹ Prev</button><span class="lb-hint">Double-tap to zoom · swipe or arrow keys to move · Esc closes</span><button type="button" class="btn" data-lb="next" aria-label="Next">Next ›</button></div>`;
+    document.body.appendChild(el); document.body.classList.add('lb-open');
+    const img = $('img', el), stage = $('.lb-stage', el);
+    let sc = 1, tx = 0, ty = 0;
+    const apply = () => { img.style.transform = `translate(${tx}px,${ty}px) scale(${sc})`; stage.classList.toggle('zoomed', sc > 1); };
+    const show = n => { idx = (n + seq.length) % seq.length; const x = seq[idx]; sc = 1; tx = ty = 0; apply(); img.dataset.small = x.file; img.src = (x.large || x).file; img.alt = x.label; $('.lb-title', el).textContent = x.label + ' (' + (idx + 1) + ' of ' + seq.length + ')'; };
+    const close = () => { el.remove(); document.body.classList.remove('lb-open'); document.removeEventListener('keydown', keyAll, true); lb = null; if (opener && opener.focus) opener.focus(); };
+    const onKey = e => { if (e.key === 'Escape') { e.preventDefault(); close(); } else if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx - 1); } else if (e.key === 'ArrowRight') { e.preventDefault(); show(idx + 1); } else if (e.key === '+' || e.key === '=') { sc = Math.min(4, sc + .5); apply(); } else if (e.key === '-') { sc = Math.max(1, sc - .5); if (sc === 1) tx = ty = 0; apply(); } };
+    // Keep Tab inside the viewer (it is a modal dialog).
+    const trapTab = e => { if (e.key !== 'Tab') return; const f = $$('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])', el).filter(x => x.offsetParent !== null);
+      if (!f.length) return; const i = f.indexOf(document.activeElement); e.preventDefault();
+      f[e.shiftKey ? (i <= 0 ? f.length - 1 : i - 1) : (i === f.length - 1 || i < 0 ? 0 : i + 1)].focus(); };
+    const keyAll = e => { trapTab(e); if (!e.defaultPrevented) onKey(e); };
+    document.addEventListener('keydown', keyAll, true);
+    $('.lb-x', el).addEventListener('click', close);
+    // SH-B: pointer capture makes the stage the click target even when the picture itself was clicked, so compare the click point with the picture's
+    // visible rectangle: a click on the picture does nothing (a double-click zooms); only a click on the dark backdrop around it closes the viewer.
+    const onPicture = e => { const r = img.getBoundingClientRect(); const k = Math.min(r.width / (img.naturalWidth || r.width), r.height / (img.naturalHeight || r.height));
+      const dw = (img.naturalWidth || r.width) * k, dh = (img.naturalHeight || r.height) * k; const x0 = r.left + (r.width - dw) / 2, y0 = r.top + (r.height - dh) / 2;
+      return e.clientX >= x0 && e.clientX <= x0 + dw && e.clientY >= y0 && e.clientY <= y0 + dh; };
+    el.addEventListener('click', e => { const b = e.target.closest('[data-lb]'); if (b) show(idx + (b.dataset.lb === 'next' ? 1 : -1)); else if (e.target === stage && !onPicture(e)) { if (Date.now() - dragEnd < 400) return; close(); } });
+    // SH-A: touch double-taps are handled by the tap timer in pointerup below; the browser's follow-on dblclick (pointerType 'touch') must not toggle the zoom back.
+    stage.addEventListener('dblclick', e => { if (e.pointerType === 'touch' || (e.sourceCapabilities && e.sourceCapabilities.firesTouchEvents) || Date.now() - lastTouchTap < 700) return; if (sc > 1) { sc = 1; tx = ty = 0; } else sc = 2.5; apply(); });
+    stage.addEventListener('wheel', e => { e.preventDefault(); sc = Math.min(4, Math.max(1, sc - e.deltaY * .002)); if (sc === 1) tx = ty = 0; apply(); }, { passive: false });
+    let dragEnd = 0;
+    let lastTouchTap = 0;
+    const pts = new Map(); let startX = 0, startY = 0, startD = 0, startSc = 1, moved = false, lastTap = 0;
+    stage.addEventListener('pointerdown', e => { stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, e); startX = e.clientX; startY = e.clientY; moved = false; if (pts.size === 2) { const [a, b] = [...pts.values()]; startD = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); startSc = sc; } });
+    stage.addEventListener('pointermove', e => {
+      if (!pts.has(e.pointerId)) return; const prev = pts.get(e.pointerId); pts.set(e.pointerId, e);
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; sc = Math.min(4, Math.max(1, startSc * Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) / startD)); if (sc === 1) tx = ty = 0; apply(); moved = true; }
+      else if (sc > 1) { tx += e.clientX - prev.clientX; ty += e.clientY - prev.clientY; apply(); moved = true; }
+    });
+    const end = e => {
+      if (!pts.has(e.pointerId)) return; pts.delete(e.pointerId);
+      const dx = e.clientX - startX, dy = e.clientY - startY;
+      if (Math.abs(dx) > 6 || Math.abs(dy) > 6) dragEnd = Date.now();
+      if (pts.size === 0 && sc === 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(idx + (dx < 0 ? 1 : -1));
+      else if (!moved && Math.abs(dx) < 6 && Math.abs(dy) < 6 && e.pointerType === 'touch') { const t = Date.now(); if (t - lastTap < 320) { if (sc > 1) { sc = 1; tx = ty = 0; } else sc = 2.5; apply(); lastTap = 0; } else lastTap = t; } if (e.pointerType === 'touch') lastTouchTap = Date.now();
+    };
+    stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
+    show(idx); lb = { close, el }; $('.lb-x', el).focus();
+  }
+
+  /* ---------- search ---------- */
+  const TYPES = [['', 'All'], ['unit', 'Fighters'], ['gang', 'Gangs'], ['wargear', 'Wargear'], ['kit', 'Kits'], ['photo', 'Photos']];
+  const SPAGE = 60;
+  function searchView(q) {
+    const type = TYPES.some(t => t[0] === q.type) ? q.type : '';
+    render(`<p class="kicker">Search</p><h1>Search</h1>
+      <form class="bigsearch" role="search" aria-label="Search everything" data-act="searchform" style="margin-top:12px"><label for="q-s" class="sr">Search everything</label><input id="q-s" name="q" type="search" value="${h(q.q || '')}" placeholder="Fighter, weapon, kit or photo" autocomplete="off" enterkeyhint="search"><button type="submit">Go</button></form>
+      <div class="chips" role="group" aria-label="Result type">${TYPES.map(([t, l]) => `<button type="button" class="chip" data-type="${t}" aria-pressed="${t === type}">${l}</button>`).join('')}</div>
+      <div class="resbar"><span id="s-count" role="status"></span></div><div id="s-res"></div>`, 'Search', false);
+    const inp = $('#q-s'); inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length);
+    drawSearch(q.q || '', type, false);
+  }
+  const TICON = { unit: 'units', gang: 'gangs', wargear: 'wargear', kit: 'kit', photo: 'photos' };
+  const TLABEL = { unit: 'Fighter', gang: 'Gang', wargear: 'Wargear', kit: 'Kit', photo: 'Photo' };
+  function drawSearch(qs, type, announce, more) {
+    const res = C.search(INDEX, qs, { type: type || undefined });
+    const k = key() + '|s'; if (more) limits[k] = (limits[k] || SPAGE) + SPAGE; else if (announce) limits[k] = SPAGE;
+    const lim = limits[k] || SPAGE; const shown = res.slice(0, lim);
+    $('#s-count').textContent = qs.trim() ? plural(res.length, 'result') + (res.length > shown.length ? ', showing ' + shown.length : '') : 'Type to search fighters, wargear, kits and photos.';
+    $('#s-res').innerHTML = shown.length ? `<h2 class="sr">Results</h2><div class="grid cards">${shown.map(e => `<a class="card panel" href="${h(e.href)}">${e.thumb ? `<span class="th"><img src="${h(e.thumb)}" alt="" loading="lazy" width="84" height="84"></span>` : `<span class="th none" aria-hidden="true">${svg(TICON[e.type] || 'photos')}</span>`}<span class="bd"><span class="tag">${h(TLABEL[e.type])}</span><h3>${h(e.title)}</h3><span class="sub">${h(e.sub)}</span></span></a>`).join('')}</div>` +
+      (res.length > shown.length ? `<div class="more"><button type="button" class="btn primary" data-act="smore">Show ${Math.min(SPAGE, res.length - shown.length)} more (${res.length - shown.length} left)</button></div>` : '')
+      : (qs.trim() ? '<div class="empty panel">Nothing found. Try a shorter word, a weapon name, or a gang.</div>' : '');
+    if (announce) say($('#s-count').textContent);
+  }
+
+  /* ---------- about ---------- */
+  function about() {
+    render(`<p class="kicker">About</p><h1>Sources & edition</h1>
+      <h2 id="edition">Rules edition</h2><div class="notice"><strong>${h(ED.short || '')}.</strong> ${h(ED.detail || '')}</div><p>${h(ED.n26 || '')}</p><p class="muted">${h(ED.terms || '')}</p>
+      <h2>Covered now</h2><ul class="opts">${M.gangList.filter(g => !g.pseudo).map(g => `<li class="${g.images.length ? 'ph' : ''}"><div class="ot"><a href="#/gang/${h(g.id)}">${h(g.name)}</a></div><div class="om">${M.unitList.filter(u => u.gang === g.id).length} fighter entries · ${g.images.length ? g.kits.length + ' kits · ' + g.images.length + ' photos' : 'No verified photos yet'}</div></li>`).join('')}</ul>
+      <h2>How to read the data</h2><p>Stats, costs, skills, rules and wargear come from the rules data. Where the data flags a doubt (for example a value that differs between sources), the entry shows a <span class="warn">Data flag</span>. Where a photo may not show the build it is labelled with, the app says <span class="warn">Identification uncertain</span>. Fields without data say so.</p>
+      <h2>Spelling</h2><p>Names the sources spell two ways are shown one way here: Autoveyor, Hystrar, Psi-Syndica, Cyber-mastiff and Master of Shadow. Search finds either spelling. Quoted source text is stored unchanged.</p>
+      <h2>Install</h2><p>To keep this app on your phone or computer, use your browser's menu: “Add to Home Screen” on a phone, or the install icon in the address bar on a computer. It then opens like an app and works without a connection once it has said “Ready offline”.</p>
+      <h2>Photos</h2><p>${nPhotos} photos are shown for this private preview. Each one carries its label and source link. Their licensing must be settled before any public release.</p>
+      <h2>Build</h2><dl class="kv"><dt>Build</dt><dd class="mono">${h(NC.build)}</dd><dt>Data</dt><dd>Schema ${h(NC.schemaVersion)}</dd><dt>Offline</dt><dd id="offline-about">${'serviceWorker' in navigator && location.protocol.startsWith('http') ? 'Checking…' : 'Open over https to install'}</dd></dl>`, 'Sources & edition');
+    offlineCue();
+  }
+  function notFound() { render(`<p class="kicker">404</p><h1>Page not found</h1><p class="lede">That address does not match any page in this app. Search for what you were after, or pick a section.</p>
+      <form class="bigsearch" role="search" aria-label="Search" data-act="bigsearch"><label class="sr" for="nf-q">Search</label><input id="nf-q" type="search" name="q" placeholder="Fighter, weapon, gang or kit" autocomplete="off" enterkeyhint="search"><button class="btn primary" type="submit">Search</button></form>
+      <h2 style="margin-top:20px">Where to next</h2><div class="grid cards"><a class="card panel" href="#/gangs"><span class="bd"><h3>Gangs</h3><span class="sub">All gangs and their fighters</span></span></a><a class="card panel" href="#/units"><span class="bd"><h3>Fighters</h3><span class="sub">Filter by gang, kind, role or wargear</span></span></a><a class="card panel" href="#/wargear"><span class="bd"><h3>Wargear</h3><span class="sub">Weapon and equipment profiles</span></span></a><a class="card panel" href="#/"><span class="bd"><h3>Home</h3><span class="sub">Back to the start</span></span></a></div>`, 'Page not found', true, true); }
+
+  /* ---------- offline status ---------- */
+  function offlineCue() {
+    const cue = $('#offline-cue'), ab = $('#offline-about');
+    const set = (txt, ok) => { if (cue) { cue.textContent = txt; cue.className = 'tag ' + (ok ? 'ok' : ''); } if (ab) ab.textContent = txt; };
+    if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) { set('Offline needs https', false); return; }
+    if (!window.caches) { set('Offline not available', false); return; }
+    caches.has('nc-' + NC.build).then(has => set(has && navigator.serviceWorker.controller ? 'Ready offline' : 'Preparing offline copy…', has && !!navigator.serviceWorker.controller)).catch(() => set('Offline status unknown', false));
+  }
+
+  /* ---------- router ---------- */
+  history.scrollRestoration = 'manual';
+  let curKey = '', curParts = [], scrollPos = {};
+  const BH_NOTE = `<div class="edition-note" role="note"><span class="pt">Edition note · 2026</span><p>Bounty Hunters have no rules in the 2026 books; named characters are in Necromunda's Most Wanted, a free PDF from Games Workshop. The entries here use the 2017–2023 rules data.</p><p class="src">Source: <a href="https://www.tabletopbattles.com/tabletop-battles-reviews-gangs-of-the-underhive-outlands" target="_blank" rel="noopener">Tabletop Battles: Gangs of the Underhive &amp; Outlands review (24 Aug 2026)</a>.</p></div>`;
+  function route() {
+    const r = parse(); const [a, b, c, d] = r.parts;
+    markNav(r);
+    document.body.classList.toggle('on-search', r.parts[0] === 'search');
+    const prevParts = curParts; curParts = r.parts; curKey = location.hash;
+    const visited = !!(history.state && history.state.nc);
+    const tabOnly = a === 'gang' && !c && prevParts[0] === 'gang' && prevParts[1] === b && !!$('[data-gang]', main);
+    if (lb) lb.close();
+    if (r.bad) notFound();
+    else if (!a) home();
+    else if (a === 'gangs') gangs();
+    else if (a === 'gang' && c === 'kit') kitPage(b, d);
+    else if (a === 'gang') gang(b, r.q.tab, r.q);
+    else if (a === 'units') unitsView(r.q);
+    else if (a === 'unit') unit(b, r.q);
+    else if (a === 'wargear' && b) wargearPage(b);
+    else if (a === 'wargear') wargearIndex(r.q);
+    else if (a === 'hired-guns') hireView('hired-gun', 'Hired Guns', 'Hired guns grouped by the house each is tied to, then those any gang can hire. Hangers-on and House Agents are on each house page and in the fighters list.');
+    else if (a === 'bounty-hunters') hireView('bounty-hunter', 'Bounty Hunters', 'Generic and named bounty hunters, grouped by the house each is tied to.', BH_NOTE);
+    else if (a === 'dramatis-personae') dramatis();
+    else if (a === 'photos') photosView(r.q);
+    else if (a === 'photo') photo(r.parts.slice(1).join('/'));
+    else if (a === 'search') searchView(r.q);
+    else if (a === 'about') about();
+    else notFound();
+    if (!tabOnly) {
+      if (visited && scrollPos[curKey] != null) window.scrollTo(0, scrollPos[curKey]); else window.scrollTo(0, 0);
+    }
+    if (!visited) history.replaceState({ nc: 1 }, '');
+    backTop();
+  }
+  window.addEventListener('hashchange', route);
+  let st = 0;
+  window.addEventListener('scroll', () => { if (curKey) scrollPos[curKey] = window.scrollY; if (!st) st = setTimeout(() => { st = 0; backTop(); }, 120); }, { passive: true });
+
+  /* ---------- events ---------- */
+  let tmr;
+  const hash = (base, f) => { const p = new URLSearchParams(); Object.entries(f).forEach(([k, v]) => { if (v) p.set(k, v === true ? '1' : v); }); const s = p.toString(); return base + (s ? '?' + s : ''); };
+  document.addEventListener('submit', e => {
+    const f = e.target; const act = f.getAttribute('data-act');
+    if (!act) return; e.preventDefault();
+    const v = (new FormData(f).get('q') || '').trim();
+    if (act === 'topsearch' || act === 'bigsearch') { location.hash = '#/search' + (v ? '?q=' + encodeURIComponent(v) : ''); f.reset(); }
+    else if (act === 'searchform') { const t = (document.querySelector('.chip[aria-pressed=true]') || {}).dataset; drawSearch(v, t ? t.type : '', true); }
+    else if (act === 'ufilter') { const fl = readUnitForm(); setQuery('#/units', fl); drawUnits(fl, true); }
+    else if (act === 'pfilter') { const fl = readPhotoForm(); setQuery('#/photos', fl); drawPhotos(fl, true); }
+    else if (act === 'wfilter') { const fl = readWargearForm(); setQuery('#/wargear', fl); drawWargear(fl, true); }
+  });
+  document.addEventListener('input', e => {
+    const t = e.target;
+    if (t.matches('[data-act=wfind]')) {
+      const ts = C.tokens(t.value); let any = false;
+      $$('#wlist li').forEach(li => { const ok = ts.every(x => li.dataset.t.includes(x)); li.hidden = !ok; if (ok) any = true; });
+      $$('#wlist .wsec').forEach(s => { const vis = $$('li', s).some(li => !li.hidden); s.hidden = !vis; if (ts.length && vis) s.open = true; });
+      $('#w-none').hidden = any || !ts.length; return;
+    }
+    if (t.matches('[data-wg]')) {
+      const w = wgByName.get(C.norm(t.value)); const hid = t.form.querySelector('input[name=wargear]');
+      // SH4: text that is not a wargear name must not leave an earlier picked wargear filter applied behind the scenes.
+      if (w) hid.value = w.id; else hid.value = '';
+    }
+    const f = t.form; if (!f) return; const act = f.getAttribute('data-act');
+    clearTimeout(tmr);
+    tmr = setTimeout(() => {
+      if (act === 'ufilter') { const fl = readUnitForm(); setQuery('#/units', fl); drawUnits(fl, true); }
+      else if (act === 'pfilter') { const fl = readPhotoForm(); setQuery('#/photos', fl); drawPhotos(fl, true); }
+      else if (act === 'wfilter') { const fl = readWargearForm(); setQuery('#/wargear', fl); drawWargear(fl, true); }
+      else if (act === 'searchform') { const v = t.value; const tt = (document.querySelector('.chip[aria-pressed=true]') || {}).dataset; const type = tt ? tt.type : '';
+        const p = new URLSearchParams(); if (v) p.set('q', v); if (type) p.set('type', type); history.replaceState({ nc: 1 }, '', '#/search' + (p.toString() ? '?' + p : '')); curKey = location.hash; drawSearch(v, type, true); }
+    }, t.tagName === 'SELECT' || t.type === 'checkbox' ? 0 : 140);
+  });
+  document.addEventListener('change', e => {
+    const t = e.target;
+    if (t.matches('[data-act=wsel]')) { const fl = readWargearForm(); setQuery('#/wargear', fl); drawWargear(fl, true); }
+    if (t.matches('[data-act=whire]')) { const u = M.units[$('#wlist').dataset.uid]; $('#wlist').innerHTML = wargearRows(u, t.value); const f = $('#w-find'); if (f) f.value = ''; }
+  });
+  // N-c: 'Show more' moves keyboard focus to the first newly shown item.
+  const moreFocus = (sel, fn) => { const before = $$(sel).length; fn(); const items = $$(sel); const nx = items[before]; if (nx) { if (!nx.hasAttribute('tabindex') && nx.tagName !== 'A' && nx.tagName !== 'BUTTON') nx.setAttribute('tabindex', '-1'); nx.focus({ preventScroll: true }); nx.scrollIntoView({ block: 'nearest' }); } };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-act],[data-type]'); if (!t) return;
+    const act = t.dataset.act;
+    if (t.matches('.chip[data-type]')) {
+      $$('.chip[data-type]').forEach(c => c.setAttribute('aria-pressed', String(c === t)));
+      const v = $('#q-s').value; const p = new URLSearchParams(); if (v) p.set('q', v); if (t.dataset.type) p.set('type', t.dataset.type);
+      history.replaceState({ nc: 1 }, '', '#/search' + (p.toString() ? '?' + p : '')); curKey = location.hash; drawSearch(v, t.dataset.type, true);
+    } else if (act === 'uclear') {
+      const fm = $('form[data-act=ufilter]'); fm.reset(); fm.querySelectorAll('input,select').forEach(x => { x.value = ''; });
+      setQuery('#/units', {}); drawUnits({}, true); $('#f-q').focus();
+    } else if (act === 'pclear') {
+      const fm = $('form[data-act=pfilter]'); fm.reset(); fm.querySelectorAll('input[type=search],select').forEach(x => { x.value = ''; }); fm.querySelectorAll('input[type=checkbox]').forEach(x => { x.checked = false; });
+      setQuery('#/photos', {}); drawPhotos({}, true); $('#p-q').focus();
+        } else if (act === 'umore') { moreFocus('#u-res .card, #u-res a.card', () => drawUnits(readUnitForm(), false, true)); say('Showing more fighters'); }
+    else if (act === 'pmore') { moreFocus('#p-res .photos a.img', () => drawPhotos(readPhotoForm(), false, true)); say('Showing more photos'); }
+    else if (act === 'wmore') { moreFocus('#wg-res .card', () => drawWargear(readWargearForm(), false, true)); say('Showing more wargear'); }
+    else if (act === 'smore') { const tt = (document.querySelector('.chip[aria-pressed=true]') || {}).dataset; moreFocus('#s-res .card', () => drawSearch($('#q-s').value, tt ? tt.type : '', false, true)); say('Showing more results'); }
+    else if (act === 'lightbox') { const im = JSON.parse(main.dataset.large || '{}'); openLightbox(im.id); }
+    else if (act === 'totop') window.scrollTo({ top: 0, behavior: 'smooth' });
+    else if (act === 'reload') { if (window.__waitingSW) window.__waitingSW.postMessage('skipWaiting'); }
+    else if (act === 'later') { $('#update').hidden = true; document.body.classList.remove('has-update'); }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && !/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName) && !lb) {
+      e.preventDefault(); const inp = window.matchMedia('(min-width:960px)').matches ? $('#q-top') : null;
+      if (inp) inp.focus(); else location.hash = '#/search';
+    }
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && location.hash.startsWith('#/photo/') && !lb && !/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) {
+      const a = document.querySelector(e.key === 'ArrowLeft' ? 'a[rel=prev]' : 'a[rel=next]'); if (a) { location.hash = a.getAttribute('href'); }
+    }
+  });
+  // a photo that fails to load shows a labelled placeholder instead of an empty box
+  document.addEventListener('error', e => {
+    const im = e.target; if (!im || im.tagName !== 'IMG') return;
+    // Lightbox: if the large viewer image fails (for example offline before it was cached), fall back to the 800 px photo.
+    if (im.closest('.lightbox')) { const small = im.dataset.small; if (small && im.getAttribute('src') !== small) { im.src = small; return; } }
+    const ph = document.createElement('span'); ph.className = 'brokenimg'; ph.setAttribute('role', 'img'); ph.setAttribute('aria-label', 'Photo unavailable' + (im.alt ? ': ' + im.alt : '')); ph.textContent = 'Photo unavailable';
+    im.replaceWith(ph);
+  }, true);
+
+  /* ---------- offline (PWA) ---------- */
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      const show = w => { window.__waitingSW = w; $('#update').hidden = false; document.body.classList.add('has-update'); };
+      if (reg.waiting && navigator.serviceWorker.controller) show(reg.waiting);
+      reg.addEventListener('updatefound', () => { const n = reg.installing; n && n.addEventListener('statechange', () => { if (n.state === 'installed' && navigator.serviceWorker.controller) show(n); if (n.state === 'activated') offlineCue(); }); });
+      navigator.serviceWorker.ready.then(offlineCue);
+    }).catch(() => {});
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (window.__waitingSW && !reloaded) { reloaded = true; location.reload(); } else offlineCue(); });
+  }
+  window.NCApp = { route, M, INDEX };
+  route();
+  }
+})();
+</script>
+</body>
+</html>

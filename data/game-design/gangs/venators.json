@@ -1,0 +1,26 @@
+{
+ "schemaVersion": "1.0",
+ "id": "venators",
+ "name": "Venators (Bounty Hunter gangs)",
+ "overview": "“The underhive is infested with criminals, killers, deviants and worse – making it a rich hunting ground for the so-called Venator bands – temporary coalitions of normally solitary Bounty Hunters.” (official book text as transcribed by the Necro-vox community reference)\n\n2017-2023 rules: The Book of Peril.\n\n2026 (Necromunda Skirmish): Covered by the 2026 gang book 'Gangs of the Underhive' (listed there as 'Venator Gangs').\n\nVenators buy equipment through House Legacy (a chosen House leader list) and the Trading Post; no separate equipment matrix is printed. When the gang is founded, the player picks the gang's skill sets (the source describes this as choosing four skill sets and ranking them). Each fighter then uses those chosen sets.",
+ "sources": [
+  {
+   "type": "web",
+   "title": "Necro-vox (community rules reference, archived): Venators (Bounty Hunter gangs) gang list",
+   "page": null,
+   "url": "https://web.archive.org/web/20240125042817/https://necrovox.org/docs/gangs/gang-lists/venators/"
+  },
+  {
+   "type": "book",
+   "title": "The Book of Peril",
+   "page": "Book named by the community reference as the origin of this rule; not read directly for this dataset.",
+   "url": null
+  },
+  {
+   "type": "web",
+   "title": "Warhammer Community: Saturday Pre-orders – Gang warfare erupts in the underhive (official)",
+   "page": "Article read on 6 Dec 2026. Earlier photo research dates the pre-order to 1 Aug 2026.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nl75icdx/saturday-pre-orders-gang-warfare-erupts-in-the-underhive/"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Round 2 progress (append-only)
+- 2026-12-08 19:12:44 worker started. dist was 8406372a0f07; data.js split already present in dist (to verify).
+- state check: build 8406372a0f07 reproducible; unit 15258 pass, fixes 76 pass, e2e 133 pass. Now verifying each item in a rendered probe (tests/_probe not kept).
+- Findings: most round-2 items already in code (SH2 precache+onerror fallback, SH3 data.js split, SH4, Show-more focus, filters...). NOT done: 72 photos 'source not recorded' (van-saar: mapping in /workspace/van-saar-gallery/mkfinal.py -> miniset.net/sets/gw-SKU; squat has no per-photo record). Plan: write tests/round2.js probing lightbox sizes, SW/large fallback, typeahead, titles, manifest screenshots, role strings, profile claim; then fix failures.
+- wrote tests/round2.js (28 checks pass: SH1,SH2,SH3,SH5,N11,SH4 partly). Need: tighten SH7/SH6 checks, then 72 photo sources, delaque/g1, ek-v1/2, overlay cleanup
+- Chaos Spawn stattext: no grey filler cells (CSS outline cells, odd last cell spans)
+- photo sources: tools/photo_sources.py -> data/photo-sources.json (46 van-saar photos, evidence: mkfinal.py + dl.py); merged in build.py. 26 squat photos stay 'not recorded' (no per-photo record). ek-v1/v2: crops from ek-group (1549px, largest source in gallery) at native res -> cannot be re-cropped larger. delaque/g1 already cleaned (image_fixes BOXES).
+- sw.js: large photos precached best-effort (allSettled) so one failed large file cannot fail the install
+- tests/round2.js 41 pass (added photo source, overlay, wargear claim). run-all.sh includes it. Next: screenshots tool, docs/status, data-issues tweaks, unit tests for photo-sources, full run
+- manifest screenshots regenerated (tools/manifest_screenshots.js -> src/screenshots). Starting full run-all (log /tmp/runall.log)
+- docs/photo-licensing.md updated (ek-v1/v2, per-photo source)
+- fixed photo-source labels (hygiene test flagged gw- ids); rerunning run-all
+- fixes.js Top-button check made deterministic (button in opaque top bar covers nothing); full run in progress (log /tmp/runall2.log)
+- all suites green separately on 468cda2a053f (unit 15258, contrast 43, e2e 133, fixes 76, round2 41, a11y 4486, overflow 4, overlay 21). Next: status.md, preview zip+shots, final run-all to confirm same hash
+- final full run-all started (log /tmp/runall_final.log); docs/status.md written for 468cda2a053f (tests table pending)
+- DONE: final hash 468cda2a053f; full run-all green; preview zip + 10 shots in preview/; status.md accurate. Not done: 26 squat photo source pages (no record), ek-v1/v2 re-crop (no larger source).

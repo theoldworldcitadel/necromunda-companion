@@ -1,0 +1,2815 @@
+{
+ "schemaVersion": "1.0",
+ "id": "orlock",
+ "name": "House Orlock",
+ "source": {
+  "type": "verified-gallery",
+  "title": "Necromunda: House Orlock miniatures",
+  "path": "/workspace/orlock-gallery",
+  "review": "/workspace/orlock-gallery-review"
+ },
+ "overview": null,
+ "sections": [
+  {
+   "id": "gallery-1-current-2026-range",
+   "title": "Current 2026 range"
+  },
+  {
+   "id": "gallery-2-plastic-range-2018-2022",
+   "title": "Plastic range 2018–2022"
+  },
+  {
+   "id": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Forge World Orlock kits (availability not confirmed)"
+  },
+  {
+   "id": "gallery-4-legacy-white-metal-range-discontinued-only-partly",
+   "title": "Legacy white-metal range (discontinued; only partly photographed)"
+  }
+ ],
+ "kits": [
+  {
+   "id": "orlock-road-warriors",
+   "gang": "orlock",
+   "section": "gallery-1-current-2026-range",
+   "title": "Orlock Road Warriors (released 14 Nov 2026)",
+   "boxName": "Orlock Road Warriors",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 8 fighters, 25mm bases, 168 components, with an Orlock transfer sheet. Four of the photos below are crops of one official four-view panel.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "2x Road Shooter: stub gun and servo shotgun, or a pair of sawn-off shotguns",
+     "note": "No separate photo matched. One long-gun photo may be a servo shotgun; that is unverified."
+    },
+    {
+     "photographed": true,
+     "text": "2x Road Blaster (meltagun or plasma gun) or Road Engineer (blasting charge and autogun)",
+     "note": "Photo: Road Engineer with blasting charge and autogun. The goggled heavy-gun photo is a likely Road Blaster; exact weapon unverified."
+    },
+    {
+     "photographed": true,
+     "text": "2x Road Blaster (boltgun or flamer) or Road Engineer (mechanic kit and scrap welder)",
+     "note": "Photo: Road Engineer with mechanic kit and scrap welder."
+    },
+    {
+     "photographed": true,
+     "text": "2x Road Enforcer: pneumatic hammer with autopistol or second pneumatic hammer",
+     "note": "Photo: two pneumatic hammers."
+    },
+    {
+     "photographed": true,
+     "text": "2x Road Enforcer: fighting knife and outrider flail",
+     "note": "Photo: knife and outrider flail."
+    },
+    {
+     "photographed": false,
+     "text": "Extras: heads, shoulder pads, 2 holstered stub guns, blasting charges, ammo pouches",
+     "note": "Parts, no separate photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+    }
+   ],
+   "images": [
+    "orlock/rw-box",
+    "orlock/rw-group",
+    "orlock/rw-enforcer",
+    "orlock/rw-blaster",
+    "orlock/rw-a",
+    "orlock/rw-b",
+    "orlock/rw-c",
+    "orlock/rw-d"
+   ]
+  },
+  {
+   "id": "orlock-road-sergeants-cyber-mastiffs",
+   "gang": "orlock",
+   "section": "gallery-1-current-2026-range",
+   "title": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+   "boxName": "Orlock Road Sergeants & Cyber-Mastiffs",
+   "category": "gang-kit",
+   "facts": "Plastic kit. Games Workshop preview: 1 Road Captain, 5 Road Sergeants and 2 cyber-mastiffs. Kit text: builds up to 6 Road Sergeants and 2 Cyber-Mastiffs, with 4x 28.5mm and 4x 32mm bases. Both wordings are quoted as published.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "2x Road Captain: fighting knife; grenade launcher or trophy mace; fist or mastiff leash; optional Guard mastiff on base",
+     "note": "Photo: Road Captain with Guard mastiff."
+    },
+    {
+     "photographed": true,
+     "text": "2x Road Sergeant: optional hip bolt pistol, pointing hand or bolt pistol, spud-jacker or scrap shield",
+     "note": "Photo: pointing hand and spud-jacker, hip pistol. The other Sergeant of this pair is not separately matched."
+    },
+    {
+     "photographed": false,
+     "text": "2x Road Sergeant: partial servo-harness with harpoon launcher, or full servo-harness with servo-claws",
+     "note": "Two photos are likely these builds (running harpoon; heavy harness) but neither is confirmed."
+    },
+    {
+     "photographed": false,
+     "text": "2x Guard mastiff / Cyber-Mastiff, on a Road Captain's base or on their own bases",
+     "note": "No separate photo; a mastiff is visible with the Road Captain and in the group shot."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+    }
+   ],
+   "images": [
+    "orlock/rs-box",
+    "orlock/rs-group",
+    "orlock/rs-captain",
+    "orlock/rs-sgt-a",
+    "orlock/rs-sgt-b",
+    "orlock/rs-sgt-c"
+   ]
+  },
+  {
+   "id": "orlock-ogryn-minders",
+   "gang": "orlock",
+   "section": "gallery-1-current-2026-range",
+   "title": "Orlock Ogryn Minders (released 14 Nov 2026)",
+   "boxName": "Orlock Ogryn Minders",
+   "category": "gang-kit",
+   "facts": "Plastic kit of 2 Ogryn Minders, 40mm bases, 56 components.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Minder 1: knuckledusters, ripper gun slung on the back",
+     "note": "Photo: arms-crossed Minder, knuckledusters on the fists, ripper gun slung."
+    },
+    {
+     "photographed": true,
+     "text": "Minder 2: ripper gun or cigar in right arm; maul or spud-jacker in left hand",
+     "note": "Photo: raised ripper gun. Left-hand weapon is likely a maul (studded head); that last point is not confirmed by an official caption."
+    },
+    {
+     "photographed": false,
+     "text": "Options: loincloths, shoulder pads, faces, scalps, belt accessories",
+     "note": "Parts, no separate photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer-community.com",
+     "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+    }
+   ],
+   "images": [
+    "orlock/om-box",
+    "orlock/om-a",
+    "orlock/om-b"
+   ]
+  },
+  {
+   "id": "orlock-underhive-crew",
+   "gang": "orlock",
+   "section": "gallery-1-current-2026-range",
+   "title": "Orlock Underhive Crew (released 15 Aug 2026)",
+   "boxName": "Orlock Underhive Crew",
+   "category": "gang-kit",
+   "facts": "Loaded box of 18: 10 Orlock Gang fighters, 4 Wreckers, 2 Arms Masters, 2 Cyber-Mastiffs, plus a Weapons & Upgrades frame set. Reuses existing sculpts (see Plastic range 2018–2022).",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "10x Orlock Gang fighters, one buildable as optional Road Captain",
+     "note": "Same sculpts as Orlock Gang; no Road Captain photo."
+    },
+    {
+     "photographed": false,
+     "text": "4x Wreckers, 2x Arms Masters, 2x Cyber-Mastiffs",
+     "note": "Same sculpts as Arms Masters & Wreckers."
+    },
+    {
+     "photographed": false,
+     "text": "Weapons & Upgrades frame, including 10 alternative heads",
+     "note": "Parts; see that box."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "elementgames.co.uk",
+     "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-orlock-underhive-crew"
+    }
+   ],
+   "images": [
+    "orlock/uc-box",
+    "orlock/uc-group"
+   ]
+  },
+  {
+   "id": "orlock-gang",
+   "gang": "orlock",
+   "section": "gallery-2-plastic-range-2018-2022",
+   "title": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+   "boxName": "Orlock Gang",
+   "category": "gang-kit",
+   "facts": "Released 17 February 2018 (Saturday; contemporary store and review notices, and the Miniset catalogue, all use this date). 10 gangers on 25mm bases. The kit text does not assign leader, champion or juve roles. Five body designs, two of each.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "10 bodies, 2 each of 5 designs, furnace plate armour",
+     "note": "Five fighter photos (matched by eye)."
+    },
+    {
+     "photographed": false,
+     "text": "20 heads (10 designs x2), 10 shoulder-pad sets (5 designs)",
+     "note": "Visible on fighters, no separate photo."
+    },
+    {
+     "photographed": true,
+     "text": "2 harpoon launchers",
+     "note": "Photo: ganger with harpoon launcher (harpoon head, chain and winch coil)."
+    },
+    {
+     "photographed": false,
+     "text": "2 heavy stubbers, 2 servoclaws",
+     "note": "Servoclaw is likely the large fist on one fighter; no confirmed heavy stubber photo."
+    },
+    {
+     "photographed": false,
+     "text": "6 combat shotguns, 4 autoguns, 2 sawn-off shotguns",
+     "note": "No separate photo."
+    },
+    {
+     "photographed": false,
+     "text": "6 drum-fed autopistols, 8 stub guns, 6 fighting knives",
+     "note": "Seen on fighters, uncertain which is which."
+    },
+    {
+     "photographed": false,
+     "text": "10 frag/krak grenade sets, blasting charges, 10 bases",
+     "note": "Parts."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+    }
+   ],
+   "images": [
+    "orlock/g-box",
+    "orlock/g-group",
+    "orlock/g-1",
+    "orlock/g-2",
+    "orlock/g-3",
+    "orlock/g-4",
+    "orlock/g-5"
+   ]
+  },
+  {
+   "id": "orlock-arms-masters-wreckers",
+   "gang": "orlock",
+   "section": "gallery-2-plastic-range-2018-2022",
+   "title": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+   "boxName": "Orlock Arms Masters & Wreckers",
+   "category": "gang-kit",
+   "facts": "120-part kit: 2 Arms Masters, 2 Cyber-mastiffs, 4 Wreckers; bases and a 45mm groove stem. Released 31 October 2020 (Saturday; pre-order was 24 Oct). Either Arms Master can be built with a combat shotgun or with a full servo harness and arc hammer. The two Cyber-mastiffs are different poses.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Arms Master: full servo harness with arc hammer (either of the two can take this build)",
+     "note": "Photo: Arms Master with arc hammer. The group photo happens to show one of each build."
+    },
+    {
+     "photographed": false,
+     "text": "Arms Master: combat shotgun (the other option for either Arms Master)",
+     "note": "Visible in the group photo, no separate photo."
+    },
+    {
+     "photographed": true,
+     "text": "Cyber-mastiff, open-mouthed snarler pose",
+     "note": "Photo: this pose."
+    },
+    {
+     "photographed": false,
+     "text": "Cyber-mastiff, chain-spine runner pose (a different sculpt pose, not a copy of the first)",
+     "note": "Visible in the group photo, no separate photo."
+    },
+    {
+     "photographed": true,
+     "text": "Wrecker airborne on groove stem: pistols, knives, demolition charges",
+     "note": "Photo: Wrecker on stem."
+    },
+    {
+     "photographed": true,
+     "text": "Wrecker with jump-booster pack, pistol and demolition charge, on foot",
+     "note": "Photo: Wrecker with backpack and pistol."
+    },
+    {
+     "photographed": false,
+     "text": "Wreckers 3 and 4",
+     "note": "Visible in the group photo, no separate photos."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+    }
+   ],
+   "images": [
+    "orlock/am-box",
+    "orlock/am-group",
+    "orlock/am-master",
+    "orlock/am-mastiff",
+    "orlock/am-b",
+    "orlock/am-wrecker"
+   ]
+  },
+  {
+   "id": "orlock-weapons-upgrades",
+   "gang": "orlock",
+   "section": "gallery-2-plastic-range-2018-2022",
+   "title": "Orlock Weapons & Upgrades (7 Aug 2021)",
+   "boxName": "Orlock Weapons & Upgrades",
+   "category": "upgrades",
+   "facts": "70-piece plastic upgrade kit, no miniatures of its own. The same frames are in the Underhive Crew.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "2 each: meltagun, plasma gun, boltgun, flamer, grenade launcher, shotgun",
+     "note": "Parts photo only."
+    },
+    {
+     "photographed": false,
+     "text": "2 each: two-handed hammer, heavy bolter/heavy flamer, hand flamer, maul, chainsword",
+     "note": "Parts photo only."
+    },
+    {
+     "photographed": false,
+     "text": "2 each: bolt pistol hands L/R, plasma pistol hands L/R; 10 alternative heads",
+     "note": "Parts photo only."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+    }
+   ],
+   "images": [
+    "orlock/wu-box",
+    "orlock/wu-parts",
+    "orlock/wu-example"
+   ]
+  },
+  {
+   "id": "orlock-outrider-quads",
+   "gang": "orlock",
+   "section": "gallery-2-plastic-range-2018-2022",
+   "title": "Orlock Outrider Quads (7 May 2022)",
+   "boxName": "Orlock Outrider Quads",
+   "category": "gang-kit",
+   "facts": "94 components, 2 quads with drivers, 2x 90mm oval bases; 8 heads, 4 heavy weapons (harpoon launcher or heavy bolter), driver arm options, stowage. The same two quads, plus 10 Orlock gangers, also come in the Necromunda: Ash Wastes starter set.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Quad 1 with driver",
+     "note": "Photo: front three-quarter view."
+    },
+    {
+     "photographed": true,
+     "text": "Quad 2 with driver",
+     "note": "Photo: side view."
+    },
+    {
+     "photographed": false,
+     "text": "Heavy weapons: harpoon launcher or heavy bolter, 4 supplied",
+     "note": "A heavy gun is visible on both quads, type uncertain."
+    },
+    {
+     "photographed": false,
+     "text": "Heads, arms, stowage",
+     "note": "Parts."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+    }
+   ],
+   "images": [
+    "orlock/oq-box",
+    "orlock/oq-1",
+    "orlock/oq-2"
+   ]
+  },
+  {
+   "id": "orlock-champion-and-gangers",
+   "gang": "orlock",
+   "section": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+   "boxName": "Orlock Champion and Gangers (Forge World)",
+   "category": "gang-kit",
+   "facts": "16-piece resin kit, 3 models on 25mm bases; each usable as Leader, Champion or Ganger.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Orlock Champion with chainsaw and stub gun",
+     "note": "Photo."
+    },
+    {
+     "photographed": true,
+     "text": "Orlock Ganger with heavy bolter and fighting knife",
+     "note": "Photo."
+    },
+    {
+     "photographed": true,
+     "text": "Orlock Ganger with autogun",
+     "note": "Photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+    }
+   ],
+   "images": [
+    "orlock/fw-cg-pack",
+    "orlock/fw-cg-champ",
+    "orlock/fw-cg-hb",
+    "orlock/fw-cg-auto"
+   ]
+  },
+  {
+   "id": "warhammer-world-exclusive-orlock-champion-and-gangers",
+   "gang": "orlock",
+   "section": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Warhammer World Exclusive Orlock Champion and Gangers (Forge World, 2 Apr 2021)",
+   "boxName": "Warhammer World Exclusive Orlock Champion and Gangers (Forge World)",
+   "category": "gang-kit",
+   "facts": "Exclusive pack; catalogue lists 3 miniatures. The artwork looks like the three Champion and Gangers models above, but it is not confirmed that the contents are the same.",
+   "checklist": [
+    {
+     "photographed": false,
+     "text": "3 miniatures (catalogue); contents not confirmed",
+     "note": "Pack photo only."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599054"
+    }
+   ],
+   "images": [
+    "orlock/fw-ww-pack"
+   ]
+  },
+  {
+   "id": "slate-merdena-macula-orlock-hired-gun",
+   "gang": "orlock",
+   "section": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+   "boxName": "Slate Merdena & Macula, Orlock Hired Gun (Forge World)",
+   "category": "hired-gun",
+   "facts": "Named character kit, 8 resin components. Slate is an Orlock Road Boss (hired gun or Orlock Leader); Macula is his Cyber Mastiff. Noble Knight lists it out of print.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Slate Merdena, Road Boss: plasma pistol in left hand, large hammer",
+     "note": "Photo."
+    },
+    {
+     "photographed": true,
+     "text": "Macula, Cyber Mastiff",
+     "note": "Photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+    }
+   ],
+   "images": [
+    "orlock/fw-sl-pack",
+    "orlock/fw-slate",
+    "orlock/fw-macula"
+   ]
+  },
+  {
+   "id": "vespa-minx-merdena-orlock-bounty-hunter",
+   "gang": "orlock",
+   "section": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World, 25 Jun 2022)",
+   "boxName": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World)",
+   "category": "bounty-hunter",
+   "facts": "Named character kit, 68 components, 90mm oval base: Vespa, her quad and driver Big Pete Plainsman as one model.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Vespa with belt-fed rocket launcher 'Mischief'",
+     "note": "Photo (combined model)."
+    },
+    {
+     "photographed": true,
+     "text": "Customised outrider quad",
+     "note": "Same model."
+    },
+    {
+     "photographed": false,
+     "text": "Big Pete Plainsman, driver",
+     "note": "Part of the combined model, no separate photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "warhammer.com",
+     "url": "https://www.warhammer.com/en-EU/shop/vespa-minx-merdena-orlock-bounty-hunter-2022"
+    }
+   ],
+   "images": [
+    "orlock/fw-vespa"
+   ]
+  },
+  {
+   "id": "forge-world-resin-upgrade-sets-availability-not-confirmed",
+   "gang": "orlock",
+   "section": "gallery-3-forge-world-orlock-kits-availability-not-confirmed",
+   "title": "Forge World resin upgrade sets (availability not confirmed)",
+   "boxName": "see caption",
+   "category": "upgrades",
+   "facts": "Resin parts for plastic Orlock models, no miniatures of their own. Noble Knight lists the Ash Wastes Upgrades as out of print; availability of these is not confirmed.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "Ash Wastes Upgrades (7 May 2022): 10 heads, 10 backpacks (5 designs), 10 flasks with ammo pouches",
+     "note": "Parts photo."
+    },
+    {
+     "photographed": true,
+     "text": "Head Upgrade Set (10 Jan 2019): 13 resin heads",
+     "note": "Parts photo."
+    },
+    {
+     "photographed": true,
+     "text": "Weapons Set 1 (10 Aug 2018): flail, stub gun, shotgun, chainsword, plasma pistol, combi-melta, flamer, meltagun, heavy bolter, maul, 2-handed hammer, 2 hand flamers, 2 bolt pistols",
+     "note": "Parts photo."
+    },
+    {
+     "photographed": true,
+     "text": "Weapons Set 2 (10 Aug 2018): flail, stub gun, grenade launcher, chainsword, plasma pistol, plasma gun, flamer, heavy flamer, bolter, maul, 2-handed hammer, 2 hand flamers, 2 bolt pistols",
+     "note": "Parts photo."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "miniset.net",
+     "url": "https://miniset.net/sets/gw-99850599066"
+    }
+   ],
+   "images": [
+    "orlock/fw-ash",
+    "orlock/fw-heads",
+    "orlock/fw-w1",
+    "orlock/fw-w2"
+   ]
+  },
+  {
+   "id": "legacy-white-metal-range",
+   "gang": "orlock",
+   "section": "gallery-4-legacy-white-metal-range-discontinued-only-partly",
+   "title": "White-metal blisters (photographed)",
+   "boxName": "legacy white-metal range",
+   "category": "legacy",
+   "facts": "These kits are discontinued. Official pictures were not available for most of these kits, so only two blister pack photos are shown. Photos are official product shots only; hobbyist and reseller painted photos are not used. Some catalogues group a 10-model plastic set with the metal Orlock Gang box. Its official photo is the 2018 plastic Orlock Gang group shot, so it is not treated as a metal kit here.",
+   "checklist": [
+    {
+     "photographed": true,
+     "text": "House Orlock Gangers blister: 2 white-metal gangers",
+     "note": "Blister photo. Exact weapons not clear through the packaging."
+    },
+    {
+     "photographed": true,
+     "text": "House Orlock Heavy with Flamer blister",
+     "note": "Blister photo. Label reads 8101E HOUSE ORLOCK HEAVY W/ FLAMER."
+    },
+    {
+     "photographed": false,
+     "text": "House Orlock Leader",
+     "note": "No official photo found."
+    },
+    {
+     "photographed": false,
+     "text": "House Orlock Juves",
+     "note": "The blister held several juves, typically three. No official photo found."
+    },
+    {
+     "photographed": false,
+     "text": "House Orlock Heavy Bolter",
+     "note": "No official photo found."
+    },
+    {
+     "photographed": false,
+     "text": "House Orlock Heavy with Heavy Stubber",
+     "note": "No official photo found."
+    },
+    {
+     "photographed": false,
+     "text": "Orlock Gang metal boxed set, 8 models",
+     "note": "Later Specialist Games range; Miniset dates the box to 2003. It is not the 1995 boxed gang. No official photo found."
+    },
+    {
+     "photographed": false,
+     "text": "Orlocks starter packs; contents beyond the name not confirmed",
+     "note": "No official photo found."
+    }
+   ],
+   "links": [
+    {
+     "label": "Official / source page",
+     "site": "collecting-citadel-miniatures.com",
+     "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+    }
+   ],
+   "images": [
+    "orlock/metal-gangers-blister",
+    "orlock/metal-heavy-flamer-blister"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": "orlock/rw-box",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-box.webp",
+   "thumb": "img/orlock/rw-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Orlock Road Warriors box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/rw-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/rw-group",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-group.webp",
+   "thumb": "img/orlock/rw-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Road Warriors, assembled group",
+   "role": "All 8 fighters",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/rw-group.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/rw-enforcer",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-enforcer.webp",
+   "thumb": "img/orlock/rw-enforcer.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Road Enforcer with two pneumatic hammers",
+   "role": "Specialist (Road Enforcer)",
+   "loadout": "Pneumatic hammer in each hand",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "pneumatic-hammer"
+   ]
+  },
+  {
+   "id": "orlock/rw-blaster",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-blaster.webp",
+   "thumb": "img/orlock/rw-blaster.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Road Warriors fighter, goggles and heavy gun",
+   "role": "Specialist, Road Blaster (likely)",
+   "loadout": "Large gun with a blue cylinder, likely a meltagun or plasma gun",
+   "note": "Exact weapon unverified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "meltagun",
+    "plasma-gun"
+   ]
+  },
+  {
+   "id": "orlock/rw-a",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-a.webp",
+   "thumb": "img/orlock/rw-a.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Road Enforcer with fighting knife and outrider flail",
+   "role": "Specialist (Road Enforcer)",
+   "loadout": "Fighting knife in right hand, outrider flail (chain, spade head) in left",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "fighting-knife",
+    "outrider-flail"
+   ]
+  },
+  {
+   "id": "orlock/rw-b",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-b.webp",
+   "thumb": "img/orlock/rw-b.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Road Engineer with blasting charge and autogun",
+   "role": "Specialist (Road Engineer)",
+   "loadout": "Blasting charge (red handle) in raised right hand, autogun in left",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "autogun",
+    "blasting-charge"
+   ]
+  },
+  {
+   "id": "orlock/rw-c",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-c.webp",
+   "thumb": "img/orlock/rw-c.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Road Engineer with mechanic kit and scrap welder",
+   "role": "Specialist (Road Engineer)",
+   "loadout": "Toolbox (mechanic kit) in left hand, hosed scrap welder in right, engine pack on back",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "mechanic-kit",
+    "scrap-welder"
+   ]
+  },
+  {
+   "id": "orlock/rw-d",
+   "gang": "orlock",
+   "kit": "orlock-road-warriors",
+   "file": "img/orlock/rw-d.webp",
+   "thumb": "img/orlock/rw-d.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Road Warriors fighter aiming a long gun",
+   "role": "Ganger (build not matched)",
+   "loadout": "Backpack servo arm and long drum gun, possibly a Road Shooter with servo shotgun",
+   "note": "Build unverified",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Warriors (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [
+     "Four of the photos below are crops of one official four-view panel."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "servo-shotgun"
+   ]
+  },
+  {
+   "id": "orlock/rs-box",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-box.webp",
+   "thumb": "img/orlock/rs-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Orlock Road Sergeants & Cyber-Mastiffs box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/rs-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/rs-group",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-group.webp",
+   "thumb": "img/orlock/rs-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Road Captain, Road Sergeants and mastiffs, assembled",
+   "role": "Whole kit",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/rs-group.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/rs-captain",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-captain.webp",
+   "thumb": "img/orlock/rs-captain.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Orlock Road Captain with Guard mastiff",
+   "role": "Leader (Road Captain)",
+   "loadout": "Mastiff on his base, on a leash",
+   "note": "Other-hand weapon not clear",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/rs-sgt-a",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-sgt-a.webp",
+   "thumb": "img/orlock/rs-sgt-a.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Orlock Road Sergeant, mid-run",
+   "role": "Champion (Road Sergeant)",
+   "loadout": "Shoulder-mounted cylinder on a partial servo-harness, likely a harpoon launcher",
+   "note": "Build likely, not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "harpoon-launcher"
+   ]
+  },
+  {
+   "id": "orlock/rs-sgt-b",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-sgt-b.webp",
+   "thumb": "img/orlock/rs-sgt-b.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Road Sergeant with spud-jacker and pointing hand",
+   "role": "Champion (Road Sergeant)",
+   "loadout": "Pointing right hand, spud-jacker in left, hip-mounted pistol",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "spud-jacker"
+   ]
+  },
+  {
+   "id": "orlock/rs-sgt-c",
+   "gang": "orlock",
+   "kit": "orlock-road-sergeants-cyber-mastiffs",
+   "file": "img/orlock/rs-sgt-c.webp",
+   "thumb": "img/orlock/rs-sgt-c.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Road Sergeant, heavy harness",
+   "role": "Champion (Road Sergeant)",
+   "loadout": "Heavy arm gear, likely the full servo-harness with servo-claws",
+   "note": "Build likely, not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Road Sergeants & Cyber-Mastiffs (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "servo-claw"
+   ]
+  },
+  {
+   "id": "orlock/om-box",
+   "gang": "orlock",
+   "kit": "orlock-ogryn-minders",
+   "file": "img/orlock/om-box.webp",
+   "thumb": "img/orlock/om-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Orlock Ogryn Minders box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Ogryn Minders (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/om-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/om-a",
+   "gang": "orlock",
+   "kit": "orlock-ogryn-minders",
+   "file": "img/orlock/om-a.webp",
+   "thumb": "img/orlock/om-a.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Orlock Ogryn Minder, arms crossed",
+   "role": "Ogryn bodyguard (Minder)",
+   "loadout": "Knuckledusters, ripper gun slung on the back",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Ogryn Minders (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "knuckledusters",
+    "ripper-gun"
+   ]
+  },
+  {
+   "id": "orlock/om-b",
+   "gang": "orlock",
+   "kit": "orlock-ogryn-minders",
+   "file": "img/orlock/om-b.webp",
+   "thumb": "img/orlock/om-b.thumb.webp",
+   "width": 920,
+   "height": 920,
+   "label": "Orlock Ogryn Minder with raised ripper gun",
+   "role": "Ogryn bodyguard (Minder)",
+   "loadout": "Ripper gun in right hand, club-type weapon in left, likely a maul (studded head)",
+   "note": "Maul vs spud-jacker not confirmed by an official caption",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Ogryn Minders (released 14 Nov 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer-community.com",
+      "url": "https://www.warhammer-community.com/en-gb/articles/1bpkd6my/sunday-preview-orlocks-rule-the-roads-of-necromunda/"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "maul",
+    "ripper-gun"
+   ]
+  },
+  {
+   "id": "orlock/uc-box",
+   "gang": "orlock",
+   "kit": "orlock-underhive-crew",
+   "file": "img/orlock/uc-box.webp",
+   "thumb": "img/orlock/uc-box.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Orlock Underhive Crew box",
+   "role": "Box",
+   "loadout": "",
+   "note": "No new sculpts in this box",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-orlock-underhive-crew"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-orlock-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/uc-box.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/uc-group",
+   "gang": "orlock",
+   "kit": "orlock-underhive-crew",
+   "file": "img/orlock/uc-group.webp",
+   "thumb": "img/orlock/uc-group.thumb.webp",
+   "width": 968,
+   "height": 1000,
+   "label": "Underhive Crew, assembled group",
+   "role": "All 18 miniatures",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Orlock Underhive Crew (released 15 Aug 2026)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-orlock-underhive-crew"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "elementgames.co.uk",
+      "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/necromunda/necromunda-orlock-underhive-crew"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/uc-group.large.webp",
+    "width": 1549,
+    "height": 1600
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/g-box",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-box.webp",
+   "thumb": "img/orlock/g-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Gang box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/g-group",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-group.webp",
+   "thumb": "img/orlock/g-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Gang, assembled group",
+   "role": "All 10 fighters",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/g-1",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-1.webp",
+   "thumb": "img/orlock/g-1.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Gang fighter, pistol and servoclaw",
+   "role": "Ganger",
+   "loadout": "Pistol in right hand, servoclaw on left arm",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "servo-claw"
+   ]
+  },
+  {
+   "id": "orlock/g-2",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-2.webp",
+   "thumb": "img/orlock/g-2.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Gang fighter with harpoon launcher",
+   "role": "Ganger (heavy)",
+   "loadout": "Harpoon launcher: harpoon head, chain and winch coil",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "harpoon-launcher"
+   ]
+  },
+  {
+   "id": "orlock/g-3",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-3.webp",
+   "thumb": "img/orlock/g-3.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Gang fighter, blade and pistol",
+   "role": "Ganger",
+   "loadout": "Blade in left hand, pistol in right",
+   "note": "Exact pistol type uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/g-4",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-4.webp",
+   "thumb": "img/orlock/g-4.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Gang fighter, pistol and skull",
+   "role": "Ganger",
+   "loadout": "Pistol raised, skull on apron",
+   "note": "Exact pistol type uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/g-5",
+   "gang": "orlock",
+   "kit": "orlock-gang",
+   "file": "img/orlock/g-5.webp",
+   "thumb": "img/orlock/g-5.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Gang fighter, running with drum gun",
+   "role": "Ganger",
+   "loadout": "Drum-type gun, running pose, likely a drum-fed autopistol or combat shotgun",
+   "note": "Exact weapon uncertain",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Gang (17 Feb 2018, 10 plastic gangers)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Gang-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "autopistol",
+    "combat-shotgun"
+   ]
+  },
+  {
+   "id": "orlock/am-box",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-box.webp",
+   "thumb": "img/orlock/am-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Arms Masters & Wreckers box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/am-group",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-group.webp",
+   "thumb": "img/orlock/am-group.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Arms Masters, Wreckers and Cyber-Mastiffs, assembled",
+   "role": "All 8 models",
+   "loadout": "One of each Arms Master build; two different mastiff poses; four Wreckers",
+   "note": "",
+   "uncertain": false,
+   "kind": "group",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/am-master",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-master.webp",
+   "thumb": "img/orlock/am-master.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Arms Master with arc hammer",
+   "role": "Specialist (Arms Master)",
+   "loadout": "Arc hammer, full servo harness",
+   "note": "Either Arms Master can instead be built with a combat shotgun",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "arc-hammer"
+   ]
+  },
+  {
+   "id": "orlock/am-mastiff",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-mastiff.webp",
+   "thumb": "img/orlock/am-mastiff.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Cyber-Mastiff, open-mouthed snarler",
+   "role": "Beast (Cyber-Mastiff)",
+   "loadout": "Running pose, mouth open, no weapon",
+   "note": "The second mastiff in the kit is a different pose (chain-spine runner)",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/am-b",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-b.webp",
+   "thumb": "img/orlock/am-b.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Wrecker with backpack, pistol and demolition charge",
+   "role": "Specialist (Wrecker)",
+   "loadout": "Jump-booster pack, pistol raised, demolition charge in the other hand",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "demolition-charge"
+   ]
+  },
+  {
+   "id": "orlock/am-wrecker",
+   "gang": "orlock",
+   "kit": "orlock-arms-masters-wreckers",
+   "file": "img/orlock/am-wrecker.webp",
+   "thumb": "img/orlock/am-wrecker.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Wrecker, airborne on groove stem",
+   "role": "Specialist (Wrecker)",
+   "loadout": "Knife and pistols, jump boosters",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Arms Masters & Wreckers (31 Oct 2020)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Orlock-Arms-Masters-and-Wreckers-2020"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/wu-box",
+   "gang": "orlock",
+   "kit": "orlock-weapons-upgrades",
+   "file": "img/orlock/wu-box.webp",
+   "thumb": "img/orlock/wu-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Weapons & Upgrades box",
+   "role": "Box",
+   "loadout": "",
+   "note": "Upgrade frames, not a model",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Weapons & Upgrades (7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/wu-parts",
+   "gang": "orlock",
+   "kit": "orlock-weapons-upgrades",
+   "file": "img/orlock/wu-parts.webp",
+   "thumb": "img/orlock/wu-parts.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Weapons & Upgrades parts",
+   "role": "Upgrade parts",
+   "loadout": "Arms, weapons, 10 alternative heads",
+   "note": "No assembled model",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Orlock Weapons & Upgrades (7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/wu-example",
+   "gang": "orlock",
+   "kit": "orlock-weapons-upgrades",
+   "file": "img/orlock/wu-example.webp",
+   "thumb": "img/orlock/wu-example.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Example fighter built with upgrade parts",
+   "role": "Ganger (example build)",
+   "loadout": "Pistol-type weapon, possibly a plasma pistol",
+   "note": "Weapon identity not confirmed",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Weapons & Upgrades (7 Aug 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-WW/shop/necromunda-orlock-weapons-upgrades-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "plasma-pistol"
+   ]
+  },
+  {
+   "id": "orlock/oq-box",
+   "gang": "orlock",
+   "kit": "orlock-outrider-quads",
+   "file": "img/orlock/oq-box.webp",
+   "thumb": "img/orlock/oq-box.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Outrider Quads box",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Outrider Quads (7 May 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/oq-1",
+   "gang": "orlock",
+   "kit": "orlock-outrider-quads",
+   "file": "img/orlock/oq-1.webp",
+   "thumb": "img/orlock/oq-1.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Outrider Quad, front three-quarter",
+   "role": "Vehicle (Outrider Quad) with driver",
+   "loadout": "Heavy weapon on mount",
+   "note": "Weapon type uncertain (harpoon launcher or heavy bolter)",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Outrider Quads (7 May 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/oq-2",
+   "gang": "orlock",
+   "kit": "orlock-outrider-quads",
+   "file": "img/orlock/oq-2.webp",
+   "thumb": "img/orlock/oq-2.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Outrider Quad, side view",
+   "role": "Vehicle (Outrider Quad) with driver",
+   "loadout": "Heavy weapon on mount",
+   "note": "Weapon type uncertain (harpoon launcher or heavy bolter)",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Outrider Quads (7 May 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/necromunda-orlock-outrider-quads-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-cg-pack",
+   "gang": "orlock",
+   "kit": "orlock-champion-and-gangers",
+   "file": "img/orlock/fw-cg-pack.webp",
+   "thumb": "img/orlock/fw-cg-pack.thumb.webp",
+   "width": 660,
+   "height": 1000,
+   "label": "Orlock Champion and Gangers pack",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/fw-cg-pack.large.webp",
+    "width": 990,
+    "height": 1500
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-cg-champ",
+   "gang": "orlock",
+   "kit": "orlock-champion-and-gangers",
+   "file": "img/orlock/fw-cg-champ.webp",
+   "thumb": "img/orlock/fw-cg-champ.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Champion",
+   "role": "Champion (can be used as Leader)",
+   "loadout": "Chainsaw and stub gun, per kit text",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "chainsaw",
+    "stub-gun"
+   ]
+  },
+  {
+   "id": "orlock/fw-cg-hb",
+   "gang": "orlock",
+   "kit": "orlock-champion-and-gangers",
+   "file": "img/orlock/fw-cg-hb.webp",
+   "thumb": "img/orlock/fw-cg-hb.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Ganger with heavy bolter",
+   "role": "Ganger",
+   "loadout": "Heavy bolter and fighting knife, per kit text",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "fighting-knife",
+    "heavy-bolter"
+   ]
+  },
+  {
+   "id": "orlock/fw-cg-auto",
+   "gang": "orlock",
+   "kit": "orlock-champion-and-gangers",
+   "file": "img/orlock/fw-cg-auto.webp",
+   "thumb": "img/orlock/fw-cg-auto.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Orlock Ganger with autogun",
+   "role": "Ganger",
+   "loadout": "Autogun, per kit text",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Orlock Champion and Gangers (Forge World, 21 May 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-US/shop/Necromunda-Orlock-Champion-And-Gangers-2021"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "autogun"
+   ]
+  },
+  {
+   "id": "orlock/fw-ww-pack",
+   "gang": "orlock",
+   "kit": "warhammer-world-exclusive-orlock-champion-and-gangers",
+   "file": "img/orlock/fw-ww-pack.webp",
+   "thumb": "img/orlock/fw-ww-pack.thumb.webp",
+   "width": 535,
+   "height": 736,
+   "label": "Warhammer World Exclusive Orlock Champion and Gangers pack",
+   "role": "Box",
+   "loadout": "",
+   "note": "Same models as the standard pack: not confirmed",
+   "uncertain": true,
+   "kind": "box",
+   "credit": {
+    "kit": "Warhammer World Exclusive Orlock Champion and Gangers (Forge World, 2 Apr 2021)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599054"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599054"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-sl-pack",
+   "gang": "orlock",
+   "kit": "slate-merdena-macula-orlock-hired-gun",
+   "file": "img/orlock/fw-sl-pack.webp",
+   "thumb": "img/orlock/fw-sl-pack.thumb.webp",
+   "width": 663,
+   "height": 1000,
+   "label": "Slate Merdena & Macula pack",
+   "role": "Box",
+   "loadout": "",
+   "note": "",
+   "uncertain": false,
+   "kind": "box",
+   "credit": {
+    "kit": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/fw-sl-pack.large.webp",
+    "width": 904,
+    "height": 1364
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-slate",
+   "gang": "orlock",
+   "kit": "slate-merdena-macula-orlock-hired-gun",
+   "file": "img/orlock/fw-slate.webp",
+   "thumb": "img/orlock/fw-slate.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Slate Merdena, Orlock Road Boss",
+   "role": "Named character (Road Boss, leader)",
+   "loadout": "Plasma pistol in left hand, large hammer on shoulder",
+   "note": "Per kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "plasma-pistol"
+   ]
+  },
+  {
+   "id": "orlock/fw-macula",
+   "gang": "orlock",
+   "kit": "slate-merdena-macula-orlock-hired-gun",
+   "file": "img/orlock/fw-macula.webp",
+   "thumb": "img/orlock/fw-macula.thumb.webp",
+   "width": 800,
+   "height": 800,
+   "label": "Macula, Slate Merdena's Cyber Mastiff",
+   "role": "Named character companion (Cyber Mastiff, Exotic Beast)",
+   "loadout": "Cybernetic front left leg",
+   "note": "Per kit text",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Slate Merdena & Macula, Orlock Hired Gun (Forge World, 2018)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-GB/shop/Orlock-Gang-Leader-Cyber-Mastiff-2018"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-vespa",
+   "gang": "orlock",
+   "kit": "vespa-minx-merdena-orlock-bounty-hunter",
+   "file": "img/orlock/fw-vespa.webp",
+   "thumb": "img/orlock/fw-vespa.thumb.webp",
+   "width": 918,
+   "height": 948,
+   "label": "Vespa 'Minx' Merdena with Big Pete Plainsman on Outrider Quad",
+   "role": "Named character (Bounty Hunter) on vehicle",
+   "loadout": "Belt-fed rocket launcher 'Mischief'; Big Pete drives",
+   "note": "One kit: Vespa, quad and Big Pete",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "Vespa 'Minx' Merdena, Orlock Bounty Hunter (Forge World, 25 Jun 2022)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-EU/shop/vespa-minx-merdena-orlock-bounty-hunter-2022"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "warhammer.com",
+      "url": "https://www.warhammer.com/en-EU/shop/vespa-minx-merdena-orlock-bounty-hunter-2022"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "rocket-launcher"
+   ]
+  },
+  {
+   "id": "orlock/fw-ash",
+   "gang": "orlock",
+   "kit": "forge-world-resin-upgrade-sets-availability-not-confirmed",
+   "file": "img/orlock/fw-ash.webp",
+   "thumb": "img/orlock/fw-ash.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Ash Wastes Upgrades parts",
+   "role": "Upgrade set",
+   "loadout": "10 heads, 10 backpacks, 10 flasks with ammo pouches",
+   "note": "Box: Orlock Ash Wastes Upgrades (Forge World). Parts only",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World resin upgrade sets (availability not confirmed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-heads",
+   "gang": "orlock",
+   "kit": "forge-world-resin-upgrade-sets-availability-not-confirmed",
+   "file": "img/orlock/fw-heads.webp",
+   "thumb": "img/orlock/fw-heads.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Head Upgrade Set heads",
+   "role": "Upgrade set",
+   "loadout": "13 resin heads",
+   "note": "Box: Orlock Head Upgrade Set (Forge World). Parts only",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World resin upgrade sets (availability not confirmed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/fw-w1",
+   "gang": "orlock",
+   "kit": "forge-world-resin-upgrade-sets-availability-not-confirmed",
+   "file": "img/orlock/fw-w1.webp",
+   "thumb": "img/orlock/fw-w1.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Weapons Set 1 parts",
+   "role": "Upgrade set",
+   "loadout": "Weapons and bolt pistols, see checklist",
+   "note": "Box: Orlock Weapons Set 1 (Forge World). Parts only",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World resin upgrade sets (availability not confirmed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "bolt-pistol"
+   ]
+  },
+  {
+   "id": "orlock/fw-w2",
+   "gang": "orlock",
+   "kit": "forge-world-resin-upgrade-sets-availability-not-confirmed",
+   "file": "img/orlock/fw-w2.webp",
+   "thumb": "img/orlock/fw-w2.thumb.webp",
+   "width": 920,
+   "height": 950,
+   "label": "Orlock Weapons Set 2 parts",
+   "role": "Upgrade set",
+   "loadout": "Weapons and bolt pistols, see checklist",
+   "note": "Box: Orlock Weapons Set 2 (Forge World). Parts only",
+   "uncertain": false,
+   "kind": "parts",
+   "credit": {
+    "kit": "Forge World resin upgrade sets (availability not confirmed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     }
+    ],
+    "provenance": [],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "miniset.net",
+      "url": "https://miniset.net/sets/gw-99850599066"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "bolt-pistol"
+   ]
+  },
+  {
+   "id": "orlock/metal-gangers-blister",
+   "gang": "orlock",
+   "kit": "legacy-white-metal-range",
+   "file": "img/orlock/metal-gangers-blister.webp",
+   "thumb": "img/orlock/metal-gangers-blister.thumb.webp",
+   "width": 641,
+   "height": 1000,
+   "label": "House Orlock Gangers blister (8101B)",
+   "role": "2 gangers",
+   "loadout": "Two metal gangers visible in the blister",
+   "note": "Exact weapons not clear through the packaging",
+   "uncertain": true,
+   "kind": "model",
+   "credit": {
+    "kit": "White-metal blisters (photographed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     }
+    ],
+    "provenance": [
+     "Official pictures were not available for most of these kits, so only two blister pack photos are shown.",
+     "Photos are official product shots only; hobbyist and reseller painted photos are not used.",
+     "Some catalogues group a 10-model plastic set with the metal Orlock Gang box. Its official photo is the 2018 plastic Orlock Gang group shot, so it is not treated as a metal kit here."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": {
+    "file": "img/orlock/metal-gangers-blister.large.webp",
+    "width": 856,
+    "height": 1336
+   },
+   "lowres": false,
+   "wargear": []
+  },
+  {
+   "id": "orlock/metal-heavy-flamer-blister",
+   "gang": "orlock",
+   "kit": "legacy-white-metal-range",
+   "file": "img/orlock/metal-heavy-flamer-blister.webp",
+   "thumb": "img/orlock/metal-heavy-flamer-blister.thumb.webp",
+   "width": 496,
+   "height": 835,
+   "label": "House Orlock Heavy with Flamer blister (8101E)",
+   "role": "Heavy (specialist)",
+   "loadout": "Label reads 8101E HOUSE ORLOCK HEAVY W/ FLAMER; fuel tank and flamer visible",
+   "note": "",
+   "uncertain": false,
+   "kind": "model",
+   "credit": {
+    "kit": "White-metal blisters (photographed)",
+    "links": [
+     {
+      "label": "Official / source page",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     }
+    ],
+    "provenance": [
+     "Official pictures were not available for most of these kits, so only two blister pack photos are shown.",
+     "Photos are official product shots only; hobbyist and reseller painted photos are not used.",
+     "Some catalogues group a 10-model plastic set with the metal Orlock Gang box. Its official photo is the 2018 plastic Orlock Gang group shot, so it is not treated as a metal kit here."
+    ],
+    "photoSource": {
+     "link": {
+      "label": "Official / source page",
+      "site": "collecting-citadel-miniatures.com",
+      "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+     },
+     "exact": true,
+     "basis": "the kit has a single source page"
+    }
+   },
+   "large": null,
+   "lowres": false,
+   "wargear": [
+    "flamer"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "section": "gallery-2-plastic-range-2018-2022",
+   "title": "Necromunda: Ash Wastes starter set (2022)",
+   "text": "The 2022 Necromunda: Ash Wastes boxed game is not an Orlock-only kit, but it is the first place the Outrider Quads appeared, and it includes a full Orlock crew. Official unboxing text lists 12 House Orlock models (10 gangers plus 2 Outrider Quads) and 14 Ash Waste Nomads (including 4 Dustback Helamite riders), plus terrain, a mat, a rulebook and accessories. It is not independently confirmed that the Orlock sprues in this box are identical to the separate Orlock Gang and Outrider Quads kits, though Games Workshop later sold those two kits on their own. The Nomads are not House Orlock, so they are not shown here. No separate starter-box photo is shown.",
+   "url": "https://www.warhammer-community.com/en-gb/articles/Ipvs8Wt1/unboxing-ash-wastes-the-huge-new-necromunda-boxed-set/"
+  },
+  {
+   "section": "gallery-4-legacy-white-metal-range-discontinued-only-partly",
+   "title": "Second metal generation, not photographed",
+   "text": "A second white-metal House Orlock generation was sold from 1999 onwards under Specialist Games. The 1999-onwards collectors guide and the 2005 to 2006 Specialist Games catalogue list two champion or leader bodies, two heavy bodies, a heavy bolter, a heavy stubber, a missile launcher, backpacks, four gangers, four juves and five weapon sprues. None of those later components is photographed here. The 8-model metal Orlock Gang box belongs to that later range: Miniset dates it to 2003, and it appears in the 2005 to 2006 Specialist Games catalogue as an 8-model Orlock Gang box. It is not the 1995 boxed gang.",
+   "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1999_onwards_-_Collectors_Guide"
+  },
+  {
+   "section": "gallery-4-legacy-white-metal-range-discontinued-only-partly",
+   "title": "Individual 1995 sculpts (no official photos found)",
+   "text": "The 1995–1997 collectors guide also lists these individual sculpts, none of which are photographed separately: Leader with boltgun and axe; Leader with meltagun and laspistol; Heavy with heavy bolter; Heavy with heavy stubber; Heavy with flamer; the original Orlock plastic sprue; gangers with lasgun (two sculpts), autogun (two sculpts), autopistol, autogun and stub gun, shotgun, and stub gun and pick; juves with stub gun and club, autopistol, stub gun, and laspistol.",
+   "url": "https://collecting-citadel-miniatures.com/wiki/index.php/Necromunda_1995_-_1997_-_Collectors_Guide"
+  }
+ ],
+ "heroImage": "orlock/rw-group"
+}
